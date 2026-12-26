@@ -1,3 +1,5 @@
+using Radio.Infrastructure;
+using Radio.Application;
 using Radio;
 using static System.Math;
 
@@ -70,3 +72,94 @@ for(int chunk=0;chunk<150;chunk++)
     if(chunk%50==49) left=right=0;
 }
 Check(radio.Station.Name=="FMFMFMFM","IQ to RDS");
+
+var services = Playlist.Parse("11B", """
+    #EXTM3U
+    #EXTINF:-1 sid="0x1af0",Łódź, wiadomości
+    http://localhost/mp3/0x1af0
+    #EXTINF:-1 sid="../invalid",Ignore
+    #EXTINF:-1 sid="0x0301",Radio
+    """);
+Check(services.Count == 2 && services[0].Label == "Łódź, wiadomości", "welle-cli playlist");
+Check(Programme.Channels.Count == 38 && Programme.Channels.Last() == "13F", "Band III");
+var folder = Directory.CreateTempSubdirectory();
+try
+{
+    var store = new FilePresets(folder.FullName);
+    var dab = store.Load(true);
+    var fm = store.Load(false);
+    dab[9] = services[0];
+    fm[19] = new Fm(1080);
+    store.Save(dab);
+    store.Save(fm);
+    Check(store.Load(true)[9] == services[0] && store.Load(false)[19] == new Fm(1080), "Independent banks");
+    dab[9] = null;
+    store.Save(dab);
+    Check(store.Load(true)[9] == null, "Remove favorite");
+
+    if (args.Contains("--audio"))
+    {
+        string path = Path.Combine(folder.FullName, "audio.aac");
+        var factory = new FFmpegAudio();
+        await using (var writer = factory.OpenRecorder(path))
+        {
+            for (int i = 0; i < 50; i++) await writer.Write(new byte[3840], default);
+        }
+        var probe = new System.Diagnostics.ProcessStartInfo("ffprobe")
+        {
+            UseShellExecute = false, RedirectStandardOutput = true,
+            ArgumentList = { "-v", "error", "-show_streams", path }
+        };
+        using var child = System.Diagnostics.Process.Start(probe)!;
+        string data = await child.StandardOutput.ReadToEndAsync();
+        await child.WaitForExitAsync();
+        Check(child.ExitCode == 0 && data.Contains("codec_name=aac") && data.Contains("sample_rate=48000")
+            && data.Contains("channels=2"), "AAC stereo verified by ffprobe");
+    }
+}
+finally { folder.Delete(true); }
+
+var audio = new TestAudio();
+var session = new RadioSession(new TestTuner(), audio) { Volume = 0, RecordingPath = "test.aac" };
+try { await session.Play(services[0], new Progress<Reception>(), default); }
+catch (IOException ex) when (ex.Message == "Receiver stopped producing audio.") { }
+Check(audio.Monitor.Bytes.SequenceEqual(new byte[4]) && audio.Recording.Bytes.SequenceEqual(new byte[]{1,2,3,4}),
+    "Recording independent of muted monitor");
+Check(audio.Monitor.Closed && audio.Recording.Closed && session.RecordingPath == null, "Finalize after disconnect");
+
+sealed class TestTuner : ITuner
+{
+    public Task<IReadOnlyList<Programme>> Scan(string channel, CancellationToken token) =>
+        throw new NotSupportedException();
+
+    public async IAsyncEnumerable<ReadOnlyMemory<byte>> Receive(Station station, IProgress<Reception> display,
+        [System.Runtime.CompilerServices.EnumeratorCancellation] CancellationToken token)
+    {
+        await Task.Yield();
+        yield return new byte[] { 1, 2, 3, 4 };
+    }
+}
+
+sealed class TestAudio : IAudioFactory
+{
+    public TestSink Monitor { get; } = new();
+    public TestSink Recording { get; } = new();
+    public IAudioSink OpenPlayer() => Monitor;
+    public IAudioSink OpenRecorder(string path) => Recording;
+}
+
+sealed class TestSink : IAudioSink
+{
+    public byte[] Bytes { get; private set; } = [];
+    public bool Closed { get; private set; }
+    public ValueTask Write(ReadOnlyMemory<byte> pcm, CancellationToken token)
+    {
+        Bytes = pcm.ToArray();
+        return ValueTask.CompletedTask;
+    }
+    public ValueTask DisposeAsync()
+    {
+        Closed = true;
+        return ValueTask.CompletedTask;
+    }
+}

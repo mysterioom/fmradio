@@ -1,32 +1,64 @@
 # FM Radio
 
-A small Windows x64 FM stereo receiver for RTL2832U dongles with an FM-capable tuner (e.g. R820T2). European band, 87.5–108 MHz in 100 kHz steps, 50 µs de-emphasis. Experimental. The synthetic tests do not establish performance over the air.
+A .NET 10 desktop radio for Windows, Linux and macOS. Use a single RTL2832U receiver with an FM and Band III capable tuner such as the R820T2. Switch between European stereo FM and DAB+ and record either source as AAC.
 
-## Install on Windows
+[FM interface](docs/receiver.png) · [DAB+ interface](docs/dab.png)
 
-1. Install the x64 **.NET Desktop Runtime 10** from https://dotnet.microsoft.com/download/dotnet/10.0 and extract the application ZIP to a writable folder, or build it below.
-2. Connect an antenna and dongle. If SDR software already works with it, keep the current driver. Otherwise use https://zadig.akeo.ie/ as administrator, choose Options → List All Devices and select **only the dongle's Bulk-In, Interface 0**. Verify the USB ID before installing WinUSB. Replacing the DVB-T driver may stop TV software working until you restore it in Device Manager.
-3. Get the Windows RTL-SDR command-line tools from https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr or the hardware vendor (use V4-compatible tools for RTL-SDR Blog V4). Copy rtl_sdr.exe and its accompanying DLLs, including librtlsdr/rtlsdr and libusb, from the same distribution beside FMRadio.exe. These tools are not bundled. Close other SDR applications.
-4. Start FMRadio.exe. Choose a strong local station, start with low volume and press PLAY. The default device must support 1,140,000 complex samples per second. For USB errors, try rtl_test.exe -s 1140000 in PowerShell with the app closed (prefix the command with .\). Stop the test with Ctrl+C.
-5. Right-click a preset to store or replace it, click to recall, Shift + right-click to clear. The 20 frequencies live in %LOCALAPPDATA%\FMRadio\stations.txt. To uninstall, delete the extracted folder and optionally that settings folder.
+[![FM Radio with sample Polish station metadata](docs/receiver.png)](docs/receiver.png)
+
+The screenshots use the real Avalonia controls with sample data. This is an experimental build. Reception and resource usage still need verification on physical hardware.
+
+## Install
+
+1. Install the [.NET 10 runtime](https://dotnet.microsoft.com/download/dotnet/10.0) for your operating system and CPU. Extract the whole release archive. The Windows x64 build starts with FMRadio.exe. For the portable build, run `dotnet FMRadio.dll` in the extracted folder.
+2. Install the external programs listed below. Keep their support libraries with them. Use trusted builds. Add the programs to PATH or place them beside FMRadio.dll. On macOS, launch from a terminal if Finder does not inherit the Homebrew path.
+3. Attach an antenna, connect the receiver and close other applications using it. Test device access with `rtl_test -s 1140000`, then stop the test with Ctrl+C before starting the radio.
+
+| Feature | External dependency |
+| --- | --- |
+| All playback | [FFplay](https://ffmpeg.org/download.html) with an audio device. Use a recent FFmpeg distribution including ffplay and ffmpeg. |
+| FM | [rtl_sdr](https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr) with matching librtlsdr and libusb. Use the vendor distribution for RTL-SDR Blog V4. |
+| DAB+ | [welle-cli](https://github.com/AlbrechtL/welle.io) with the rtl_sdr input, DAB+ codec and MP3 web output, plus FFmpeg. The graphical welle.io application alone is insufficient. |
+| Recording | FFmpeg with the built-in AAC encoder. FFprobe is only used by tests. |
+
+- **Windows** — If the dongle already works with SDR software, keep the current driver. Otherwise use [Zadig](https://zadig.akeo.ie/) as administrator. Choose Options → List All Devices, verify the USB ID and install WinUSB only on the dongle’s Bulk-In Interface 0. This can disable DVB-T software until the previous driver is restored.
+- **Linux** — Install the distribution’s rtl-sdr, ffmpeg and libusb packages, USB access rules and an X11 or XWayland desktop. If the kernel DVB driver has claimed the device, follow the distribution’s RTL-SDR setup guide.
+- **macOS** — Install rtl-sdr and FFmpeg for the appropriate architecture. Check that ffplay is included. No Zadig driver is required.
+
+DAB+ requires a working welle-cli binary on the host. Availability varies by platform and a source build may be necessary. Verify `welle-cli -F rtl_sdr -c 11B -w 8080` with a local multiplex and open http://127.0.0.1:8080/mux.m3u, then stop the command. **Block incoming network connections to welle-cli in your firewall.** The app requests the playlist and audio only via loopback, but the upstream server can listen on other interfaces. Use it only on a trusted host.
+
+## Listen and record
+
+- **FM** — Tune 87.5–108 MHz in 100 kHz steps, then press Play. The decoder uses 50 µs de-emphasis and blends to mono when the stereo pilot is weak. Start with low volume. RDS Info opens a snapshot of decoded fields.
+- **DAB+** — Select a channel such as 11B and press Scan, or use Auto Scan for the 38 standard blocks from 5A through 13F. Allow roughly four minutes for a full sweep. Stop cancels the sweep and keeps the services found so far. Select a service in the list and press Play. Weak multiplexes may require a repeat scan.
+- **Favorites** — Choose Save, then a slot. Clear works the same way. Click a saved slot while idle to tune and play. There are 20 FM and 10 independent DAB+ slots. Each digital favorite stores the channel, service ID and label. Settings live in the platform’s LocalApplicationData/FMRadio directory. The old Windows stations.txt file remains readable.
+- **Recording** — During playback press Rec, choose a new .aac file, then press Rec again or Stop to finish. Files contain AAC-LC in ADTS, stereo 48 kHz at a target 192 kb/s, about 86 MB per hour. Playback volume does not affect the recording. DAB+ audio goes through welle-cli’s MP3 stream and is re-encoded. This is not a bit-perfect copy of the original broadcast.
+- **Switching** — Stop before changing band or station. A single dongle cannot receive both bands at once.
 
 ## Build and test
 
 Install the .NET 10 SDK. From the repository root run
 
+    dotnet run --project Desktop
     dotnet run --project Tests -c Release
-    dotnet publish App/FMRadio.csproj -c Release -r win-x64 --self-contained false -o release
+    dotnet run --project Tests -c Release -- --audio
+    dotnet run --project Preview
+    dotnet publish Desktop -c Release -r win-x64 --self-contained false -o release/windows
+    dotnet publish Desktop -c Release -p:UseAppHost=false -o release/portable
 
-Copy the RTL tools into release as above. The test executable exits nonzero on failure. It runs portable unit checks and a synthetic IQ-to-PCM and RDS integration test, including left and right channel isolation and loss of pilot. There is no automated Windows UI or hardware test.
+For a native launcher on other platforms replace win-x64 with linux-x64, linux-arm64, osx-x64 or osx-arm64 and use a separate output directory. External programs are installed separately. The legacy App project is the original FM-only WinForms client.
 
-For a hardware smoke test check stereo on a known station, wait for PS and scrolling station content, check RDS / INFO, retune while playing, save a preset, restart and recall it. Check STOP releases the dongle. Measure both FMRadio and rtl_sdr working sets in Task Manager.
+Tests include synthetic IQ through stereo PCM and RDS, service playlist parsing, and storage round trips. The optional --audio test writes a real recording from synthetic silence and inspects it with ffprobe. Preview renders both screens with Avalonia Headless and checks band switching. For a hardware smoke test tune a known FM station, confirm stereo and RDS, scan a known DAB+ multiplex, recall favorites after restart and play back recordings from both bands.
 
-## Signal path and coverage
+## Architecture
 
-rtl_sdr streams unsigned byte IQ to a managed FIR decimator and FM discriminator at 228 kHz. A 19 kHz pilot estimate reconstructs the stereo difference carrier. Weak pilot blends to mono. Receiver.Process returns the number of interleaved signed 16-bit samples at 48 kHz (L, R), before playback volume. A future recorder can copy those samples into a bounded queue feeding a WAV writer or a lossy encoder. Recording is not included.
+- Core contains the station and preset models and the managed FM and RDS algorithms.
+- Application owns scanning, playback and recording orchestration. Its interfaces define the tuner, audio outputs and preset storage.
+- Infrastructure implements those interfaces with external tools and local files. Samples are shared for one processing iteration. Only the monitor path applies gain.
+- Desktop contains the Avalonia UI. Program.cs wires the adapters into the application layer. The core and application layers have no GUI, process or third-party package dependencies.
+
+## RDS coverage
 
 RDS uses differential biphase detection and CRC offset checks for all four blocks. The display includes PS, PI, PTY, TP, TA, FM AF codes and clock time when received. Info shows DI bits, M/S, PTYN, ECC, the latest EON network ID/TP, RT+ tags announced via 3A and the latest valid raw group of each type. RadioText supports 2A/2B and A/B changes. Text uses the basic RDS character table and Segoe UI. Character availability depends on broadcast encoding.
 
 Partial RDS support. No error correction, automatic AF switching, complete AF list semantics, complete EON, TMC, arbitrary ODA decoding or enhanced Unicode RadioText. AF accumulates observed FM codes per PI. Flags start clear until received. Weak reception can leave stale data. No squelch. Timing and filters need field testing.
-
-Core and Tests target portable .NET 10. The GUI and WinMM output are Windows-specific. DAB+ could use the same compatible SDR driver with different tuning and sample rate, a separate OFDM and service decoder and HE-AAC audio. Simultaneous FM and Band III reception generally requires two independent tuners.
