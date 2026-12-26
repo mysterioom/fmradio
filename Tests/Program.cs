@@ -1,0 +1,72 @@
+using Radio;
+using static System.Math;
+
+static void Check(bool ok,string name)
+{
+    if(!ok) throw new Exception(name);
+    Console.WriteLine("PASS "+name);
+}
+
+var r=new Rds();
+r.Accept(1,0x410,0x0164,0x41fb);
+Check(r.Name=="Ać" && r.Status.Contains("TA ●") && r.Status.Contains("AF 2"),"PS, TA, AF");
+r.Accept(1,0x2000,0x4142,0x430d);
+Check(r.Text=="ABC","2A terminator");
+r.Accept(1,0x3000|22,0,0x4bd7);
+r.Accept(1,22<<11|8,1<<13|4,0);
+Check(r.Tags.Trim()=="Title ABC","RT+ ODA title");
+r.Accept(1,0x2810,1,0x4445);
+Check(r.Text=="DE","2B reset");
+r.Accept(2,0,0,0);
+Check(r.Text=="" && r.Name=="","PI change");
+
+// Build a continuous FM carrier with alternating left-only/right-only tones,
+// a pilot, and differentially encoded biphase RDS.
+List<int> signs=[];
+int sign=1;
+void Block(int word,int offset)
+{
+    int code=word<<10;
+    int rem=code;
+    while(rem>=1024) rem^=0x5b9<<(System.Numerics.BitOperations.Log2((uint)rem)-10);
+    code|=rem^offset;
+    for(int j=25;j>=0;j--)
+    {
+        if(((code>>j)&1)!=0) sign=-sign;
+        signs.Add(sign);
+    }
+}
+for(int j=0;j<20;j++)
+{
+    Block(0x1234,252); Block(j%4,408); Block(0,360); Block(0x464d,436);
+}
+var radio=new Receiver();
+double phase=0;
+long left=0,right=0;
+byte[] iq=new byte[22800];
+short[] pcm=new short[960];
+for(int chunk=0;chunk<150;chunk++)
+{
+    for(int j=0;j<11400;j++)
+    {
+        int n=11400*chunk+j;
+        double t=2*PI*n/1140000, p=19000*t;
+        double tone=.23*Sin(1000*t);
+        double data=signs[n/960]*(n%960<480?1:-1)*.04*Cos(3*p);
+        phase+=2*PI*75000/1140000*(tone*(1+(chunk<50?1:-1)*Sin(2*p))+
+            (chunk<100?.09*Sin(p):0)+data);
+        iq[2*j]=(byte)Round(127.5+110*Cos(phase));
+        iq[2*j+1]=(byte)Round(127.5+110*Sin(phase));
+    }
+    if(radio.Process(iq,pcm)!=960) throw new Exception("sample rate");
+    if(chunk%50<25) continue;
+    for(int j=0;j<960;j+=2)
+    {
+        left+=pcm[j]*pcm[j]; right+=pcm[j+1]*pcm[j+1];
+    }
+    if(chunk==49) Check(radio.Stereo && left>100*right,"left separation");
+    if(chunk==99) Check(radio.Stereo && right>100*left,"right separation");
+    if(chunk==149) Check(!radio.Stereo && left>0 && Abs(left-right)<left/100,"mono fallback");
+    if(chunk%50==49) left=right=0;
+}
+Check(radio.Station.Name=="FMFMFMFM","IQ to RDS");
