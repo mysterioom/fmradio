@@ -10,7 +10,7 @@ The screenshots use the real Avalonia controls with sample data. This is an expe
 
 ## Install
 
-1. Install the [.NET 10 runtime](https://dotnet.microsoft.com/download/dotnet/10.0) for your operating system and CPU. Extract the whole release archive. The Windows x64 build starts with FMRadio.exe. For the portable build, run `dotnet FMRadio.dll` in the extracted folder.
+1. Download the archive for your platform from [Releases](https://github.com/mysterioom/fmradio/releases) and extract it. Run `FMRadio.exe` on Windows or `./FMRadio` on Linux and macOS. Release archives include .NET 10. Only framework-dependent builds require a separate [.NET runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
 2. Install the external programs listed below. Keep their support libraries with them. Use trusted builds. Add the programs to PATH or place them beside FMRadio.dll. On macOS, launch from a terminal if Finder does not inherit the Homebrew path.
 3. Attach an antenna, connect the receiver and close other applications using it. Test device access with `rtl_test -s 1140000`, then stop the test with Ctrl+C before starting the radio.
 

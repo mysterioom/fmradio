@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Install audio tools
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg zip
+      - name: Test receiver and AAC recording
+        run: dotnet run --project Tests -c Release -- --audio
+      - name: Build self-contained packages
+        run: bash scripts/package.sh "$GITHUB_REF_NAME"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages
+          path: release/${{ github.ref_name }}/
+          if-no-files-found: error
+          compression-level: 0
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: packages
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c SHA256SUMS.txt
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+            --verify-tag --title "FMRadio $GITHUB_REF_NAME" "${flags[@]}" \
+            --notes "Extract the archive for your platform. .NET is included. Install FFmpeg with FFplay, rtl_sdr for FM and welle-cli for DAB+. Builds are unsigned. See the [installation guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md#install)." \
+            --generate-notes *.zip *.tar.gz SHA256SUMS.txt
