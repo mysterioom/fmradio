@@ -3,104 +3,251 @@ namespace Radio;
 public sealed class Rds
 {
     // EN 50067 basic character set, bytes 80..FF
-    const string Extended =
+    private const string Extended =
         "áàéèíìóòúùÑÇŞβ¡Ĳ" + "âäêëîïôöûüñçşğıĳ" +
         "ªα©‰Ğěňőπ€£$←↑→↓" + "º¹²³±İńűµ¿÷°¼½¾§" +
         "ÁÀÉÈÍÌÓÒÚÙŘČŠŽĐĿ" + "ÂÄÊËÎÏÔÖÛÜřčšžđŀ" +
         "ÃÅÆŒŷÝÕØÞŊŔĆŚŹŤð" + "ãåæœŵýõøþŋŕćśźťħ";
 
-    static char Decode(int b) => b switch {
-        >=128 => Extended[b-128], 13 => '\r', <32 or 127 => ' ',
-        36=>'¤', 94=>'―', 96=>'‖', 126=>'¯', _=>(char)b
-    };
-    readonly char[] ps = new char[8], rt = new char[64];
-    readonly SortedSet<int> af = [];
-    readonly string?[] groups = new string?[32];
-    int pi=-1, pty, textMode=-1, flags, di;
-    string clock="";
-    readonly char[] ptyName=new char[8];
-    int ptyFlag=-1, plusGroup=-1;
-    string tags="", network="", ecc="";
-    string Tag(int type,int start,int length)
-    {
-        if(type==0 || start+length>rt.Length)return "";
-        string value=new(rt,start,length);
-        if(value.Contains('\0')||value.Contains('\r'))return "";
-        return (type switch {1=>"Title",2=>"Album",4=>"Artist",_=>$"Tag {type}"})+" "+value+"  ";
-    }
-    public string Tags=>tags;
+    private const int TrafficProgramme = 0x400;
+    private const int TrafficAnnouncement = 0x10;
+    private const int Music = 0x08;
+    private readonly char[] serviceName = new char[8];
+    private readonly char[] radioText = new char[64];
+    private readonly char[] programmeTypeName = new char[8];
+    private readonly SortedSet<int> frequencies = [];
+    private readonly string?[] latestGroups = new string?[32];
+
+    private int programmeId = -1;
+    private int programmeType;
+    private int flags;
+    private int decoderInfo;
+    private int textMode = -1;
+    private int typeNameFlag = -1;
+    private int tagGroup = -1;
+    private string clock = "";
+    private string network = "";
+    private string countryCode = "";
+
     public int Count { get; private set; }
+    public string Tags { get; private set; } = "";
+    public string Name => ReadText(serviceName);
+    public string Text => ReadText(radioText);
 
-    static void Pair(char[] dest,int pos,int word)
-    {
-        dest[pos]=Decode(word>>8);
-        dest[pos+1]=Decode(word&255);
-    }
+    public string Status => programmeId < 0
+        ? "Searching for RDS…"
+        : $"PI {programmeId:X4}    PTY {programmeType:D2}    TP {Indicator(TrafficProgramme)}    " +
+          $"TA {Indicator(TrafficAnnouncement)}    AF {frequencies.Count}    {clock}";
 
-    void Frequency(int code)
+    public string Details
     {
-        if(code is >0 and <=204) af.Add(875+code);
-    }
-
-    public void Accept(int a,int b,int c,int d)
-    {
-        if(pi!=a)
+        get
         {
-            Array.Clear(ps); Array.Clear(rt); Array.Clear(groups);
-            af.Clear(); flags=di=0; clock=""; pi=a; textMode=-1;
-            Array.Clear(ptyName); plusGroup=ptyFlag=-1; tags=network=ecc="";
+            string alternatives = string.Join(", ", frequencies.Select(value => (value / 10.0).ToString("F1")));
+            string audio = (flags & Music) != 0 ? "Music" : "Speech";
+            return $"PTYN {ReadText(programmeTypeName)}   {countryCode}   {network}\r\n" +
+                   $"RT+ {Tags}\r\nAF MHz   {alternatives}\r\n" +
+                   $"DI {decoderInfo:X}    M/S {audio}    Groups {Count}\r\n" +
+                   string.Join("\r\n", latestGroups.Where(group => group != null));
         }
+    }
+
+    /// <summary>Consume a complete group after its four checkwords have been verified.</summary>
+    public void Accept(int a, int b, int c, int d)
+    {
+        if (programmeId != a)
+        {
+            ResetStation(a);
+        }
+
         Count++;
-        int type=b>>11, pos=b&3;
-        groups[type]=$"{type/2}{((type&1)==0?'A':'B')}   {a:X4} {b:X4} {c:X4} {d:X4}";
-        pty=(b>>5)&31;
-        flags=(flags&~1024)|(b&1024);
-        if(type==plusGroup)
+        // Block B starts with a four-bit group number and one version bit.
+        int group = b >> 11;
+        char version = (group & 1) == 0 ? 'A' : 'B';
+        latestGroups[group] = $"{group / 2}{version}   {a:X4} {b:X4} {c:X4} {d:X4}";
+        programmeType = (b >> 5) & 31;
+        flags = (flags & ~TrafficProgramme) | (b & TrafficProgramme);
+
+        if (group == tagGroup)
         {
-            tags=(b&8)==0 ? "" : Tag(((b&7)<<3)|(c>>13),(c>>7)&63,((c>>1)&63)+1)
-                +Tag(((c&1)<<5)|(d>>11),(d>>5)&63,(d&31)+1);
+            ReadTags(b, c, d);
         }
-        switch(type)
+
+        switch (group)
         {
-            case 0: case 1:
-                Pair(ps,pos*2,d);
-                flags=(flags&1024)|(b&24);
-                int mask=8>>pos;
-                di=(di&~mask)|((b&4)!=0?mask:0);
-                if(type==0){ Frequency(c>>8); Frequency(c&255); }
+            case 0 or 1: // 0A / 0B
+                ReadService(b, c, d);
                 break;
-            case 2 when (c&0x7000)==0: ecc=$"ECC {c&255:X2}"; break;
-            case 6 when d==0x4bd7: plusGroup=b&31; break;
-            case 20:
-                if(ptyFlag!=(b&16)){ Array.Clear(ptyName); ptyFlag=b&16; }
-                Pair(ptyName,(b&1)*4,c); Pair(ptyName,(b&1)*4+2,d);
+            case 2 when (c & 0x7000) == 0: // 1A, variant 0
+                countryCode = $"ECC {c & 255:X2}";
                 break;
-            case 28: case 29:
-                network=$"EON PI {d:X4} TP {(b>>4)&1}";
+            case 4 or 5: // 2A / 2B
+                ReadRadioText(b, c, d);
                 break;
-            case 4: case 5:
-                int mode=b&0x810;
-                if(mode!=textMode){ Array.Clear(rt); tags=""; textMode=mode; }
-                int index=(b&15)*(type==4?4:2);
-                if(type==4) Pair(rt,index,c);
-                Pair(rt,index+(type==4?2:0),d);
+            case 6 when d == 0x4BD7: // 3A announces the group carrying RadioText Plus.
+                tagGroup = b & 31;
                 break;
-            case 8:
-                int mjd=((b&3)<<15)|(c>>1), hour=((c&1)<<4)|(d>>12), minute=(d>>6)&63;
-                if(hour<24 && minute<60)
-                    clock=new DateTime(1858,11,17).AddDays(mjd).AddHours(hour)
-                        .AddMinutes(minute+((d&32)==0?30:-30)*(d&31)).ToString("yyyy-MM-dd HH:mm");
+            case 8: // 4A
+                ReadClock(b, c, d);
                 break;
-            case 31: flags=(flags&~16)|(b&16); break;
+            case 20: // 10A
+                ReadTypeName(b, c, d);
+                break;
+            case 28 or 29: // 14A / 14B
+                network = $"EON PI {d:X4} TP {(b >> 4) & 1}";
+                break;
+            case 31: // 15B
+                flags = (flags & ~TrafficAnnouncement) | (b & TrafficAnnouncement);
+                break;
         }
     }
 
-    public string Name => new string(ps).Replace('\0',' ').Trim();
-    public string Text => new string(rt).Split('\r')[0].Replace('\0',' ').Trim();
-    public string Status => pi<0 ? "Searching for RDS…" :
-        $"PI {pi:X4}    PTY {pty:D2}    TP {On(1024)}    TA {On(16)}    AF {af.Count}    {clock}";
-    string On(int bit)=>(flags&bit)!=0?"●":"○";
-    public string Details => $"PTYN {new string(ptyName).Replace('\0',' ')}   {ecc}   {network}\r\nRT+ {tags}\r\n"+$"AF MHz   {string.Join(", ",af.Select(x=>(x/10.0).ToString("F1")))}\r\n"+
-        $"DI {di:X}    M/S {((flags&8)!=0?"Music":"Speech")}    Groups {Count}\r\n"+
-        string.Join("\r\n",groups.Where(x=>x!=null));
+    private void ResetStation(int id)
+    {
+        programmeId = id;
+        flags = decoderInfo = 0;
+        textMode = typeNameFlag = tagGroup = -1;
+        clock = network = countryCode = Tags = "";
+        Array.Clear(serviceName);
+        Array.Clear(radioText);
+        Array.Clear(programmeTypeName);
+        Array.Clear(latestGroups);
+        frequencies.Clear();
+    }
+
+    private void ReadService(int b, int c, int d)
+    {
+        int segment = b & 3;
+        WritePair(serviceName, segment * 2, d);
+        flags = (flags & TrafficProgramme) | (b & (TrafficAnnouncement | Music));
+
+        // Each segment carries one of the four decoder identification bits.
+        int mask = 8 >> segment;
+        decoderInfo = (decoderInfo & ~mask) | ((b & 4) != 0 ? mask : 0);
+        if ((b & 0x800) == 0)
+        {
+            AddFrequency(c >> 8);
+            AddFrequency(c & 255);
+        }
+    }
+
+    private void AddFrequency(int code)
+    {
+        if (code is >= 1 and <= 204)
+        {
+            frequencies.Add(Fm.Minimum + code);
+        }
+    }
+
+    private void ReadRadioText(int b, int c, int d)
+    {
+        // A version change or an A/B toggle starts a new message. Keep the
+        // original character positions intact because RT+ tags refer to offsets.
+        int mode = b & 0x810;
+        if (mode != textMode)
+        {
+            Array.Clear(radioText);
+            Tags = "";
+            textMode = mode;
+        }
+
+        bool versionA = (b & 0x800) == 0;
+        int offset = (b & 15) * (versionA ? 4 : 2);
+        if (versionA)
+        {
+            WritePair(radioText, offset, c);
+            offset += 2;
+        }
+        WritePair(radioText, offset, d);
+    }
+
+    private void ReadTags(int b, int c, int d)
+    {
+        if ((b & 8) == 0)
+        {
+            Tags = "";
+            return;
+        }
+
+        // Two packed descriptors, each with a content type, start and length minus one.
+        string first = Tag(((b & 7) << 3) | (c >> 13), (c >> 7) & 63, ((c >> 1) & 63) + 1);
+        string second = Tag(((c & 1) << 5) | (d >> 11), (d >> 5) & 63, (d & 31) + 1);
+        Tags = first + second;
+    }
+
+    private string Tag(int type, int start, int length)
+    {
+        if (type == 0 || start + length > radioText.Length)
+        {
+            return "";
+        }
+
+        var value = radioText.AsSpan(start, length);
+        if (value.ContainsAny('\0', '\r'))
+        {
+            return "";
+        }
+
+        string label = type switch
+        {
+            1 => "Title",
+            2 => "Album",
+            4 => "Artist",
+            _ => $"Tag {type}"
+        };
+        return $"{label} {value}  ";
+    }
+
+    private void ReadTypeName(int b, int c, int d)
+    {
+        if (typeNameFlag != (b & 16))
+        {
+            Array.Clear(programmeTypeName);
+            typeNameFlag = b & 16;
+        }
+
+        int offset = (b & 1) * 4;
+        WritePair(programmeTypeName, offset, c);
+        WritePair(programmeTypeName, offset + 2, d);
+    }
+
+    private void ReadClock(int b, int c, int d)
+    {
+        // Modified Julian Date is followed by UTC and a signed half-hour offset.
+        int day = ((b & 3) << 15) | (c >> 1);
+        int hour = ((c & 1) << 4) | (d >> 12);
+        int minute = (d >> 6) & 63;
+        int offset = (d & 31) * ((d & 32) == 0 ? 30 : -30);
+        if (hour < 24 && minute < 60)
+        {
+            clock = new DateTime(1858, 11, 17).AddDays(day)
+                .AddHours(hour).AddMinutes(minute + offset).ToString("yyyy-MM-dd HH:mm");
+        }
+    }
+
+    private string Indicator(int bit) => (flags & bit) != 0 ? "●" : "○";
+
+    private static string ReadText(char[] buffer)
+    {
+        int end = Array.IndexOf(buffer, '\r');
+        return new string(buffer, 0, end < 0 ? buffer.Length : end).Replace('\0', ' ').Trim();
+    }
+
+    private static void WritePair(char[] destination, int offset, int word)
+    {
+        destination[offset] = Decode(word >> 8);
+        destination[offset + 1] = Decode(word & 255);
+    }
+
+    private static char Decode(int value) => value switch
+    {
+        >= 128 => Extended[value - 128],
+        13 => '\r',
+        < 32 or 127 => ' ',
+        36 => '¤',
+        94 => '―',
+        96 => '‖',
+        126 => '¯',
+        _ => (char)value
+    };
 }

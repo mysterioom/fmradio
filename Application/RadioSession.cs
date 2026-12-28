@@ -1,34 +1,24 @@
+using System.Buffers.Binary;
+
 namespace Radio.Application;
 
-public record Reception(string Name, string Text, string Status, string Details, bool Stereo);
-public interface ITuner
-{
-    // Interleaved s16le stereo, 48 kHz. Memory is valid until the next iteration.
-    IAsyncEnumerable<ReadOnlyMemory<byte>> Receive(Station station, IProgress<Reception> display, CancellationToken token);
-    Task<IReadOnlyList<Programme>> Scan(string channel, CancellationToken token);
-}
-
-public interface IAudioSink : IAsyncDisposable
-{
-    ValueTask Write(ReadOnlyMemory<byte> pcm, CancellationToken token);
-}
-
-public interface IAudioFactory
-{
-    IAudioSink OpenPlayer();
-    IAudioSink OpenRecorder(string path);
-}
-
-public interface IPresetStore
-{
-    Presets Load(bool digital);
-    void Save(Presets bank);
-}
-
+/// <summary>Routes one tuner stream to playback and an optional pre-volume recorder.</summary>
 public sealed class RadioSession(ITuner tuner, IAudioFactory audio)
 {
-    public volatile int Volume = 50;
-    public volatile string? RecordingPath;
+    private volatile int volume = 50;
+    public int Volume
+    {
+        get => volume;
+        set => volume = Math.Clamp(value, 0, 100);
+    }
+
+    // Only publish the requested path across threads. The audio worker owns the encoder.
+    private volatile string? recordingPath;
+    public string? RecordingPath
+    {
+        get => recordingPath;
+        set => recordingPath = value;
+    }
 
     public async Task Scan(IEnumerable<string> channels, IProgress<string> progress,
         IProgress<IReadOnlyList<Programme>> results, CancellationToken token)
@@ -56,13 +46,31 @@ public sealed class RadioSession(ITuner tuner, IAudioFactory audio)
                 {
                     var previous = encoder;
                     encoder = null;
-                    if (previous != null) await previous.DisposeAsync();
+                    if (previous != null)
+                    {
+                        await previous.DisposeAsync();
+                    }
                     encoder = requested == null ? null : audio.OpenRecorder(requested);
                     active = requested;
                 }
-                if (encoder != null) await encoder.Write(pcm, CancellationToken.None);
-                if (scaled.Length < pcm.Length) scaled = new byte[pcm.Length];
-                Scale(pcm.Span, scaled, Math.Clamp(Volume, 0, 100));
+                if (encoder != null)
+                {
+                    await encoder.Write(pcm, CancellationToken.None);
+                }
+
+                // Never scale the borrowed buffer in place. At unity gain it can pass straight through.
+                int gain = Volume;
+                if (gain == 100)
+                {
+                    await player.Write(pcm, token);
+                    continue;
+                }
+
+                if (scaled.Length < pcm.Length)
+                {
+                    scaled = new byte[pcm.Length];
+                }
+                Scale(pcm.Span, scaled, gain);
                 await player.Write(scaled.AsMemory(0, pcm.Length), token);
             }
             token.ThrowIfCancellationRequested();
@@ -76,16 +84,19 @@ public sealed class RadioSession(ITuner tuner, IAudioFactory audio)
         finally
         {
             RecordingPath = null;
-            if (encoder != null) await encoder.DisposeAsync();
+            if (encoder != null)
+            {
+                await encoder.DisposeAsync();
+            }
         }
     }
 
-    static void Scale(ReadOnlySpan<byte> input, Span<byte> output, int volume)
+    private static void Scale(ReadOnlySpan<byte> input, Span<byte> output, int volume)
     {
         for (int i = 0; i < input.Length; i += 2)
         {
-            var sample = System.Buffers.Binary.BinaryPrimitives.ReadInt16LittleEndian(input[i..]);
-            System.Buffers.Binary.BinaryPrimitives.WriteInt16LittleEndian(output[i..], (short)(sample * volume / 100));
+            var sample = BinaryPrimitives.ReadInt16LittleEndian(input[i..]);
+            BinaryPrimitives.WriteInt16LittleEndian(output[i..], (short)(sample * volume / 100));
         }
     }
 }

@@ -1,7 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../Desktop/RadioDesktop.csproj"/>
-    <PackageReference Include="Avalonia.Headless" Version="11.3.8"/>
+    <ProjectReference Include="../Desktop/RadioDesktop.csproj" />
+    <PackageReference Include="Avalonia.Headless" Version="11.3.8" />
   </ItemGroup>
 </Project>

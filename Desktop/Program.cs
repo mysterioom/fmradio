@@ -19,12 +19,19 @@ public sealed class RadioApp : Avalonia.Application
         Styles.Add(new FluentTheme());
     }
 
+    internal static RadioSession CreateSession() => new(new RtlTuner(), new FFmpegAudio());
+
+    internal static IPresetStore CreateStore()
+    {
+        string root = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+        return new FilePresets(Path.Combine(root, "FMRadio"));
+    }
+
     public override void OnFrameworkInitializationCompleted()
     {
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
         {
-            string folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "FMRadio");
-            desktop.MainWindow = new Dashboard(new RadioSession(new RtlTuner(), new FFmpegAudio()), new FilePresets(folder));
+            desktop.MainWindow = new Dashboard();
         }
         base.OnFrameworkInitializationCompleted();
     }

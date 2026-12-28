@@ -1,18 +1,20 @@
 using System.Diagnostics;
-using Radio.Application;
 
 namespace Radio.Infrastructure;
 
+/// <summary>Owns a single native child process and drains its diagnostic pipe.</summary>
 internal sealed class Tool : IDisposable
 {
-    readonly Process process = new();
-    volatile string? lastError;
+    private readonly Process process = new();
+    private volatile string? lastError;
+
     public Stream Output => process.StandardOutput.BaseStream;
     public Stream Input => process.StandardInput.BaseStream;
 
     public Tool(string name, bool sink, params string[] arguments)
     {
-        string local = Path.Combine(AppContext.BaseDirectory, OperatingSystem.IsWindows() ? name + ".exe" : name);
+        string binary = OperatingSystem.IsWindows() ? name + ".exe" : name;
+        string local = Path.Combine(AppContext.BaseDirectory, binary);
         process.StartInfo = new ProcessStartInfo(File.Exists(local) ? local : name)
         {
             UseShellExecute = false,
@@ -21,70 +23,94 @@ internal sealed class Tool : IDisposable
             RedirectStandardOutput = !sink,
             RedirectStandardError = true
         };
-        foreach (var arg in arguments) process.StartInfo.ArgumentList.Add(arg);
-        process.ErrorDataReceived += (_, e) => { if (!string.IsNullOrWhiteSpace(e.Data)) lastError = e.Data; };
+
+        // ArgumentList preserves spaces and native quoting rules without a shell.
+        foreach (var argument in arguments)
+        {
+            process.StartInfo.ArgumentList.Add(argument);
+        }
+
+        process.ErrorDataReceived += (_, e) =>
+        {
+            if (!string.IsNullOrWhiteSpace(e.Data))
+            {
+                lastError = e.Data;
+            }
+        };
+
         try
         {
             process.Start();
             process.BeginErrorReadLine();
-            if (name == "welle-cli") process.BeginOutputReadLine();
+            if (name == "welle-cli")
+            {
+                // The server sends audio over HTTP. Drain stdout to prevent a blocked writer.
+                process.BeginOutputReadLine();
+            }
         }
-        catch { Dispose(); throw; }
+        catch
+        {
+            Dispose();
+            throw;
+        }
     }
 
     public void Check()
     {
-        if (process.HasExited) throw new IOException(lastError ?? $"{process.StartInfo.FileName} exited ({process.ExitCode}).");
+        if (process.HasExited)
+        {
+            throw new IOException(lastError ?? $"{process.StartInfo.FileName} exited ({process.ExitCode}).");
+        }
     }
 
     public async Task Finish()
     {
         Input.Close();
         using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));
-        try { await process.WaitForExitAsync(timeout.Token); }
-        catch (OperationCanceledException) { throw new IOException("Timed out finalizing audio."); }
-        if (process.ExitCode != 0) Check();
+        try
+        {
+            await process.WaitForExitAsync(timeout.Token);
+        }
+        catch (OperationCanceledException error)
+        {
+            throw new IOException("Timed out finalizing audio.", error);
+        }
+
+        if (process.ExitCode != 0)
+        {
+            Check();
+        }
     }
 
     public void Kill()
     {
-        try { if (!process.HasExited) process.Kill(); }
-        catch (InvalidOperationException) { }
+        try
+        {
+            if (!process.HasExited)
+            {
+                process.Kill();
+            }
+        }
+        catch (InvalidOperationException)
+        {
+            // The process may exit between checking its state and calling Kill.
+        }
     }
 
     public void Dispose()
     {
         Kill();
-        try { process.WaitForExit(2000); }
-        catch (InvalidOperationException) { }
-        process.Dispose();
-    }
-}
-
-public sealed class FFmpegAudio : IAudioFactory
-{
-    static readonly string[] Format = ["-v", "error", "-f", "s16le", "-ar", "48000", "-ch_layout", "stereo", "-i", "pipe:0"];
-    public IAudioSink OpenPlayer() => new Sink(new Tool("ffplay", true,
-        ["-nodisp", "-autoexit", "-probesize", "32", "-analyzeduration", "1", .. Format]), false);
-
-    public IAudioSink OpenRecorder(string path) => new Sink(new Tool("ffmpeg", true,
-        ["-n", .. Format, "-c:a", "aac", "-b:a", "192k", "-f", "adts", Path.GetFullPath(path)]), true);
-
-    sealed class Sink(Tool tool, bool finalize) : IAudioSink
-    {
-        public async ValueTask Write(ReadOnlyMemory<byte> pcm, CancellationToken token)
+        try
         {
-            tool.Check();
-            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(token);
-            timeout.CancelAfter(TimeSpan.FromSeconds(5));
-            using var registration = timeout.Token.Register(tool.Kill);
-            await tool.Input.WriteAsync(pcm, timeout.Token);
+            process.WaitForExit(2000);
         }
-
-        public async ValueTask DisposeAsync()
+        catch (InvalidOperationException)
         {
-            try { if (finalize) await tool.Finish(); }
-            finally { tool.Dispose(); }
+            // Start failed before the OS assigned a process handle.
+        }
+        finally
+        {
+            process.Dispose();
         }
     }
 }

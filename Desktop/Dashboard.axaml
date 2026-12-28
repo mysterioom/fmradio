@@ -1,0 +1,119 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:radio="using:Radio.Desktop"
+        x:Class="Radio.Desktop.Dashboard"
+        FontFamily="Segoe UI, DejaVu Sans, Arial" Title="FM Radio" Width="654" Height="268" CanResize="False"
+        Background="#14171A" Foreground="#E1E4E6">
+    <Window.Styles>
+        <Style Selector="Button">
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="CornerRadius" Value="5"/>
+            <Setter Property="BorderBrush" Value="#090A0B"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="4,0"/>
+            <Setter Property="Height" Value="34"/>
+            <Setter Property="Background">
+                <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                    <GradientStop Color="#50555B" Offset="0"/>
+                    <GradientStop Color="#34383E" Offset=".10"/>
+                    <GradientStop Color="#202328" Offset="1"/>
+                </LinearGradientBrush>
+            </Setter>
+        </Style>
+        <Style Selector="Button.active">
+            <Setter Property="Foreground" Value="#FFBF67"/>
+            <Setter Property="BorderBrush" Value="#B07437"/>
+        </Style>
+        <Style Selector="Button.recording">
+            <Setter Property="Foreground" Value="#FF8075"/>
+        </Style>
+        <Style Selector="Button.memory">
+            <Setter Property="Height" Value="44"/>
+        </Style>
+        <Style Selector="TextBlock.caption">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="#C0C7CA"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="LetterSpacing" Value="1.5"/>
+        </Style>
+        <Style Selector="TextBlock.lcd">
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="#FFC373"/>
+        </Style>
+    </Window.Styles>
+
+    <Border BorderBrush="#41454A" BorderThickness="1" Padding="13,12">
+        <Border.Background>
+            <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                <GradientStop Color="#30353A" Offset="0"/>
+                <GradientStop Color="#171A1D" Offset=".63"/>
+                <GradientStop Color="#202327" Offset="1"/>
+            </LinearGradientBrush>
+        </Border.Background>
+        <Grid RowDefinitions="143,34,44" RowSpacing="10">
+            <Grid ColumnDefinitions="104,*,104" ColumnSpacing="10">
+                <StackPanel VerticalAlignment="Center">
+                    <radio:RotaryDial x:Name="VolumeDial" AutomationProperties.Name="Volume"
+                                      ToolTip.Tip="Drag vertically, scroll or use arrow keys"/>
+                    <TextBlock Classes="caption" x:Name="VolumeLabel"/>
+                </StackPanel>
+
+                <Border Grid.Column="1" CornerRadius="7" Background="#090C0D"
+                        BorderThickness="3" BorderBrush="#0B0D0E" Padding="13,7">
+                    <Grid RowDefinitions="19,47,25,16,20">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <TextBlock x:Name="BandLabel" Classes="lcd" FontSize="11" LetterSpacing="2"/>
+                            <TextBlock x:Name="Mode" Grid.Column="1" Classes="lcd" FontSize="11" LetterSpacing="1.5"/>
+                        </Grid>
+                        <Grid Grid.Row="1" ColumnDefinitions="Auto,*" ColumnSpacing="14">
+                            <TextBlock x:Name="Frequency" Classes="lcd" FontSize="36" FontWeight="SemiBold"
+                                       ToolTip.Tip="Click to enter an FM frequency or choose a DAB channel"
+                                       Cursor="Hand"/>
+                            <TextBlock x:Name="StationName" Grid.Column="1" Classes="lcd" FontSize="21"
+                                       HorizontalAlignment="Right" FontWeight="Medium"/>
+                        </Grid>
+                        <TextBlock x:Name="Message" Classes="lcd" Grid.Row="2" FontSize="15"/>
+                        <Canvas x:Name="Scale" Grid.Row="3" ClipToBounds="True"/>
+                        <TextBlock x:Name="Status" Classes="lcd" Grid.Row="4" FontSize="11"/>
+                    </Grid>
+                </Border>
+
+                <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                    <radio:RotaryDial x:Name="TuningDial" AutomationProperties.Name="Tuning"
+                                      ToolTip.Tip="Drag vertically, scroll or use arrow keys"/>
+                    <TextBlock Classes="caption" Text="TUNE"/>
+                </StackPanel>
+            </Grid>
+
+            <Grid Grid.Row="1" ColumnDefinitions="58,65,84,72,*,64,67" ColumnSpacing="5">
+                <Button x:Name="FmKey" Content="FM"/>
+                <Button x:Name="DabKey" Grid.Column="1" Content="DAB+"/>
+                <Button x:Name="PlayKey" Grid.Column="2" Content="PLAY"/>
+                <Button x:Name="RecordKey" Grid.Column="3" Content="REC"/>
+                <Grid Grid.Column="4">
+                    <Grid x:Name="FmControls" ColumnDefinitions="*,*" ColumnSpacing="5">
+                        <Button x:Name="TuneKey" Content="TUNE"/>
+                        <Button x:Name="InfoKey" Grid.Column="1" Content="RDS"/>
+                    </Grid>
+                    <Grid x:Name="DabControls" ColumnDefinitions="*,*,*" ColumnSpacing="4">
+                        <Button x:Name="ScanKey" Content="SCAN" ToolTip.Tip="Scan selected channel"/>
+                        <Button x:Name="AutoKey" Grid.Column="1" Content="AUTO" ToolTip.Tip="Scan all channels"/>
+                        <Button x:Name="ListKey" Grid.Column="2" Content="LIST" ToolTip.Tip="Select a service"/>
+                    </Grid>
+                </Grid>
+                <Button x:Name="SaveKey" Grid.Column="5" Content="SAVE"/>
+                <Button x:Name="ClearKey" Grid.Column="6" Content="CLEAR"/>
+            </Grid>
+            <Grid Grid.Row="2" ColumnDefinitions="*,88" ColumnSpacing="8">
+                <Grid x:Name="Memory" ColumnDefinitions="*,*,*,*,*" ColumnSpacing="5"/>
+                <Button x:Name="BankKey" Grid.Column="1" Classes="memory" ToolTip.Tip="Next preset bank"/>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

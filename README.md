@@ -29,11 +29,13 @@ DAB+ requires a working welle-cli binary on the host. Availability varies by pla
 
 ## Listen and record
 
-- **FM** — Tune 87.5–108 MHz in 100 kHz steps, then press Play. The decoder uses 50 µs de-emphasis and blends to mono when the stereo pilot is weak. Start with low volume. RDS Info opens a snapshot of decoded fields.
-- **DAB+** — Select a channel such as 11B and press Scan, or use Auto Scan for the 38 standard blocks from 5A through 13F. Allow roughly four minutes for a full sweep. Stop cancels the sweep and keeps the services found so far. Select a service in the list and press Play. Weak multiplexes may require a repeat scan.
-- **Favorites** — Choose Save, then a slot. Clear works the same way. Click a saved slot while idle to tune and play. There are 20 FM and 10 independent DAB+ slots. Each digital favorite stores the channel, service ID and label. Settings live in the platform’s LocalApplicationData/FMRadio directory. The old Windows stations.txt file remains readable.
+The 654 × 268 desktop panel has two rotary controls. Drag vertically, use the mouse wheel or focus a dial and press the arrow keys. VOL changes the monitor level. TUNE changes the FM frequency or the DAB channel. Click the large frequency or channel readout for direct entry.
+
+- **FM** — Tune 87.5–108 MHz in 100 kHz steps, then press PLAY. You can retune during playback unless you are recording. The decoder uses 50 µs de-emphasis and blends to mono when the stereo pilot is weak. Start with low volume. RDS opens a snapshot of decoded fields.
+- **DAB+** — Select a channel such as 11B and press SCAN, or use AUTO for the 38 standard blocks from 5A through 13F. Allow roughly four minutes for a full sweep. Stop cancels the sweep and keeps the services found so far. Press LIST to choose a service, then PLAY. Weak multiplexes may require a repeat scan.
+- **Favorites** — BANK cycles through sets of five keys. Press SAVE or CLEAR, then the desired key. Press the same action again to cancel. A saved key starts playback when idle. There are 20 FM and 10 independent DAB+ slots. Each digital favorite stores the channel, service ID and label. Settings live in the platform’s LocalApplicationData/FMRadio directory. The old Windows stations.txt file remains readable.
 - **Recording** — During playback press Rec, choose a new .aac file, then press Rec again or Stop to finish. Files contain AAC-LC in ADTS, stereo 48 kHz at a target 192 kb/s, about 86 MB per hour. Playback volume does not affect the recording. DAB+ audio goes through welle-cli’s MP3 stream and is re-encoded. This is not a bit-perfect copy of the original broadcast.
-- **Switching** — Stop before changing band or station. A single dongle cannot receive both bands at once.
+- **Switching** — Stop before changing bands or switching DAB+ services. Finish recording before retuning. A single dongle cannot receive both bands at once.
 
 ## Build and test
 
@@ -48,14 +50,18 @@ Install the .NET 10 SDK. From the repository root run
 
 For a native launcher on other platforms replace win-x64 with linux-x64, linux-arm64, osx-x64 or osx-arm64 and use a separate output directory. External programs are installed separately. The legacy App project is the original FM-only WinForms client.
 
-Tests include synthetic IQ through stereo PCM and RDS, service playlist parsing, and storage round trips. The optional --audio test writes a real recording from synthetic silence and inspects it with ffprobe. Preview renders both screens with Avalonia Headless and checks band switching. For a hardware smoke test tune a known FM station, confirm stereo and RDS, scan a known DAB+ multiplex, recall favorites after restart and play back recordings from both bands.
+Tests include synthetic IQ through stereo PCM and RDS, service playlist parsing, and storage round trips. The optional --audio test writes a real recording from synthetic silence and inspects it with ffprobe. Preview renders both screens with Avalonia Headless and checks band switching and preset paging. For a hardware smoke test tune a known FM station, confirm stereo and RDS, scan a known DAB+ multiplex, recall favorites after restart and play back recordings from both bands.
 
 ## Architecture
 
-- Core contains the station and preset models and the managed FM and RDS algorithms.
+- Core contains station and preset models, a vectorized FIR filter with a scalar fallback, the FM discriminator, the stereo decoder and RDS demodulation and parsing.
 - Application owns scanning, playback and recording orchestration. Its interfaces define the tuner, audio outputs and preset storage.
 - Infrastructure implements those interfaces with external tools and local files. Samples are shared for one processing iteration. Only the monitor path applies gain.
-- Desktop contains the Avalonia UI. Program.cs wires the adapters into the application layer. The core and application layers have no GUI, process or third-party package dependencies.
+- Desktop separates the Avalonia layout (Dashboard.axaml), rotary controls, dialogs and preset handling. Program.cs wires the adapters into the application layer. The core and application layers have no GUI, process or third-party package dependencies.
+
+The repository's .editorconfig defines C# and project file formatting. Keep comments in English. To check whitespace from the root with a POSIX shell, run
+
+    dotnet format whitespace --folder --include */*.cs --verify-no-changes
 
 ## RDS coverage
 
