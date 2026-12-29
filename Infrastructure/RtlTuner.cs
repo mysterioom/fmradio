@@ -58,7 +58,9 @@ public sealed class RtlTuner : ITuner
             int received = await ReadBlock(rtl.Output, iq, token);
             if (received == 0)
             {
-                throw new IOException("RTL-SDR disconnected while streaming. Check the USB connection and restart playback.");
+                const string message = "RTL-SDR disconnected while streaming. Check the USB connection and restart playback.";
+                FileLog.Error(message);
+                throw new IOException(message);
             }
 
             // A device can return a short final block when it disconnects. Process

@@ -68,3 +68,10 @@ The repository's .editorconfig defines C# and project file formatting. Keep comm
 RDS uses differential biphase detection and CRC offset checks for all four blocks. The display includes PS, PI, PTY, TP, TA, FM AF codes and clock time when received. Info shows DI bits, M/S, PTYN, ECC, the latest EON network ID/TP, RT+ tags announced via 3A and the latest valid raw group of each type. RadioText supports 2A/2B and A/B changes. Text uses the basic RDS character table and Segoe UI. Character availability depends on broadcast encoding.
 
 Partial RDS support. No error correction, automatic AF switching, complete AF list semantics, complete EON, TMC, arbitrary ODA decoding or enhanced Unicode RadioText. AF accumulates observed FM codes per PI. Flags start clear until received. Weak reception can leave stale data. No squelch. Timing and filters need field testing.
+
+
+## Logs and macOS app name
+
+The desktop app is named **FM Radio** in Avalonia's application metadata. On macOS this sets the process name used by the native desktop integration. The published macOS archive is still a command-line app bundle rather than a signed `.app`, so Finder/Dock presentation can depend on how the executable is launched.
+
+Application and native-tool errors are written to `FMRadio/logs/fmradio.log` under the operating system's per-user application data directory. The active log is capped at about 1 MiB and the previous log is kept as `fmradio.log.1`. If the directory is not writable, logging is skipped and radio playback continues.

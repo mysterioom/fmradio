@@ -3,6 +3,7 @@ using Avalonia.Controls;
 using Avalonia.Media;
 using Avalonia.Platform.Storage;
 using Radio.Application;
+using Radio.Infrastructure;
 
 namespace Radio.Desktop;
 
@@ -343,6 +344,7 @@ public sealed partial class Dashboard : Window
 
     private void ShowError(Exception error)
     {
+        FileLog.Error("Radio operation failed.", error);
         Message.Text = error.Message;
         ToolTip.SetTip(Message, error.Message);
     }

@@ -15,6 +15,7 @@ public sealed class RadioApp : Avalonia.Application
 
     public override void Initialize()
     {
+        Name = "FM Radio";
         RequestedThemeVariant = ThemeVariant.Dark;
         Styles.Add(new FluentTheme());
     }

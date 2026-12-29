@@ -35,6 +35,7 @@ internal sealed class Tool : IDisposable
             if (!string.IsNullOrWhiteSpace(e.Data))
             {
                 lastError = e.Data;
+                FileLog.Error($"{process.StartInfo.FileName}: {e.Data}");
             }
         };
 
@@ -59,7 +60,9 @@ internal sealed class Tool : IDisposable
     {
         if (process.HasExited)
         {
-            throw new IOException(lastError ?? $"{process.StartInfo.FileName} exited ({process.ExitCode}).");
+            string message = lastError ?? $"{process.StartInfo.FileName} exited ({process.ExitCode}).";
+            FileLog.Error(message);
+            throw new IOException(message);
         }
     }
 
