@@ -231,7 +231,7 @@ public sealed partial class Dashboard : Window
 
         using var job = new CancellationTokenSource();
         active = job;
-        retunes = channels == null && !digital ? Channel.CreateUnbounded<Station>() : null;
+        retunes = channels == null && !digital ? System.Threading.Channels.Channel.CreateUnbounded<Station>() : null;
         FileLog.Info(channels == null ? $"Starting playback for {station}." : "Starting DAB scan.");
         scanning = channels != null;
         SetPresetAction(PresetAction.Recall);
