@@ -25,7 +25,7 @@ public sealed class RtlTuner : ITuner
     {
         using var multiplex = new Multiplex(service.Channel);
         await multiplex.WaitFor(service.Id, token);
-        using var decoder = new Tool("ffmpeg", false,
+        using var decoder = new Tool("ffmpeg", false, null,
             "-nostdin", "-v", "error", "-rw_timeout", "8000000", "-i", multiplex.StreamUrl(service.Id),
             "-f", "s16le", "-ar", "48000", "-ac", "2", "pipe:1");
         using var stop = token.Register(decoder.Kill);
@@ -42,7 +42,7 @@ public sealed class RtlTuner : ITuner
     private async IAsyncEnumerable<ReadOnlyMemory<byte>> ReceiveFm(
         Fm frequency, IProgress<Reception> display, [EnumeratorCancellation] CancellationToken token)
     {
-        using var rtl = new Tool("rtl_sdr", false, "-f", (frequency.Tenths * 100_000).ToString(),
+        using var rtl = new Tool("rtl_sdr", false, null, "-f", (frequency.Tenths * 100_000).ToString(),
             "-s", InputRate.ToString(), "-b", UsbBlockBytes.ToString(), "-");
         using var stop = token.Register(rtl.Kill);
         var receiver = new Receiver(InputRate);

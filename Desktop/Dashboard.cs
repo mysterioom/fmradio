@@ -11,11 +11,13 @@ public sealed partial class Dashboard : Window
 {
     private readonly RadioSession session;
     private readonly IPresetStore store;
+    private readonly IRadioSettingsStore settingsStore;
+    private readonly RadioSettings settings;
     private readonly List<Programme> services = [];
     private readonly Border needle = new() { Width = 3, Height = 14, Background = Brushes.Orange };
 
     private bool digital;
-    private int frequency = 995;
+    private int frequency;
     private int channelIndex;
     private Programme? programme;
     private Reception? reception;
@@ -34,10 +36,26 @@ public sealed partial class Dashboard : Window
     {
     }
 
-    public Dashboard(RadioSession session, IPresetStore store)
+    public Dashboard(RadioSession session, IPresetStore store, IRadioSettingsStore? settingsStore = null)
     {
         this.session = session;
         this.store = store;
+        this.settingsStore = settingsStore ?? store as IRadioSettingsStore
+            ?? throw new ArgumentException("A settings store is required.", nameof(settingsStore));
+        settings = this.settingsStore.LoadSettings();
+        frequency = Math.Clamp(settings.FmTenths, Fm.Minimum, Fm.Maximum);
+        channelIndex = Math.Max(0, Programme.Channels.IndexOf(settings.DabChannel));
+        if (settings.Digital && !string.IsNullOrWhiteSpace(settings.DabServiceId))
+        {
+            programme = new Programme(settings.DabChannel, settings.DabServiceId, settings.DabServiceId);
+            services.Add(programme);
+        }
+        if (!Receiver.SupportedInputRates.Contains(settings.SampleRate))
+        {
+            settings.SampleRate = Receiver.SupportedInputRates[^1];
+        }
+        session.SampleRate = settings.SampleRate;
+        session.OutputDevice = settings.OutputDevice;
         InitializeComponent();
         CreateScale();
         CreatePresetKeys();
@@ -49,6 +67,7 @@ public sealed partial class Dashboard : Window
         TuneKey.Click += async (_, _) => await EnterFrequency();
         Frequency.PointerPressed += async (_, _) => await EnterFrequency();
         InfoKey.Click += (_, _) => ShowDetails();
+        SettingsKey.Click += async (_, _) => await ShowSettings();
         ScanKey.Click += (_, _) => Start([Channel]);
         AutoKey.Click += (_, _) => Start(Programme.Channels);
         ListKey.Click += async (_, _) => await SelectService();
@@ -57,7 +76,7 @@ public sealed partial class Dashboard : Window
         Closing += OnClosing;
 
         AdjustVolume(0);
-        SwitchBand(false);
+        SwitchBand(settings.Digital);
     }
 
     private void CreateScale()
@@ -84,6 +103,8 @@ public sealed partial class Dashboard : Window
     private void SwitchBand(bool useDab)
     {
         digital = useDab;
+        settings.Digital = useDab;
+        PersistSettings();
         FmKey.Classes.Set("active", !digital);
         DabKey.Classes.Set("active", digital);
         FmControls.IsVisible = !digital;
@@ -113,6 +134,8 @@ public sealed partial class Dashboard : Window
     private void SelectChannel(int index)
     {
         channelIndex = index;
+        settings.DabChannel = Channel;
+        PersistSettings();
         programme = services.FirstOrDefault(item => item.Channel == Channel);
         RefreshDisplay();
     }
@@ -125,6 +148,8 @@ public sealed partial class Dashboard : Window
         }
 
         frequency = tenths;
+        settings.FmTenths = tenths;
+        PersistSettings();
         RefreshDisplay();
         if (active != null)
         {
@@ -166,6 +191,7 @@ public sealed partial class Dashboard : Window
         bool canTune = idle || (!digital && !Recording);
         FmKey.IsEnabled = DabKey.IsEnabled = idle;
         TuneKey.IsEnabled = TuningDial.IsEnabled = canTune;
+        SettingsKey.IsEnabled = idle;
         DabControls.IsEnabled = idle;
         SaveKey.IsEnabled = ClearKey.IsEnabled = !scanning;
         PlayKey.Content = idle ? "PLAY" : "STOP";
@@ -349,6 +375,72 @@ public sealed partial class Dashboard : Window
         {
             ShowError(error);
         }
+    }
+
+    private void PersistSettings()
+    {
+        try
+        {
+            settingsStore.SaveSettings(settings);
+        }
+        catch (Exception error)
+        {
+            FileLog.Error("Could not save radio settings.", error);
+        }
+    }
+
+    private async Task ShowSettings()
+    {
+        if (active != null)
+        {
+            Message.Text = "Stop playback before changing audio settings.";
+            return;
+        }
+
+        var rates = new ComboBox
+        {
+            ItemsSource = new[] { 684_000, 912_000, 1_140_000 },
+            SelectedItem = session.SampleRate
+        };
+        var device = new ComboBox
+        {
+            IsEditable = true,
+            ItemsSource = new[] { "Default system output" },
+            SelectedItem = string.IsNullOrWhiteSpace(session.OutputDevice)
+                ? "Default system output" : session.OutputDevice
+        };
+        var panel = new StackPanel
+        {
+            Spacing = 8,
+            Children =
+            {
+                new TextBlock { Text = "RTL-SDR sample rate" }, rates,
+                new TextBlock { Text = "Audio output device (SDL device name)" }, device
+            }
+        };
+
+        var save = new Button { Content = "Apply" };
+        var dialog = new Window
+        {
+            Title = "Audio settings",
+            Width = 340,
+            SizeToContent = SizeToContent.Height,
+            CanResize = false,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            Content = new StackPanel { Margin = new Thickness(14), Spacing = 12, Children = { panel, save } }
+        };
+        save.Click += (_, _) => dialog.Close(true);
+        if (!await dialog.ShowDialog<bool>(this)) return;
+
+        if (rates.SelectedItem is int sampleRate)
+        {
+            session.SampleRate = sampleRate;
+            settings.SampleRate = sampleRate;
+        }
+        session.OutputDevice = device.Text == "Default system output" ? "" : device.Text?.Trim() ?? "";
+        settings.OutputDevice = session.OutputDevice;
+        PersistSettings();
+        Message.Text = $"Audio settings saved · {settings.SampleRate / 1000} kHz";
     }
 
     private void ShowError(Exception error)

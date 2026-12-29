@@ -6,6 +6,16 @@ namespace Radio.Application;
 public sealed class RadioSession(ITuner tuner, IAudioFactory audio)
 {
     private volatile int volume = 50;
+    public int SampleRate
+    {
+        get => tuner.InputRate;
+        set => tuner.InputRate = value;
+    }
+    public string OutputDevice
+    {
+        get => audio.OutputDevice;
+        set => audio.OutputDevice = value;
+    }
     public int Volume
     {
         get => volume;

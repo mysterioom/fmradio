@@ -97,9 +97,10 @@
                 <Button x:Name="PlayKey" Grid.Column="2" Content="PLAY"/>
                 <Button x:Name="RecordKey" Grid.Column="3" Content="REC"/>
                 <Grid Grid.Column="4">
-                    <Grid x:Name="FmControls" ColumnDefinitions="*,*" ColumnSpacing="5">
+                    <Grid x:Name="FmControls" ColumnDefinitions="*,*,*" ColumnSpacing="5">
                         <Button x:Name="TuneKey" Content="TUNE"/>
                         <Button x:Name="InfoKey" Grid.Column="1" Content="RDS"/>
+                        <Button x:Name="SettingsKey" Grid.Column="2" Content="SET" ToolTip.Tip="Sampling rate and audio output"/>
                     </Grid>
                     <Grid x:Name="DabControls" ColumnDefinitions="*,*,*" ColumnSpacing="4">
                         <Button x:Name="ScanKey" Content="SCAN" ToolTip.Tip="Scan selected channel"/>

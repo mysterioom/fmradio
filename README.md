@@ -70,7 +70,9 @@ RDS uses differential biphase detection and CRC offset checks for all four block
 Partial RDS support. No error correction, automatic AF switching, complete AF list semantics, complete EON, TMC, arbitrary ODA decoding or enhanced Unicode RadioText. AF accumulates observed FM codes per PI. Flags start clear until received. Weak reception can leave stale data. No squelch. Timing and filters need field testing.
 
 
-## Logs and macOS app name
+## Audio settings and last station
+
+The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Open **SET** to choose 684, 912 or 1140 kHz and enter an SDL playback device name. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
 
 The desktop app is named **FM Radio** in Avalonia's application metadata. On macOS this sets the process name used by the native desktop integration. The published macOS archive is still a command-line app bundle rather than a signed `.app`, so Finder/Dock presentation can depend on how the executable is launched.
 

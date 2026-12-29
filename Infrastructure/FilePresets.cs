@@ -4,7 +4,7 @@ using Radio.Application;
 
 namespace Radio.Infrastructure;
 
-public sealed class FilePresets(string directory) : IPresetStore
+public sealed class FilePresets(string directory) : IPresetStore, IRadioSettingsStore
 {
     public Presets Load(bool digital)
     {
@@ -31,6 +31,29 @@ public sealed class FilePresets(string directory) : IPresetStore
         string path = FileName(bank);
         string temp = path + ".tmp";
         File.WriteAllLines(temp, Enumerable.Range(0, bank.Count).Select(index => Format(bank, index)));
+        File.Move(temp, path, overwrite: true);
+    }
+
+    public RadioSettings LoadSettings()
+    {
+        string path = Path.Combine(directory, "settings.json");
+        if (!File.Exists(path)) return new RadioSettings();
+        try
+        {
+            return JsonSerializer.Deserialize<RadioSettings>(File.ReadAllText(path)) ?? new RadioSettings();
+        }
+        catch (JsonException)
+        {
+            return new RadioSettings();
+        }
+    }
+
+    public void SaveSettings(RadioSettings settings)
+    {
+        Directory.CreateDirectory(directory);
+        string path = Path.Combine(directory, "settings.json");
+        string temp = path + ".tmp";
+        File.WriteAllText(temp, JsonSerializer.Serialize(settings, new JsonSerializerOptions { WriteIndented = true }));
         File.Move(temp, path, overwrite: true);
     }
 

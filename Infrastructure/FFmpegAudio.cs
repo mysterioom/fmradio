@@ -4,6 +4,8 @@ namespace Radio.Infrastructure;
 
 public sealed class FFmpegAudio : IAudioFactory
 {
+    public string OutputDevice { get; set; } = "";
+
     private static readonly string[] Format =
     [
         "-v", "error", "-f", "s16le", "-ar", "48000", "-ch_layout", "stereo", "-i", "pipe:0"
@@ -11,14 +13,14 @@ public sealed class FFmpegAudio : IAudioFactory
 
     public IAudioSink OpenPlayer()
     {
-        var player = new Tool("ffplay", true,
+        var player = new Tool("ffplay", true, OutputDevice,
             ["-nodisp", "-autoexit", "-probesize", "32", "-analyzeduration", "1", .. Format]);
         return new Sink(player, flushOnClose: false);
     }
 
     public IAudioSink OpenRecorder(string path)
     {
-        var encoder = new Tool("ffmpeg", true,
+        var encoder = new Tool("ffmpeg", true, null,
             ["-n", .. Format, "-c:a", "aac", "-b:a", "192k", "-f", "adts", Path.GetFullPath(path)]);
         return new Sink(encoder, flushOnClose: true);
     }

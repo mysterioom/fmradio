@@ -173,6 +173,11 @@ static void CheckStorage()
         File.WriteAllLines(Path.Combine(folder.FullName, "dab.jsonl"), ["{", System.Text.Json.JsonSerializer.Serialize(services[1])]);
         var recovered = store.Load(true);
         Check(recovered[0] == null && recovered[1] == services[1], "Damaged preset preserves slot numbers");
+        var settings = new RadioSettings { SampleRate = 912_000, OutputDevice = "External DAC", FmTenths = 1017 };
+        store.SaveSettings(settings);
+        var restored = store.LoadSettings();
+        Check(restored.SampleRate == 912_000 && restored.OutputDevice == "External DAC" && restored.FmTenths == 1017,
+            "Audio and last-station settings persist");
     }
 
     finally { folder.Delete(true); }
@@ -231,6 +236,7 @@ static async Task CheckAudioSession()
 
 sealed class TestTuner : ITuner
 {
+    public int InputRate { get; set; } = 1_140_000;
     public Task<IReadOnlyList<Programme>> Scan(string channel, CancellationToken token) =>
         throw new NotSupportedException();
 
@@ -244,6 +250,7 @@ sealed class TestTuner : ITuner
 
 sealed class TestAudio : IAudioFactory
 {
+    public string OutputDevice { get; set; } = "";
     public TestSink Monitor { get; } = new();
     public TestSink Recording { get; } = new();
     public IAudioSink OpenPlayer() => Monitor;
