@@ -3,12 +3,26 @@ namespace Radio;
 /// <summary>Stateful FM demodulator. Create a fresh instance when changing stations.</summary>
 public sealed class Receiver
 {
-    public const int InputRate = 1_140_000;
-    private const int Decimation = 5;
-    private readonly LowPassFilter inPhase = new(61, 100_000, InputRate);
-    private readonly LowPassFilter quadrature = new(61, 100_000, InputRate);
+    public static readonly int[] SupportedInputRates = [684_000, 912_000, 1_140_000];
+    public int InputRate { get; }
+    private readonly int decimation;
+    private readonly LowPassFilter inPhase;
+    private readonly LowPassFilter quadrature;
     private readonly StereoDecoder decoder = new();
     private readonly RdsDemodulator rds = new();
+
+    public Receiver(int inputRate = 1_140_000)
+    {
+        if (!SupportedInputRates.Contains(inputRate))
+        {
+            throw new ArgumentOutOfRangeException(nameof(inputRate));
+        }
+
+        InputRate = inputRate;
+        decimation = inputRate / 228_000;
+        inPhase = new LowPassFilter(61, 100_000, inputRate);
+        quadrature = new LowPassFilter(61, 100_000, inputRate);
+    }
 
     private int inputPhase;
     private float previousI;
@@ -33,7 +47,7 @@ public sealed class Receiver
         {
             inPhase.Push(iq[i] - 127.5f);
             quadrature.Push(iq[i + 1] - 127.5f);
-            if (++inputPhase < Decimation)
+            if (++inputPhase < decimation)
             {
                 continue;
             }

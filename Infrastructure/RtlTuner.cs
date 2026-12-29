@@ -7,6 +7,7 @@ namespace Radio.Infrastructure;
 public sealed class RtlTuner : ITuner
 {
     private const int UsbBlockBytes = 32_768;
+    public int InputRate { get; set; } = 1_140_000;
 
     public Task<IReadOnlyList<Programme>> Scan(string channel, CancellationToken token) =>
         Multiplex.Discover(channel, token);
@@ -38,24 +39,37 @@ public sealed class RtlTuner : ITuner
         }
     }
 
-    private static async IAsyncEnumerable<ReadOnlyMemory<byte>> ReceiveFm(
+    private async IAsyncEnumerable<ReadOnlyMemory<byte>> ReceiveFm(
         Fm frequency, IProgress<Reception> display, [EnumeratorCancellation] CancellationToken token)
     {
         using var rtl = new Tool("rtl_sdr", false, "-f", (frequency.Tenths * 100_000).ToString(),
-            "-s", Receiver.InputRate.ToString(), "-b", UsbBlockBytes.ToString(), "-");
+            "-s", InputRate.ToString(), "-b", UsbBlockBytes.ToString(), "-");
         using var stop = token.Register(rtl.Kill);
-        var receiver = new Receiver();
+        var receiver = new Receiver(InputRate);
         var iq = new byte[UsbBlockBytes];
 
         // Demodulate straight into the borrowed output block. All supported desktop
         // targets are little-endian, matching FFmpeg's s16le input format.
-        int maxFrames = (int)Math.Ceiling(UsbBlockBytes / 2d * 48_000 / Receiver.InputRate);
+        int maxFrames = (int)Math.Ceiling(UsbBlockBytes / 2d * 48_000 / InputRate);
         var pcm = new byte[maxFrames * 2 * sizeof(short)];
         int frame = 0;
         while (true)
         {
-            await rtl.Output.ReadExactlyAsync(iq, token);
-            int samples = receiver.Process(iq, MemoryMarshal.Cast<byte, short>(pcm.AsSpan()));
+            int received = await ReadBlock(rtl.Output, iq, token);
+            if (received == 0)
+            {
+                throw new IOException("RTL-SDR disconnected while streaming. Check the USB connection and restart playback.");
+            }
+
+            // A device can return a short final block when it disconnects. Process
+            // complete I/Q pairs before reporting the disconnect on the next read.
+            int usableBytes = received & ~1;
+            if (usableBytes == 0)
+            {
+                continue;
+            }
+
+            int samples = receiver.Process(iq.AsSpan(0, usableBytes), MemoryMarshal.Cast<byte, short>(pcm.AsSpan()));
 
             // Metadata only needs a few updates per second, independently of USB throughput.
             if (frame++ % 20 == 0)
@@ -65,7 +79,27 @@ public sealed class RtlTuner : ITuner
                     station.Details, receiver.Stereo));
             }
 
-            yield return pcm.AsMemory(0, samples * sizeof(short));
+            if (samples > 0)
+            {
+                yield return pcm.AsMemory(0, samples * sizeof(short));
+            }
         }
+    }
+
+    private static async Task<int> ReadBlock(Stream source, byte[] buffer, CancellationToken token)
+    {
+        int total = 0;
+        while (total < buffer.Length)
+        {
+            int read = await source.ReadAsync(buffer.AsMemory(total), token);
+            if (read == 0)
+            {
+                break;
+            }
+
+            total += read;
+        }
+
+        return total;
     }
 }
