@@ -47,6 +47,7 @@ internal sealed class Tool : IDisposable
         try
         {
             process.Start();
+            FileLog.Info($"Started {name} process (PID {process.Id}).");
             process.BeginErrorReadLine();
             if (name == "welle-cli")
             {
@@ -118,6 +119,14 @@ internal sealed class Tool : IDisposable
         }
         finally
         {
+            try
+            {
+                FileLog.Info($"Process {process.StartInfo.FileName} exited with code {process.ExitCode}.");
+            }
+            catch (InvalidOperationException)
+            {
+                FileLog.Info($"Process {process.StartInfo.FileName} did not start.");
+            }
             process.Dispose();
         }
     }

@@ -13,6 +13,9 @@ public sealed class FFmpegAudio : IAudioFactory
 
     public IAudioSink OpenPlayer()
     {
+        FileLog.Info(string.IsNullOrWhiteSpace(OutputDevice)
+            ? "Opening FFplay with the default system audio output."
+            : $"Opening FFplay with SDL audio device '{OutputDevice}'.");
         var player = new Tool("ffplay", true, OutputDevice,
             ["-nodisp", "-autoexit", "-probesize", "32", "-analyzeduration", "1", .. Format]);
         return new Sink(player, flushOnClose: false);
@@ -30,6 +33,8 @@ public sealed class FFmpegAudio : IAudioFactory
         private readonly Tool tool;
         private readonly bool flushOnClose;
         private readonly CancellationTokenSource timeout = new();
+        private long bytesWritten;
+        private long lastReportedAt;
 
         public Sink(Tool tool, bool flushOnClose)
         {
@@ -48,6 +53,13 @@ public sealed class FFmpegAudio : IAudioFactory
             try
             {
                 await tool.Input.WriteAsync(pcm, token);
+                long total = Interlocked.Add(ref bytesWritten, pcm.Length);
+                long now = Environment.TickCount64;
+                long previous = Interlocked.Read(ref lastReportedAt);
+                if (now - previous >= 2_000 && Interlocked.CompareExchange(ref lastReportedAt, now, previous) == previous)
+                {
+                    FileLog.Info($"Audio output accepted {total:N0} PCM bytes. FFplay process is active.");
+                }
             }
             finally
             {
