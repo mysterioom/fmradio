@@ -31,8 +31,10 @@ The bundled helper runs as a separate process and binds only to localhost. Its G
 
 ## Listen and record
 
-The 654 × 268 desktop panel has two rotary controls. Drag vertically, use the mouse wheel or focus a dial and press the arrow keys. VOL changes the monitor level. TUNE changes the FM frequency or the DAB channel. Click the large frequency or channel readout for direct entry.
+The 654 × 268 panel keeps tuning and volume on the right, with station information on the left.
 
+- **Volume** — Drag the slider or focus it and use the arrow keys. MUTE silences playback and preserves the previous level. Moving the slider restores sound. Recording levels are independent.
+- **Tuning** — Use − and + to step by 0.1 MHz or one DAB channel. In FM mode type a frequency with a dot or comma and press Enter or leave the field to apply. Escape cancels the edit. The up and down arrows step through frequencies. In DAB+ mode choose a channel from the drop-down list.
 - **FM** — Tune 87.5–108 MHz in 100 kHz steps, then press PLAY. You can retune during playback unless you are recording. The decoder uses 50 µs de-emphasis and blends to mono when the stereo pilot is weak. Start with low volume. RDS opens a snapshot of decoded fields.
 - **DAB+** — Select a channel such as 11B and press SCAN, or use AUTO for the 38 standard blocks from 5A through 13F. Allow roughly four minutes for a full sweep. Stop cancels the sweep and keeps the services found so far. Press LIST to choose a service, then PLAY. Weak multiplexes may require a repeat scan.
 - **Favorites** — BANK cycles through sets of five keys. Press SAVE or CLEAR, then the desired key. Press the same action again to cancel. A saved key starts playback when idle. There are 20 FM and 10 independent DAB+ slots. Each digital favorite stores the channel, service ID and label. Settings live in the platform’s LocalApplicationData/FMRadio directory. The old Windows stations.txt file remains readable.
@@ -59,7 +61,7 @@ Tests include synthetic IQ through stereo PCM and RDS, service playlist parsing,
 - Core contains station and preset models, a vectorized FIR filter with a scalar fallback, the FM discriminator, the stereo decoder and RDS demodulation and parsing.
 - Application owns scanning, playback and recording orchestration. Its interfaces define the tuner, audio outputs and preset storage.
 - Infrastructure implements those interfaces with external tools and local files. Samples are shared for one processing iteration. Only the monitor path applies gain.
-- Desktop separates the Avalonia layout (Dashboard.axaml), rotary controls, dialogs and preset handling. Program.cs wires the adapters into the application layer. The core and application layers have no GUI, process or third-party package dependencies.
+- Desktop separates the Avalonia layout (Dashboard.axaml), audio controls, dialogs and preset handling. Program.cs wires the adapters into the application layer. The core and application layers have no GUI, process or third-party package dependencies.
 
 The repository's .editorconfig defines C# and project file formatting. Keep comments in English. To check whitespace from the root with a POSIX shell, run
 
@@ -74,7 +76,7 @@ Partial RDS support. No error correction, automatic AF switching, complete AF li
 
 ## Audio settings and last station
 
-The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Stop playback first. On macOS open **FM Radio → Settings…** (⌘,) or use the radio icon in the menu bar. On Windows and Linux use **SET** in FM mode. Choose 912, 1140 or 1368 kHz and select a detected playback device. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
+The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Stop playback first. On macOS open **FM Radio → Settings…** (⌘,) or use the radio icon in the menu bar. On Windows and Linux use **SETTINGS** in FM mode. Choose 912, 1140 or 1368 kHz and select a detected playback device. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
 
 The desktop app is named **FM Radio** in Avalonia's application metadata. On macOS this sets the process name used by the native desktop integration. The published macOS archive is still a command-line app bundle rather than a signed `.app`, so Finder/Dock presentation can depend on how the executable is launched.
 

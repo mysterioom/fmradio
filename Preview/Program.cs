@@ -2,6 +2,7 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Headless;
 using Avalonia.Interactivity;
+using Avalonia.Input;
 using Avalonia.Threading;
 using Avalonia.VisualTree;
 using Radio;
@@ -32,7 +33,8 @@ try
     store.Save(fm);
     store.Save(favorites);
 
-    var window = new Dashboard(new RadioSession(new RtlTuner(), new FFmpegAudio()), store);
+    var session = new RadioSession(new RtlTuner(), new FFmpegAudio());
+    var window = new Dashboard(session, store);
     window.Show();
     window.ShowSignal(new Reception(
         "Radio Północ", "Wieczór nad morzem  •  Gdańsk",
@@ -46,8 +48,59 @@ try
     Click("BankKey");
     CheckText("10");
     Click("FmKey");
-    CheckText(new Fm(995).ToString());
+    var input = window.FindControl<TextBox>("Frequency")!;
+    var slider = window.FindControl<Slider>("VolumeSlider")!;
+    var picker = window.FindControl<ComboBox>("ChannelPicker")!;
+
+    CheckFrequency(995);
+    slider.Value = 37;
+    Click("MuteKey");
+    Check(session.Volume == 0 && slider.Value == 37, "mute preserves volume");
+    Click("MuteKey");
+    Check(session.Volume == 37, "unmute restores volume");
+    Click("NextKey");
+    CheckFrequency(996);
+    Click("PreviousKey");
+    CheckFrequency(995);
+
+    input.Focus();
+    input.Text = "101,7";
+    Press(PhysicalKey.Enter);
+    CheckFrequency(1017);
+    Press(PhysicalKey.ArrowDown);
+    CheckFrequency(1016);
+    input.Text = "109";
+    Press(PhysicalKey.Enter);
+    CheckFrequency(1016);
+    input.Text = "87.5";
+    Press(PhysicalKey.Enter);
+    CheckFrequency(875);
+    Check(!window.FindControl<Button>("PreviousKey")!.IsEnabled, "lower FM limit");
+
+    Click("DabKey");
+    picker.SelectedIndex = 5;
+    Click("NextKey");
+    Check(store.LoadSettings().DabChannel == Programme.Channels[6], "DAB channel selection");
+    Click("FmKey");
+    CheckFrequency(875);
     window.Close();
+
+    void CheckFrequency(int tenths) =>
+        Check(input.Text == new Fm(tenths).ToString() && store.LoadSettings().FmTenths == tenths,
+            $"FM tuning to {tenths} tenths");
+
+    static void Check(bool success, string description)
+    {
+        if (!success) throw new InvalidOperationException(description);
+        Console.WriteLine($"PASS {description}");
+    }
+
+    void Press(PhysicalKey key)
+    {
+        window.KeyPressQwerty(key, RawInputModifiers.None);
+        window.KeyReleaseQwerty(key, RawInputModifiers.None);
+        Dispatcher.UIThread.RunJobs();
+    }
 
     void Click(string name)
     {

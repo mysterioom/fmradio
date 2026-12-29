@@ -13,7 +13,7 @@ jobs:
       matrix:
         include:
           - { runner: ubuntu-24.04, rid: linux-x64 }
-          - { runner: macos-15, rid: osx-arm64 }
+          - { runner: macos-latest, rid: osx-arm64 }
           - { runner: macos-15-intel, rid: osx-x64 }
     runs-on: ${{ matrix.runner }}
     steps:
@@ -25,7 +25,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y cmake xxd libfaad-dev libmpg123-dev libmp3lame-dev librtlsdr-dev
       - if: runner.os == 'macOS'
-        run: brew install faad2 mpg123 lame librtlsdr
+        run: HOMEBREW_NO_AUTO_UPDATE=1 brew install faad2 mpg123 lame librtlsdr
       - run: bash scripts/build-dab.sh decoder
       - uses: actions/upload-artifact@v4
         with:
@@ -47,6 +47,8 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg zip
       - name: Test receiver and AAC recording
         run: SDL_AUDIODRIVER=dummy dotnet run --project Tests -c Release -- --audio
+      - name: Test desktop controls
+        run: dotnet run --project Preview -c Release
       - uses: actions/download-artifact@v4
         with:
           pattern: dab-*

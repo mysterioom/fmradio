@@ -7,43 +7,6 @@ namespace Radio.Desktop;
 
 public sealed partial class Dashboard
 {
-    private async Task EnterFrequency()
-    {
-        if (!TuningDial.IsEnabled)
-        {
-            return;
-        }
-
-        if (digital)
-        {
-            var channels = new ComboBox
-            {
-                ItemsSource = Programme.Channels,
-                SelectedIndex = channelIndex,
-                HorizontalAlignment = HorizontalAlignment.Stretch
-            };
-            if (await Confirm("Band III channel", channels))
-            {
-                SelectChannel(channels.SelectedIndex);
-            }
-
-            return;
-        }
-
-        var input = new NumericUpDown
-        {
-            Minimum = Fm.Minimum / 10m,
-            Maximum = Fm.Maximum / 10m,
-            FormatString = "F1",
-            Increment = 0.1m,
-            Value = frequency / 10m
-        };
-        if (await Confirm("FM frequency (MHz)", input) && input.Value is decimal value)
-        {
-            SetFrequency(Math.Clamp((int)Math.Round(value * 10), Fm.Minimum, Fm.Maximum));
-        }
-    }
-
     private async Task SelectService()
     {
         if (services.Count == 0)

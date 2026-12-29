@@ -61,17 +61,14 @@ public sealed partial class Dashboard : Window
         CreateScale();
         CreatePresetKeys();
 
-        VolumeDial.Stepped += AdjustVolume;
-        TuningDial.Stepped += Tune;
+        ConfigureAudioControls();
         FmKey.Click += (_, _) => SwitchBand(false);
         DabKey.Click += (_, _) => SwitchBand(true);
-        TuneKey.Click += async (_, _) => await EnterFrequency();
-        Frequency.PointerPressed += async (_, _) => await EnterFrequency();
         InfoKey.Click += (_, _) => ShowDetails();
         if (OperatingSystem.IsMacOS())
         {
             SettingsKey.IsVisible = false;
-            FmControls.ColumnDefinitions = new ColumnDefinitions("*,*");
+            FmControls.ColumnDefinitions = new ColumnDefinitions("*");
         }
         SettingsKey.Click += async (_, _) => await ShowSettings();
         ScanKey.Click += (_, _) => Start([Channel]);
@@ -81,7 +78,6 @@ public sealed partial class Dashboard : Window
         RecordKey.Click += async (_, _) => await ToggleRecording();
         Closing += OnClosing;
 
-        AdjustVolume(0);
         SwitchBand(settings.Digital);
     }
 
@@ -97,13 +93,6 @@ public sealed partial class Dashboard : Window
             Scale.Children.Add(tick);
         }
         Scale.Children.Add(needle);
-    }
-
-    private void AdjustVolume(int steps)
-    {
-        session.Volume += steps;
-        VolumeDial.Position = session.Volume / 100d;
-        VolumeLabel.Text = $"VOL  {session.Volume:D2}";
     }
 
     private void SwitchBand(bool useDab)
@@ -170,10 +159,9 @@ public sealed partial class Dashboard : Window
         double fraction = digital
             ? (double)channelIndex / (Programme.Channels.Count - 1)
             : (double)(frequency - Fm.Minimum) / (Fm.Maximum - Fm.Minimum);
-        TuningDial.Position = fraction;
+        RefreshTuning();
         Canvas.SetLeft(needle, fraction * 360);
-        Frequency.Text = digital ? Channel : new Fm(frequency).ToString();
-        StationName.Text = digital ? programme?.Label : "";
+        StationName.Text = digital ? programme?.Label ?? "DAB+" : "FM Radio";
         Mode.Text = "STANDBY";
         Message.Text = digital ? "Scan a channel or choose a service" : "Ready";
         Status.Text = digital ? $"{services.Count} services" : "87.5 – 108.0 MHz";
@@ -183,7 +171,7 @@ public sealed partial class Dashboard : Window
     public void ShowSignal(Reception data)
     {
         reception = data;
-        StationName.Text = data.Name;
+        StationName.Text = string.IsNullOrWhiteSpace(data.Name) ? Selected?.ToString() : data.Name;
         Message.Text = data.Text;
         ToolTip.SetTip(Message, data.Text);
         Status.Text = data.Status;
@@ -193,9 +181,8 @@ public sealed partial class Dashboard : Window
     private void RefreshControls()
     {
         bool idle = active == null;
-        bool canTune = idle || (!digital && !Recording);
         FmKey.IsEnabled = DabKey.IsEnabled = idle;
-        TuneKey.IsEnabled = TuningDial.IsEnabled = canTune;
+        RefreshTuning();
         SettingsKey.IsEnabled = idle;
         DabControls.IsEnabled = idle;
         SaveKey.IsEnabled = ClearKey.IsEnabled = !scanning;
@@ -296,8 +283,8 @@ public sealed partial class Dashboard : Window
         {
             if (job == active)
             {
-                Frequency.Text = channel;
-                Message.Text = $"Scanning {channel}…";
+                StationName.Text = $"Scanning {channel}";
+                Message.Text = "Searching for services…";
             }
         });
         var found = new Progress<IReadOnlyList<Programme>>(items =>
