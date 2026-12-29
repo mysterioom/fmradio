@@ -204,6 +204,7 @@ public sealed partial class Dashboard : Window
 
         using var job = new CancellationTokenSource();
         active = job;
+        FileLog.Info(channels == null ? $"Starting playback for {station}." : "Starting DAB scan.");
         scanning = channels != null;
         SetPresetAction(PresetAction.Recall);
         RefreshControls();
@@ -231,6 +232,7 @@ public sealed partial class Dashboard : Window
         }
         catch (OperationCanceledException) when (job.IsCancellationRequested)
         {
+            FileLog.Info("Playback or scan was cancelled.");
             Message.Text = "Stopped";
         }
         catch (Exception error)
@@ -251,7 +253,14 @@ public sealed partial class Dashboard : Window
             else if (restart)
             {
                 restart = false;
-                Start();
+                // Rotary controls can emit several detents in one gesture. Let
+                // those events settle before reopening the USB device at the final frequency.
+                await Task.Delay(TimeSpan.FromMilliseconds(250));
+                if (active == null && !closing)
+                {
+                    FileLog.Info($"Retuning FM receiver to {frequency / 10m:F1} MHz.");
+                    Start();
+                }
             }
         }
     }
