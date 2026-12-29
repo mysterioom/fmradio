@@ -1,4 +1,5 @@
 using System.Buffers.Binary;
+using System.Threading.Channels;
 
 namespace Radio.Application;
 
@@ -41,50 +42,122 @@ public sealed class RadioSession(ITuner tuner, IAudioFactory audio)
         }
     }
 
-    public async Task Play(Station station, IProgress<Reception> display, CancellationToken token)
+    public Task Play(Station station, IProgress<Reception> display, CancellationToken token) =>
+        Play(station, null, display, token);
+
+    /// <summary>Keeps one audio output alive while switching the tuner between FM frequencies.</summary>
+    public async Task Play(Station station, ChannelReader<Station>? retunes,
+        IProgress<Reception> display, CancellationToken token)
     {
         await using var player = audio.OpenPlayer();
         IAudioSink? encoder = null;
-        string? active = null;
+        string? activeRecording = null;
         byte[] scaled = [];
+        Task<bool>? pendingRetune = null;
+        Station currentStation = station;
         try
         {
-            await foreach (var pcm in tuner.Receive(station, display, token))
+            while (true)
             {
-                var requested = RecordingPath;
-                if (requested != active)
+                using var stationStop = CancellationTokenSource.CreateLinkedTokenSource(token);
+                await using var samples = tuner.Receive(currentStation, display, stationStop.Token).GetAsyncEnumerator();
+                bool switched = false;
+
+                while (true)
                 {
-                    var previous = encoder;
-                    encoder = null;
-                    if (previous != null)
+                    Task<bool> nextSample = samples.MoveNextAsync().AsTask();
+                    if (retunes is not null)
                     {
-                        await previous.DisposeAsync();
+                        pendingRetune ??= retunes.WaitToReadAsync(token).AsTask();
+                        Task completed = await Task.WhenAny(nextSample, pendingRetune);
+                        if (completed == pendingRetune)
+                        {
+                            bool hasRetune;
+                            try
+                            {
+                                hasRetune = await pendingRetune;
+                            }
+                            catch (OperationCanceledException) when (token.IsCancellationRequested)
+                            {
+                                stationStop.Cancel();
+                                try { await nextSample; }
+                                catch (OperationCanceledException) when (token.IsCancellationRequested) { }
+                                throw;
+                            }
+
+                            if (!hasRetune)
+                            {
+                                pendingRetune = null;
+                            }
+                            else
+                            {
+                            // Collapse rapid knob movement to the most recent frequency.
+                            while (retunes.TryRead(out Station? requested))
+                            {
+                                currentStation = requested;
+                            }
+                            pendingRetune = null;
+                            stationStop.Cancel();
+                            try
+                            {
+                                await nextSample;
+                            }
+                            catch (OperationCanceledException) when (stationStop.IsCancellationRequested)
+                            {
+                                // The tuner read is expected to stop while releasing the SDR device.
+                            }
+                            switched = true;
+                            break;
+                            }
+                        }
                     }
-                    encoder = requested == null ? null : audio.OpenRecorder(requested);
-                    active = requested;
-                }
-                if (encoder != null)
-                {
-                    await encoder.Write(pcm, CancellationToken.None);
+
+                    if (!await nextSample)
+                    {
+                        token.ThrowIfCancellationRequested();
+                        throw new IOException("Receiver stopped producing audio.");
+                    }
+
+                    ReadOnlyMemory<byte> pcm = samples.Current;
+                    string? requestedRecording = RecordingPath;
+                    if (requestedRecording != activeRecording)
+                    {
+                        var previous = encoder;
+                        encoder = null;
+                        if (previous != null)
+                        {
+                            await previous.DisposeAsync();
+                        }
+                        encoder = requestedRecording == null ? null : audio.OpenRecorder(requestedRecording);
+                        activeRecording = requestedRecording;
+                    }
+
+                    if (encoder != null)
+                    {
+                        await encoder.Write(pcm, CancellationToken.None);
+                    }
+
+                    int gain = Volume;
+                    if (gain == 100)
+                    {
+                        await player.Write(pcm, token);
+                        continue;
+                    }
+
+                    if (scaled.Length < pcm.Length)
+                    {
+                        scaled = new byte[pcm.Length];
+                    }
+                    Scale(pcm.Span, scaled, gain);
+                    await player.Write(scaled.AsMemory(0, pcm.Length), token);
                 }
 
-                // Never scale the borrowed buffer in place. At unity gain it can pass straight through.
-                int gain = Volume;
-                if (gain == 100)
+                if (!switched)
                 {
-                    await player.Write(pcm, token);
-                    continue;
+                    token.ThrowIfCancellationRequested();
+                    throw new IOException("Receiver stopped producing audio.");
                 }
-
-                if (scaled.Length < pcm.Length)
-                {
-                    scaled = new byte[pcm.Length];
-                }
-                Scale(pcm.Span, scaled, gain);
-                await player.Write(scaled.AsMemory(0, pcm.Length), token);
             }
-            token.ThrowIfCancellationRequested();
-            throw new IOException("Receiver stopped producing audio.");
         }
         catch (IOException) when (token.IsCancellationRequested)
         {

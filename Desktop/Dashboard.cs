@@ -4,6 +4,7 @@ using Avalonia.Media;
 using Avalonia.Platform.Storage;
 using Radio.Application;
 using Radio.Infrastructure;
+using System.Threading.Channels;
 
 namespace Radio.Desktop;
 
@@ -24,7 +25,7 @@ public sealed partial class Dashboard : Window
     private CancellationTokenSource? active;
     private bool closing;
     private bool scanning;
-    private bool restart;
+    private Channel<Station>? retunes;
 
     private string Channel => Programme.Channels[channelIndex];
     private Station? Selected => digital ? programme : new Fm(frequency);
@@ -151,11 +152,11 @@ public sealed partial class Dashboard : Window
         settings.FmTenths = tenths;
         PersistSettings();
         RefreshDisplay();
-        if (active != null)
+        PersistSettings();
+        if (active != null && !digital)
         {
-            // Release the USB device before opening it again on the latest frequency.
-            restart = true;
-            active.Cancel();
+            // Keep the audio backend alive and retune only the RTL-SDR input.
+            retunes?.Writer.TryWrite(new Fm(tenths));
         }
     }
 
@@ -210,7 +211,7 @@ public sealed partial class Dashboard : Window
             return;
         }
 
-        restart = false;
+        retunes?.Writer.TryComplete();
         active.Cancel();
     }
 
@@ -230,6 +231,7 @@ public sealed partial class Dashboard : Window
 
         using var job = new CancellationTokenSource();
         active = job;
+        retunes = channels == null && !digital ? Channel.CreateUnbounded<Station>() : null;
         FileLog.Info(channels == null ? $"Starting playback for {station}." : "Starting DAB scan.");
         scanning = channels != null;
         SetPresetAction(PresetAction.Recall);
@@ -253,7 +255,7 @@ public sealed partial class Dashboard : Window
                         ShowSignal(data);
                     }
                 });
-                await Task.Run(() => session.Play(station!, signal, job.Token));
+                await Task.Run(() => session.Play(station!, retunes?.Reader, signal, job.Token));
             }
         }
         catch (OperationCanceledException) when (job.IsCancellationRequested)
@@ -268,6 +270,8 @@ public sealed partial class Dashboard : Window
         finally
         {
             active = null;
+            retunes?.Writer.TryComplete();
+            retunes = null;
             scanning = false;
             session.RecordingPath = null;
             Mode.Text = "STANDBY";
@@ -275,18 +279,6 @@ public sealed partial class Dashboard : Window
             if (closing)
             {
                 Close();
-            }
-            else if (restart)
-            {
-                restart = false;
-                // Rotary controls can emit several detents in one gesture. Let
-                // those events settle before reopening the USB device at the final frequency.
-                await Task.Delay(TimeSpan.FromMilliseconds(250));
-                if (active == null && !closing)
-                {
-                    FileLog.Info($"Retuning FM receiver to {frequency / 10m:F1} MHz.");
-                    Start();
-                }
             }
         }
     }

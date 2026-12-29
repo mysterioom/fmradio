@@ -1,4 +1,5 @@
 using Radio.Infrastructure;
+using System.Threading.Channels;
 using Radio.Application;
 using Radio;
 using static System.Math;
@@ -18,6 +19,7 @@ CheckReceiver();
 CheckChunkBoundaries();
 CheckStorage();
 await CheckAudioSession();
+await CheckRetuneKeepsAudioOutput();
 if (args.Contains("--audio"))
 {
     await CheckAac();
@@ -234,6 +236,24 @@ static async Task CheckAudioSession()
     Check(session.Volume == 100, "Volume constrained to the dial range");
 }
 
+
+static async Task CheckRetuneKeepsAudioOutput()
+{
+    var tuner = new RetuneTuner();
+    var audio = new TestAudio();
+    var session = new RadioSession(tuner, audio);
+    var changes = Channel.CreateUnbounded<Station>();
+    using var stop = new CancellationTokenSource();
+    Task playback = session.Play(new Fm(995), changes.Reader, new Progress<Reception>(), stop.Token);
+    changes.Writer.TryWrite(new Fm(1017));
+    await tuner.SecondStationStarted.Task.WaitAsync(TimeSpan.FromSeconds(2));
+    stop.Cancel();
+    try { await playback; }
+    catch (OperationCanceledException) { }
+    Check(audio.PlayerOpens == 1, "Retune reuses the active audio output");
+    Check(tuner.Stations.SequenceEqual(new[] { new Fm(995), new Fm(1017) }), "Retune starts the requested FM frequency");
+}
+
 sealed class TestTuner : ITuner
 {
     public int InputRate { get; set; } = 1_140_000;
@@ -251,9 +271,10 @@ sealed class TestTuner : ITuner
 sealed class TestAudio : IAudioFactory
 {
     public string OutputDevice { get; set; } = "";
+    public int PlayerOpens { get; private set; }
     public TestSink Monitor { get; } = new();
     public TestSink Recording { get; } = new();
-    public IAudioSink OpenPlayer() => Monitor;
+    public IAudioSink OpenPlayer() { PlayerOpens++; return Monitor; }
     public IAudioSink OpenRecorder(string path) => Recording;
 }
 
@@ -271,5 +292,26 @@ sealed class TestSink : IAudioSink
     {
         Closed = true;
         return ValueTask.CompletedTask;
+    }
+}
+
+sealed class RetuneTuner : ITuner
+{
+    public int InputRate { get; set; } = 1_140_000;
+    public List<Station> Stations { get; } = [];
+    public TaskCompletionSource SecondStationStarted { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously);
+    public Task<IReadOnlyList<Programme>> Scan(string channel, CancellationToken token) => throw new NotSupportedException();
+
+    public async IAsyncEnumerable<ReadOnlyMemory<byte>> Receive(Station station, IProgress<Reception> display,
+        [System.Runtime.CompilerServices.EnumeratorCancellation] CancellationToken token)
+    {
+        Stations.Add(station);
+        if (Stations.Count == 2) SecondStationStarted.TrySetResult();
+        while (true)
+        {
+            token.ThrowIfCancellationRequested();
+            yield return new byte[4];
+            await Task.Delay(1, token);
+        }
     }
 }
