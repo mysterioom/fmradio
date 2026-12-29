@@ -11,7 +11,7 @@ internal sealed class Tool : IDisposable
     public Stream Output => process.StandardOutput.BaseStream;
     public Stream Input => process.StandardInput.BaseStream;
 
-    public Tool(string name, bool sink, string? audioDevice, params string[] arguments)
+    public Tool(string name, bool sink, params string[] arguments)
     {
         string binary = OperatingSystem.IsWindows() ? name + ".exe" : name;
         string local = Path.Combine(AppContext.BaseDirectory, binary);
@@ -29,12 +29,6 @@ internal sealed class Tool : IDisposable
         {
             process.StartInfo.ArgumentList.Add(argument);
         }
-        if (name == "ffplay" && !string.IsNullOrWhiteSpace(audioDevice))
-        {
-            // SDL2 uses this variable to select an exact playback device by name.
-            process.StartInfo.Environment["SDL_AUDIO_DEVICE_NAME"] = audioDevice;
-        }
-
         process.ErrorDataReceived += (_, e) =>
         {
             if (!string.IsNullOrWhiteSpace(e.Data))

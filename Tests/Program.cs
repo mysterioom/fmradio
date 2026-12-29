@@ -22,6 +22,21 @@ await CheckAudioSession();
 await CheckRetuneKeepsAudioOutput();
 if (args.Contains("--audio"))
 {
+    if (Environment.GetEnvironmentVariable("SDL_AUDIODRIVER") == "dummy")
+    {
+        var outputs = FFmpegAudio.ListOutputs();
+        foreach (string output in new[] { "", outputs.First() })
+        {
+            await using var player = new FFmpegAudio { OutputDevice = output }.OpenPlayer();
+            using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+            byte[] block = new byte[3840];
+            for (int i = 0; i < 175; i++)
+            {
+                await player.Write(block, timeout.Token);
+            }
+            Check(true, $"SDL playback for 3.5 seconds ({output})");
+        }
+    }
     await CheckAac();
 }
 

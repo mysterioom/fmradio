@@ -53,7 +53,7 @@ public sealed partial class Dashboard : Window
         }
         if (!Receiver.SupportedInputRates.Contains(settings.SampleRate))
         {
-            settings.SampleRate = Receiver.SupportedInputRates[^1];
+            settings.SampleRate = 1_140_000;
         }
         session.SampleRate = settings.SampleRate;
         session.OutputDevice = settings.OutputDevice;
@@ -68,6 +68,11 @@ public sealed partial class Dashboard : Window
         TuneKey.Click += async (_, _) => await EnterFrequency();
         Frequency.PointerPressed += async (_, _) => await EnterFrequency();
         InfoKey.Click += (_, _) => ShowDetails();
+        if (OperatingSystem.IsMacOS())
+        {
+            SettingsKey.IsVisible = false;
+            FmControls.ColumnDefinitions = new ColumnDefinitions("*,*");
+        }
         SettingsKey.Click += async (_, _) => await ShowSettings();
         ScanKey.Click += (_, _) => Start([Channel]);
         AutoKey.Click += (_, _) => Start(Programme.Channels);
@@ -152,7 +157,6 @@ public sealed partial class Dashboard : Window
         settings.FmTenths = tenths;
         PersistSettings();
         RefreshDisplay();
-        PersistSettings();
         if (active != null && !digital)
         {
             // Keep the audio backend alive and retune only the RTL-SDR input.
@@ -381,7 +385,27 @@ public sealed partial class Dashboard : Window
         }
     }
 
-    private async Task ShowSettings()
+    private bool settingsOpen;
+
+    internal async Task ShowSettings()
+    {
+        if (settingsOpen || closing) return;
+        settingsOpen = true;
+        try
+        {
+            await EditSettings();
+        }
+        catch (Exception error)
+        {
+            ShowError(error);
+        }
+        finally
+        {
+            settingsOpen = false;
+        }
+    }
+
+    private async Task EditSettings()
     {
         if (active != null)
         {
@@ -391,15 +415,15 @@ public sealed partial class Dashboard : Window
 
         var rates = new ComboBox
         {
-            ItemsSource = new[] { 684_000, 912_000, 1_140_000 },
+            ItemsSource = Receiver.SupportedInputRates,
             SelectedItem = session.SampleRate
         };
+        string[] outputs = ["Default system output", .. FFmpegAudio.ListOutputs()];
         var device = new ComboBox
         {
-            IsEditable = true,
-            ItemsSource = new[] { "Default system output" },
-            SelectedItem = string.IsNullOrWhiteSpace(session.OutputDevice)
-                ? "Default system output" : session.OutputDevice
+            ItemsSource = outputs,
+            SelectedIndex = Math.Max(0, Array.IndexOf(outputs, session.OutputDevice)),
+            MaxWidth = 308
         };
         var panel = new StackPanel
         {
@@ -407,7 +431,7 @@ public sealed partial class Dashboard : Window
             Children =
             {
                 new TextBlock { Text = "RTL-SDR sample rate" }, rates,
-                new TextBlock { Text = "Audio output device (SDL device name)" }, device
+                new TextBlock { Text = "Audio output device" }, device
             }
         };
 
@@ -429,7 +453,7 @@ public sealed partial class Dashboard : Window
             session.SampleRate = sampleRate;
             settings.SampleRate = sampleRate;
         }
-        session.OutputDevice = device.Text == "Default system output" ? "" : device.Text?.Trim() ?? "";
+        session.OutputDevice = device.SelectedIndex > 0 ? outputs[device.SelectedIndex] : "";
         settings.OutputDevice = session.OutputDevice;
         PersistSettings();
         Message.Text = $"Audio settings saved · {settings.SampleRate / 1000} kHz";

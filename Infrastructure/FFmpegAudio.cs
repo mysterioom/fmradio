@@ -11,35 +11,24 @@ public sealed class FFmpegAudio : IAudioFactory
         "-v", "error", "-f", "s16le", "-ar", "48000", "-ch_layout", "stereo", "-i", "pipe:0"
     ];
 
-    public IAudioSink OpenPlayer()
-    {
-        FileLog.Info(string.IsNullOrWhiteSpace(OutputDevice)
-            ? "Opening FFplay with the default system audio output."
-            : $"Opening FFplay with SDL audio device '{OutputDevice}'.");
-        var player = new Tool("ffplay", true, OutputDevice,
-            ["-nodisp", "-autoexit", "-probesize", "32", "-analyzeduration", "1", .. Format]);
-        return new Sink(player, flushOnClose: false);
-    }
+    public static string[] ListOutputs() => SdlAudioSink.ListOutputs();
+
+    public IAudioSink OpenPlayer() => new SdlAudioSink(OutputDevice);
 
     public IAudioSink OpenRecorder(string path)
     {
-        var encoder = new Tool("ffmpeg", true, null,
+        var encoder = new Tool("ffmpeg", true,
             ["-n", .. Format, "-c:a", "aac", "-b:a", "192k", "-f", "adts", Path.GetFullPath(path)]);
-        return new Sink(encoder, flushOnClose: true);
+        return new Sink(encoder);
     }
 
     private sealed class Sink : IAudioSink
     {
         private readonly Tool tool;
-        private readonly bool flushOnClose;
         private readonly CancellationTokenSource timeout = new();
-        private long bytesWritten;
-        private long lastReportedAt;
-
-        public Sink(Tool tool, bool flushOnClose)
+        public Sink(Tool tool)
         {
             this.tool = tool;
-            this.flushOnClose = flushOnClose;
             timeout.Token.Register(tool.Kill);
         }
 
@@ -53,13 +42,6 @@ public sealed class FFmpegAudio : IAudioFactory
             try
             {
                 await tool.Input.WriteAsync(pcm, token);
-                long total = Interlocked.Add(ref bytesWritten, pcm.Length);
-                long now = Environment.TickCount64;
-                long previous = Interlocked.Read(ref lastReportedAt);
-                if (now - previous >= 2_000 && Interlocked.CompareExchange(ref lastReportedAt, now, previous) == previous)
-                {
-                    FileLog.Info($"Audio output accepted {total:N0} PCM bytes. FFplay process is active.");
-                }
             }
             finally
             {
@@ -72,11 +54,8 @@ public sealed class FFmpegAudio : IAudioFactory
             timeout.Dispose();
             try
             {
-                // FFmpeg needs EOF to emit the final AAC frame. Playback can stop immediately.
-                if (flushOnClose)
-                {
-                    await tool.Finish();
-                }
+                // FFmpeg needs EOF to emit the final AAC frame.
+                await tool.Finish();
             }
             finally
             {

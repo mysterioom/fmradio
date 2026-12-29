@@ -1,4 +1,7 @@
 using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Input;
+using Avalonia.Platform;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Styling;
 using Avalonia.Themes.Fluent;
@@ -64,6 +67,40 @@ public sealed class RadioApp : Avalonia.Application
         Name = "FM Radio";
         RequestedThemeVariant = ThemeVariant.Dark;
         Styles.Add(new FluentTheme());
+        if (OperatingSystem.IsMacOS())
+        {
+            var settings = CreateSettingsItem();
+            settings.Gesture = new KeyGesture(Key.OemComma, KeyModifiers.Meta);
+            NativeMenu.SetMenu(this, new NativeMenu { settings });
+
+            using var icon = AssetLoader.Open(new Uri("avares://FMRadio/Radio.png"));
+            var tray = new TrayIcon
+            {
+                Icon = new WindowIcon(icon),
+                ToolTipText = Name,
+                Menu = new NativeMenu { CreateSettingsItem() },
+                IsVisible = true
+            };
+            TrayIcon.SetIcons(this, new TrayIcons { tray });
+        }
+    }
+
+    private NativeMenuItem CreateSettingsItem()
+    {
+        var item = new NativeMenuItem("Settings…");
+        item.Click += async (_, _) =>
+        {
+            if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime { MainWindow: Dashboard window })
+            {
+                if (window.WindowState == WindowState.Minimized)
+                {
+                    window.WindowState = WindowState.Normal;
+                }
+                window.Activate();
+                await window.ShowSettings();
+            }
+        };
+        return item;
     }
 
     internal static RadioSession CreateSession() => new(new RtlTuner(), new FFmpegAudio());

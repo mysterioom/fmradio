@@ -16,16 +16,18 @@ The screenshots use the real Avalonia controls with sample data. This is an expe
 
 | Feature | External dependency |
 | --- | --- |
-| All playback | [FFplay](https://ffmpeg.org/download.html) with an audio device. Use a recent FFmpeg distribution including ffplay and ffmpeg. |
+| Playback | SDL2 is bundled. FFplay is no longer required. |
 | FM | [rtl_sdr](https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr) with matching librtlsdr and libusb. Use the vendor distribution for RTL-SDR Blog V4. |
-| DAB+ | [welle-cli](https://github.com/AlbrechtL/welle.io) with the rtl_sdr input, DAB+ codec and MP3 web output, plus FFmpeg. The graphical welle.io application alone is insufficient. |
+| DAB+ | FFmpeg and the platform libraries below. macOS and Linux release archives include the [welle-cli](https://github.com/AlbrechtL/welle.io) helper. Windows requires a separate build with RTL-SDR and MP3 web output. |
 | Recording | FFmpeg with the built-in AAC encoder. FFprobe is only used by tests. |
 
 - **Windows** — If the dongle already works with SDR software, keep the current driver. Otherwise use [Zadig](https://zadig.akeo.ie/) as administrator. Choose Options → List All Devices, verify the USB ID and install WinUSB only on the dongle’s Bulk-In Interface 0. This can disable DVB-T software until the previous driver is restored.
-- **Linux** — Install the distribution’s rtl-sdr, ffmpeg and libusb packages, USB access rules and an X11 or XWayland desktop. If the kernel DVB driver has claimed the device, follow the distribution’s RTL-SDR setup guide.
-- **macOS** — Install rtl-sdr and FFmpeg for the appropriate architecture. Check that ffplay is included. No Zadig driver is required.
+- **Linux** — Install the distribution’s rtl-sdr and libusb packages, USB access rules and an X11 or XWayland desktop. If the kernel DVB driver has claimed the device, follow the distribution’s RTL-SDR setup guide.
+- **macOS** — Use `brew install librtlsdr` for FM. For DAB+ add `brew install faad2 mpg123 lame ffmpeg` using native Homebrew for your CPU. No Zadig driver is required.
 
-DAB+ requires a working welle-cli binary on the host. Availability varies by platform and a source build may be necessary. Verify `welle-cli -F rtl_sdr -c 11B -w 8080` with a local multiplex and open http://127.0.0.1:8080/mux.m3u, then stop the command. **Block incoming network connections to welle-cli in your firewall.** The app requests the playlist and audio only via loopback, but the upstream server can listen on other interfaces. Use it only on a trusted host.
+On Ubuntu 24.04 add `sudo apt install ffmpeg libfaad2 libmpg123-0t64 libmp3lame0 librtlsdr0` for DAB+. Other Linux distributions need compatible shared libraries. Run `./welle-cli -h` from the extracted directory to check the loader. On Windows and in plain .NET builds put welle-cli beside the launcher or on PATH. Block incoming connections to external builds, which can listen on all interfaces.
+
+The bundled helper runs as a separate process and binds only to localhost. Its GPL license and patched source are in `COPYING-welle.txt` and `welle-source.tar.gz`. To build locally on Linux or macOS, install the development dependencies listed in [.github/workflows/release.yml](.github/workflows/release.yml) and run `bash scripts/build-dab.sh path/to/publish-directory`.
 
 ## Listen and record
 
@@ -48,9 +50,9 @@ Install the .NET 10 SDK. From the repository root run
     dotnet publish Desktop -c Release -r win-x64 --self-contained false -o release/windows
     dotnet publish Desktop -c Release -p:UseAppHost=false -o release/portable
 
-For a native launcher on other platforms replace win-x64 with linux-x64, linux-arm64, osx-x64 or osx-arm64 and use a separate output directory. External programs are installed separately. The legacy App project is the original FM-only WinForms client.
+For a native launcher on other platforms replace win-x64 with linux-x64, osx-x64 or osx-arm64 and use a separate output directory. External programs are installed separately. The legacy App project is the original FM-only WinForms client.
 
-Tests include synthetic IQ through stereo PCM and RDS, service playlist parsing, and storage round trips. The optional --audio test writes a real recording from synthetic silence and inspects it with ffprobe. Preview renders both screens with Avalonia Headless and checks band switching and preset paging. For a hardware smoke test tune a known FM station, confirm stereo and RDS, scan a known DAB+ multiplex, recall favorites after restart and play back recordings from both bands.
+Tests include synthetic IQ through stereo PCM and RDS, service playlist parsing, and storage round trips. Set `SDL_AUDIODRIVER=dummy` with `--audio` to exercise queued playback on both default and named virtual devices. The optional --audio test writes a real recording from synthetic silence and inspects it with ffprobe. Preview renders both screens with Avalonia Headless and checks band switching and preset paging. For a hardware smoke test tune a known FM station, confirm stereo and RDS, scan a known DAB+ multiplex, recall favorites after restart and play back recordings from both bands.
 
 ## Architecture
 
@@ -72,7 +74,7 @@ Partial RDS support. No error correction, automatic AF switching, complete AF li
 
 ## Audio settings and last station
 
-The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Open **SET** to choose 684, 912 or 1140 kHz and enter an SDL playback device name. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
+The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Stop playback first. On macOS open **FM Radio → Settings…** (⌘,) or use the radio icon in the menu bar. On Windows and Linux use **SET** in FM mode. Choose 912, 1140 or 1368 kHz and select a detected playback device. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
 
 The desktop app is named **FM Radio** in Avalonia's application metadata. On macOS this sets the process name used by the native desktop integration. The published macOS archive is still a command-line app bundle rather than a signed `.app`, so Finder/Dock presentation can depend on how the executable is launched.
 

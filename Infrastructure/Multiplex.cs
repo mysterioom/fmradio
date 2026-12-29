@@ -22,7 +22,7 @@ internal sealed class Multiplex : IDisposable
         int port = ((IPEndPoint)listener.LocalEndpoint).Port;
         listener.Stop();
         http.BaseAddress = new Uri($"http://127.0.0.1:{port}/");
-        server = new Tool("welle-cli", false, null, "-F", "rtl_sdr", "-c", channel, "-w", port.ToString());
+        server = new Tool("welle-cli", false, "-F", "rtl_sdr", "-c", channel, "-w", port.ToString());
     }
 
     public string StreamUrl(string id) => $"{http.BaseAddress}mp3/{id}";

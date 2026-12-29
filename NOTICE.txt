@@ -102,3 +102,12 @@ avalonia.angle.windows.natives
 // LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
 // ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 // POSSIBILITY OF SUCH DAMAGE.
+
+SDL2 and ppy.SDL2-CS (zlib license)
+https://github.com/libsdl-org/SDL
+https://github.com/ppy/SDL2-CS
+
+macOS and Linux release packages also include a separate welle-cli executable
+from https://github.com/AlbrechtL/welle.io (GNU GPL, see COPYING-welle.txt).
+FM Radio restricts its listening address to loopback. The corresponding
+source and build script are included in welle-source.tar.gz.

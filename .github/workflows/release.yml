@@ -8,7 +8,33 @@ permissions:
   contents: read
 
 jobs:
+  decoder:
+    strategy:
+      matrix:
+        include:
+          - { runner: ubuntu-24.04, rid: linux-x64 }
+          - { runner: macos-15, rid: osx-arm64 }
+          - { runner: macos-15-intel, rid: osx-x64 }
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake xxd libfaad-dev libmpg123-dev libmp3lame-dev librtlsdr-dev
+      - if: runner.os == 'macOS'
+        run: brew install faad2 mpg123 lame librtlsdr
+      - run: bash scripts/build-dab.sh decoder
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dab-${{ matrix.rid }}
+          path: decoder/
+          if-no-files-found: error
+
   build:
+    needs: decoder
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,8 +46,14 @@ jobs:
       - name: Install audio tools
         run: sudo apt-get update && sudo apt-get install -y ffmpeg zip
       - name: Test receiver and AAC recording
-        run: dotnet run --project Tests -c Release -- --audio
+        run: SDL_AUDIODRIVER=dummy dotnet run --project Tests -c Release -- --audio
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: dab-*
+          path: decoders
       - name: Build self-contained packages
+        env:
+          DAB_DIR: decoders
         run: bash scripts/package.sh "$GITHUB_REF_NAME"
       - uses: actions/upload-artifact@v4
         with:
@@ -48,5 +80,5 @@ jobs:
           if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
             --verify-tag --title "FMRadio $GITHUB_REF_NAME" "${flags[@]}" \
-            --notes "Extract the archive for your platform. .NET is included. Install FFmpeg with FFplay, rtl_sdr for FM and welle-cli for DAB+. Builds are unsigned. See the [installation guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md#install)." \
+            --notes "Extract the archive for your platform. .NET is included. Install rtl_sdr for FM. SDL playback is included. See the guide for DAB+ libraries and FFmpeg. Builds are unsigned. See the [installation guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md#install)." \
             --generate-notes *.zip *.tar.gz SHA256SUMS.txt

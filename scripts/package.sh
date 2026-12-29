@@ -16,6 +16,10 @@ for rid in win-x64 linux-x64 osx-x64 osx-arm64; do
         test -s "$dir/FMRadio.exe"
     else
         chmod +x "$dir/FMRadio"
+        if [[ -n ${DAB_DIR:-} ]]; then
+            cp "$DAB_DIR/dab-$rid/"{welle-cli,COPYING-welle.txt,welle-source.tar.gz} "$dir/"
+            chmod +x "$dir/welle-cli"
+        fi
     fi
     if [[ $rid == linux-* ]]; then
         tar -czf "$out/$name.tar.gz" -C "$dir" .

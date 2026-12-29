@@ -3,7 +3,7 @@ namespace Radio;
 /// <summary>Stateful FM demodulator. Create a fresh instance when changing stations.</summary>
 public sealed class Receiver
 {
-    public static readonly int[] SupportedInputRates = [684_000, 912_000, 1_140_000];
+    public static readonly int[] SupportedInputRates = [912_000, 1_140_000, 1_368_000];
     public int InputRate { get; }
     private readonly int decimation;
     private readonly LowPassFilter inPhase;
