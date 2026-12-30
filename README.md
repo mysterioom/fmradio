@@ -23,7 +23,7 @@ The screenshots use the real Avalonia controls with sample data. This is an expe
 
 - **Windows** — If the dongle already works with SDR software, keep the current driver. Otherwise use [Zadig](https://zadig.akeo.ie/) as administrator. Choose Options → List All Devices, verify the USB ID and install WinUSB only on the dongle’s Bulk-In Interface 0. This can disable DVB-T software until the previous driver is restored.
 - **Linux** — Install the distribution’s rtl-sdr and libusb packages, USB access rules and an X11 or XWayland desktop. If the kernel DVB driver has claimed the device, follow the distribution’s RTL-SDR setup guide.
-- **macOS** — Use `brew install librtlsdr` for FM. For DAB+ add `brew install faad2 mpg123 lame ffmpeg` using native Homebrew for your CPU. No Zadig driver is required.
+- **macOS** — Use `brew install librtlsdr` for FM. For DAB+ add `brew install mpg123 lame ffmpeg` using native Homebrew for your CPU. The packaged macOS decoder statically links FAAD2. Its source archive and license are included in `welle-source.tar.gz`. No Zadig driver is required.
 
 On Ubuntu 24.04 add `sudo apt install ffmpeg libfaad2 libmpg123-0t64 libmp3lame0 librtlsdr0` for DAB+. Other Linux distributions need compatible shared libraries. Run `./welle-cli -h` from the extracted directory to check the loader. On Windows and in plain .NET builds put welle-cli beside the launcher or on PATH. Block incoming connections to external builds, which can listen on all interfaces.
 

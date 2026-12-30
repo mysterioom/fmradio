@@ -10,10 +10,11 @@ permissions:
 jobs:
   decoder:
     strategy:
+      fail-fast: false
       matrix:
         include:
           - { runner: ubuntu-24.04, rid: linux-x64 }
-          - { runner: macos-latest, rid: osx-arm64 }
+          - { runner: macos-26, rid: osx-arm64 }
           - { runner: macos-15-intel, rid: osx-x64 }
     runs-on: ${{ matrix.runner }}
     steps:
@@ -25,7 +26,11 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y cmake xxd libfaad-dev libmpg123-dev libmp3lame-dev librtlsdr-dev
       - if: runner.os == 'macOS'
-        run: HOMEBREW_NO_AUTO_UPDATE=1 brew install faad2 mpg123 lame librtlsdr
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+        run: |
+          brew install librtlsdr
+          brew install mpg123 lame
       - run: bash scripts/build-dab.sh decoder
       - uses: actions/upload-artifact@v4
         with:
