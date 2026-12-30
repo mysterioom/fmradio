@@ -34,12 +34,31 @@ try
     store.Save(favorites);
 
     var session = new RadioSession(new RtlTuner(), new FFmpegAudio());
-    var window = new Dashboard(session, store);
+    var directory = new UkeDirectory(folder.FullName);
+    store.SaveSettings(new RadioSettings { ReceiverLocation = new Coordinates(50.95, 18.21) });
+    var window = new Dashboard(session, store, transmitters: directory);
     window.Show();
     window.ShowSignal(new Reception(
         "Radio Północ", "Wieczór nad morzem  •  Gdańsk",
         "PI 321A      PTY 10      TP ●      TA ○      AF 4", "", true));
     Capture("receiver");
+    window.ShowSignal(new Reception("RMF FM", "", "", "", true));
+    Click("TxKey");
+    var tx = window.OwnedWindows.Single();
+    bool Loaded() => tx.GetVisualDescendants().OfType<TextBlock>()
+        .Any(label => label.Text?.Contains("UKF_R") == true);
+    for (int attempt = 0; attempt < 500 && !Loaded(); attempt++)
+    {
+        Thread.Sleep(10);
+        Dispatcher.UIThread.RunJobs();
+    }
+    Check(Loaded(), "Offline transmitter dialog");
+    using (var frame = tx.CaptureRenderedFrame()!)
+    {
+        frame.Save("docs/transmitters.png");
+    }
+    tx.Close();
+    Dispatcher.UIThread.RunJobs();
     Click("BankKey");
     CheckText("06");
     Click("DabKey");

@@ -114,9 +114,10 @@
                 <Button x:Name="PlayKey" Grid.Column="2" Content="PLAY"/>
                 <Button x:Name="RecordKey" Grid.Column="3" Content="REC"/>
                 <Grid Grid.Column="4">
-                    <Grid x:Name="FmControls" ColumnDefinitions="*,*" ColumnSpacing="5">
+                    <Grid x:Name="FmControls" ColumnDefinitions="42,*,65" ColumnSpacing="5">
                         <Button x:Name="InfoKey" Content="RDS"/>
-                        <Button x:Name="SettingsKey" Grid.Column="1" Content="SETTINGS" ToolTip.Tip="Sampling rate and audio output"/>
+                        <Button x:Name="TxKey" Grid.Column="1" Content="TX INFO" ToolTip.Tip="Possible FM transmitters in Poland"/>
+                        <Button x:Name="SettingsKey" Grid.Column="2" Content="SET" ToolTip.Tip="Sampling rate and audio output"/>
                     </Grid>
                     <Grid x:Name="DabControls" ColumnDefinitions="*,*,*" ColumnSpacing="4">
                         <Button x:Name="ScanKey" Content="SCAN" ToolTip.Tip="Scan selected channel"/>

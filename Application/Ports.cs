@@ -1,6 +1,6 @@
 namespace Radio.Application;
 
-public record Reception(string Name, string Text, string Status, string Details, bool Stereo);
+public record Reception(string Name, string Text, string Status, string Details, bool Stereo, int? FmTenths = null);
 
 public interface ITuner
 {
@@ -24,6 +24,7 @@ public interface IAudioFactory
 
 public sealed class RadioSettings
 {
+    public Coordinates? ReceiverLocation { get; set; }
     public int SampleRate { get; set; } = 1_140_000;
     public string OutputDevice { get; set; } = "";
     public bool Digital { get; set; }

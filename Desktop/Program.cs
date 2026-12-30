@@ -105,11 +105,11 @@ public sealed class RadioApp : Avalonia.Application
 
     internal static RadioSession CreateSession() => new(new RtlTuner(), new FFmpegAudio());
 
-    internal static IPresetStore CreateStore()
-    {
-        string root = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-        return new FilePresets(Path.Combine(root, "FMRadio"));
-    }
+    private static string DataFolder => Path.Combine(
+        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "FMRadio");
+
+    internal static IPresetStore CreateStore() => new FilePresets(DataFolder);
+    internal static ITransmitterDirectory CreateDirectory() => new UkeDirectory(DataFolder);
 
     public override void OnFrameworkInitializationCompleted()
     {

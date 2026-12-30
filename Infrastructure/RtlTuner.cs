@@ -79,7 +79,7 @@ public sealed class RtlTuner : ITuner
             {
                 var station = receiver.Station;
                 display.Report(new Reception(station.Name, station.Text, station.Status,
-                    station.Details, receiver.Stereo));
+                    station.Details, receiver.Stereo, frequency.Tenths));
             }
 
             if (samples > 0)

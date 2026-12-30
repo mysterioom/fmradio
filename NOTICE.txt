@@ -111,3 +111,14 @@ macOS and Linux release packages also include a separate welle-cli executable
 from https://github.com/AlbrechtL/welle.io (GNU GPL, see COPYING-welle.txt).
 FM Radio restricts its listening address to loopback. The corresponding
 source and build script are included in welle-source.tar.gz.
+
+Polish FM permit data: Urząd Komunikacji Elektronicznej (UKE), UKF_R
+https://bip.uke.gov.pl/pozwolenia-radiowe/wykaz-pozwolen-radiowych-tresci/stacje-radiofoniczne,4.html
+Produced 2026-12-13, retrieved 2026-12-30. FM Radio selected fields,
+converted coordinates, filtered records and ranked possible transmitters.
+UKE is not responsible for subsequent reuse.
+
+Microsoft.Data.Sqlite (Microsoft, MIT) and SQLitePCLRaw (Eric Sink, Apache-2.0)
+https://github.com/dotnet/efcore
+https://github.com/ericsink/SQLitePCL.raw
+SQLite is in the public domain.

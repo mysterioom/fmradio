@@ -18,6 +18,47 @@ CheckRds();
 CheckReceiver();
 CheckChunkBoundaries();
 CheckStorage();
+await CheckTransmitters();
+static async Task CheckTransmitters()
+{
+    var folder = Directory.CreateTempSubdirectory();
+    try
+    {
+        var registry = new UkeDirectory(folder.FullName);
+        var frequency = new Fm(995);
+        var snapshot = registry.Find(frequency);
+        var origin = new Coordinates(53, 15);
+        var candidates = TransmitterMatcher.Rank(snapshot.Sites, "RMF_FM", origin, snapshot.Published);
+        Check(candidates.Length > 1 && candidates[0].Station.Site == "Kluczbork"
+            && candidates[0].Station.ErpKw == 1 && candidates[0].NameMatches, "Offline UKE programme and ERP");
+        var nearest = TransmitterMatcher.Rank(snapshot.Sites, null, origin, snapshot.Published)[0];
+        Check(nearest.Station.Site == "Lipiany" && nearest.DistanceKm is > 4 and < 6
+            && nearest.Bearing is > 280 and < 310, "DMS conversion, distance and bearing");
+        Check(TransmitterMatcher.Rank(snapshot.Sites, null, null, DateOnly.MaxValue).Length == 0,
+            "Expired permits excluded");
+        using var http = new HttpClient(new IncompleteRegister());
+        try
+        {
+            await new UkeDirectory(folder.FullName, http).Update(CancellationToken.None);
+            throw new Exception("Accepted a truncated register.");
+        }
+        catch (InvalidDataException error) when (error.Message.StartsWith("Incomplete"))
+        {
+            Check(registry.Find(frequency).Sites.Count == snapshot.Sites.Count, "Failed update rolls back");
+        }
+        if (Environment.GetEnvironmentVariable("CHECK_UKE") == "1")
+        {
+            await new UkeDirectory(Path.Combine(folder.FullName, "live")).Update(CancellationToken.None);
+            Check(new UkeDirectory(Path.Combine(folder.FullName, "live")).Find(frequency).Sites.Count > 0,
+                "Live UKE download");
+        }
+    }
+    finally
+    {
+        folder.Delete(true);
+    }
+}
+
 await CheckAudioSession();
 await CheckRetuneKeepsAudioOutput();
 if (args.Contains("--audio"))
@@ -190,9 +231,10 @@ static void CheckStorage()
         File.WriteAllLines(Path.Combine(folder.FullName, "dab.jsonl"), ["{", System.Text.Json.JsonSerializer.Serialize(services[1])]);
         var recovered = store.Load(true);
         Check(recovered[0] == null && recovered[1] == services[1], "Damaged preset preserves slot numbers");
-        var settings = new RadioSettings { SampleRate = 912_000, OutputDevice = "External DAC", FmTenths = 1017 };
+        var settings = new RadioSettings { SampleRate = 912_000, OutputDevice = "External DAC", FmTenths = 1017, ReceiverLocation = new Coordinates(51, 19) };
         store.SaveSettings(settings);
         var restored = store.LoadSettings();
+        Check(restored.ReceiverLocation == settings.ReceiverLocation, "Receiver location persists");
         Check(restored.SampleRate == 912_000 && restored.OutputDevice == "External DAC" && restored.FmTenths == 1017,
             "Audio and last-station settings persist");
     }
@@ -328,5 +370,16 @@ sealed class RetuneTuner : ITuner
             yield return new byte[4];
             await Task.Delay(1, token);
         }
+    }
+}
+
+sealed class IncompleteRegister : HttpMessageHandler
+{
+    protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken token)
+    {
+        string body = request.RequestUri!.AbsolutePath.EndsWith(".csv")
+            ? "Status;Program\n"
+            : "<a href=\"/download/uke/pozwolenie_ukf_r_2027-01-01.csv\">";
+        return Task.FromResult(new HttpResponseMessage { Content = new StringContent(body) });
     }
 }

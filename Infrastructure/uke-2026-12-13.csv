@@ -1,0 +1,1480 @@
+Status;Ważny od;Ważny do;Program;F [MHz];Nazwa stacji;Lokalizacja stacji;Dł. geogr.;Sz. geogr.;Układ wsp.;Pol.;ERP[kW]
+Pozwolenie;2019-09-09;2028-06-22;Radio Maryja;99,5;Lipiany;Lipiany;"14E56'04""";"53E01'11""";WGS84;V;1,00
+Pozwolenie;2019-09-17;2028-06-22;Radio Maryja;107,2;Pełczyce;Pełczyce;"15E18'42""";"53E02'08""";WGS84;V;0,50
+Pozwolenie;2018-04-20;2028-04-18;Radio Regionalne;92,5;Białogard Sławoborze;RTCN Białogard Sławoborze;"15E40'59""";"53E53'05""";WGS84;H;15,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;96,4;Białogard Sławoborze;Białogard Sławoborze;"15E41'03""";"53E53'08""";WGS84;H;15,0
+Pozwolenie;2018-02-15;2028-02-14;Program 2;98,2;Białogard Sławoborze;78-314 Sławoborze, Trzciana;"15E40'59""";"53E53'05""";WGS84;H;15,0
+Pozwolenie;2018-02-15;2028-02-14;Program 3;101,5;Białogard Sławoborze;78-314 Sławoborze, Trzciana;"15E40'59""";"53E53'05""";WGS84;H;15,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;104,2;Białogard Sławoborze;Białogard Sławoborze;"15E41'03""";"53E53'08""";WGS84;H;10,0
+Pozwolenie;2018-02-14;2028-02-14;Program 1;106;Białogard Sławoborze;78-314 Sławoborze, Trzciana;"15E40'59""";"53E53'05""";WGS84;H;10,0
+Dec. zmieniająca;2025-02-06;2030-07-22;Program 1;92,3;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;V;30
+Dec. zmieniająca;2025-02-06;2030-07-22;Program 3;96;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;V;30
+Pozwolenie;2025-12-30;2035-12-29;Radio Białystok;99,4;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;V;30
+Pozwolenie;2025-12-30;2035-12-29;Radio Regionalne;99,4;Białystok Centrum;Białystok, ul. Cieszyńska 3;"23E08'58""";"53E07'37""";WGS84;V;1,00
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;100,2;Białystok Centrum;Białystok, ul. Cieszyńska;"23E08'58""";"53E07'38""";WGS84;V;1,00
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;100,2;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;H;120
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;100,2;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;H;120
+Pozwolenie;2026-02-19;2028-06-22;Radio Maryja;104,7;Białystok Centrum;Białystok, ul. Cieszyńska;"23E08'57""";"53E07'38""";WGS84;V;1,00
+Pozwolenie;2026-02-19;2028-06-22;Radio Maryja;104,7;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,3;Białystok Centrum;Białystok Centrum;"23E08'58""";"53E07'38""";WGS84;V;1,00
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;107,3;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;H;76
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,3;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;H;120
+Pozwolenie;2023-12-07;2033-12-06;PR I;90,7;Bieszczady g. Jawor;Bieszczady g. Jawor;"22E29'40""";"49E23'02""";1942;H;30
+Pozwolenie;2023-12-07;2033-12-06;PR III;96,3;Bieszczady g. Jawor;Bieszczady g. Jawor;"22E29'40""";"49E23'02""";1942;H;30
+Pozwolenie;2025-07-01;2035-07-01;Radio Regionalne;99,2;Bieszczady; Bieszczady, Góra Jawor;"22E29'27""";"49E22'59""";1942;H;5,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;101,1;Solina G. Jawor;Bieszczady G. Jawor;"22E29'34""";"49E23'01""";WGS84;H;30
+Pozwolenie;2019-05-14;2028-06-08;Radio ZET;103,1;Bieszczady G. Jawor;Bieszczady G. Jawor;"22E29'34""";"49E23'01""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;103,1;Bieszczady g. Jawor;Bieszczady G. Jawor;"22E29'34""";"49E23'01""";WGS84;H;13,2
+Pozwolenie;2021-12-30;2031-07-14;Radio FARA - Rozgłośnia Archidiecezji Przemyskiej;104,5;Czarnorzeki;Czarnorzeki k. Krosna;"21E49'58""";"49E44'20""";WGS84;V;1,00
+Dec. zmieniająca;2026-09-14;2030-03-17;Radio Regionalne;89;Bogatynia;Bogatynia g. Wysoka;"14E59'23""";"50E52'38""";WGS84;H;1,00
+Pozwolenie;2025-12-01;2035-11-10;Program 1;92,8;Bogatynia;Bogatynia Góra Wysoka;"14E59'25""";"50E52'37""";WGS84;H;1,00
+Pozwolenie;2022-04-08;2032-02-13;Radio Plus Legnica;94,9;Łysa Góra k. Dziwiszowa;Łysa Góra k. Dziwiszowa;"15E48'06""";"50E57'39""";WGS84;V;5,0
+Pozwolenie;2019-10-22;2028-06-22;Radio Maryja;100,3;Bogatynia g. Wysoka;Bogatynia Góra Wysoka;"14E59'23""";"50E52'38""";WGS84;H;1,00
+Pozwolenie;2022-04-08;2032-02-13;Radio Plus Legnica;102,8;Lubań Stóg Izerski;Lubań Stóg Izerski;"15E18'13""";"50E53'27""";WGS84;H;1,00
+Pozwolenie;2016-12-28;2026-12-16;PR II;102,3;Elbląg Jagodnik;82-316 Jagodnik, działka nr 110;"19E29'41""";"54E12'28""";WGS84;H;5,0
+Pozwolenie;2021-10-06;2031-10-04;Program 2;102,3;Elbląg Jagodnik;Elbląg Jagodnik;"19E29'41""";"54E12'28""";WGS84;H;5,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;104,2;Elbląg Jagodnik;Elbląg Jagodnik;"19E29'34""";"54E12'27""";WGS84;H;10,0
+Pozwolenie;2020-09-01;2028-06-22;Radio Maryja;106,2;Lidzbark Warmiński;Lidzbark Warmiński, ul. Dąbrowskiego 19;"20E33'57""";"54E08'24""";WGS84;H;11,0
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;93,3;Bydgoszcz;Bydgoszcz, ul. Chodkiewicza 61;"18E01'44""";"53E07'57""";WGS84;H;0,50
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;93,3;Bydgoszcz Trzeciewiec;Bydgoszcz Trzeciewiec;"18E10'25""";"53E16'00""";WGS84;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95,6;Bydgoszcz;Bydgoszcz;"18E01'44""";"53E07'57""";WGS84;H;0,50
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;95,6;Bydgoszcz Trzeciewiec;Bydgoszcz Trzeciewiec;"18E10'25""";"53E16'00""";WGS84;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95,6;Bydgoszcz Trzeciewiec;Bydgoszcz Trzeciewiec;"18E10'25""";"53E16'00""";WGS84;H;120
+Pozwolenie;2018-10-05;2028-10-04;Program 2;97,6;Bydgoszcz Trzeciewiec;86-020 Dobrcz, Trzeciewiec;"18E10'32""";"53E16'01""";1942;H;120
+Pozwolenie;2025-09-03;2035-09-03;Radio PiK;100,1;Bydgoszcz;Bydgoszcz, ul. Chodkiewicza 61;"18E01'44""";"53E07'57""";WGS84;H;0,50
+Pozwolenie;2025-09-03;2035-09-03;Radio PiK;100,1;Bydgoszcz Trzeciewiec;Trzeciewiec;"18E10'25""";"53E16'00""";WGS84;H;120
+Pozwolenie;2018-10-05;2028-10-04;Program 3;102,1;Bydgoszcz Trzeciewiec;86-020 Dobrcz, Trzeciewiec;"18E10'32""";"53E16'01""";1942;H;120
+Pozwolenie;2018-10-05;2028-10-04;Program 1;106,6;Bydgoszcz Trzeciewiec;86-020 Dobrcz, Trzeciewiec;"18E10'32""";"53E16'01""";1942;H;60
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;101,4;Czersk Nieżurawa;Czersk Nieżurawa;"17E53'23""";"53E47'25""";WGS84;H;10,0
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;104;Świecie Dólsk;Dólsk k/Świecia;"18E22'14""";"53E27'48""";WGS84;V;10,0
+Pozwolenie;2022-11-15;2032-11-15;Program Regionalny;107;Wojsk;Wojsk Borsk;"17E25'30""";"54E03'13""";WGS84;V;10,0
+Pozwolenie;2020-05-13;2030-05-12;Program 2;90,6;Częstochowa;Wręczyca;"18E51'57""";"50E50'56""";1942;H;60
+Pozwolenie;2020-05-13;2030-05-12;Program 3;91,7;Częstochowa;Wręczyca;"18E51'57""";"50E50'56""";1942;H;60
+Pozwolenie;2023-12-20;2033-12-20;Radio Regionalne;98,4;Częstochowa Wręczyca;Wręczyca;"18E51'57""";"50E50'56""";1942;H;60
+Pozwolenie;2019-05-21;2028-12-01;Radio Jasna Góra;100,6;Częstochowa Wręczyca Wielka;Częstochowa Wręczyca Wielka;"18E51'50""";"50E50'55""";WGS84;H;60
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;103,4;Częstochowa Błeszno;Częstochowa Błeszno;"19E08'45""";"50E46'23""";WGS84;V;2,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;103,4;Częstochowa Wręczyca;Częstochowa Wręczyca Wielka;"18E51'50""";"50E50'55""";WGS84;H;60
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;105,9;Częstochowa Błeszno;Częstochowa, ul. Palmowa 25a;"19E08'45""";"50E46'23""";WGS84;V;2,5
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;105,9;Częstochowa Wręczyca Wielka;Częstochowa Wręczyca;"18E51'50""";"50E50'55""";WGS84;H;60
+Dec. zmieniająca;2025-12-22;2031-10-22;Program 2;88,7;Dęblin;Ryki;"21E58'06""";"51E37'26""";WGS84;H;10,0
+Pozwolenie;2021-07-15;2031-07-14;Radio Plus Radom;90,7;Radom ul. Przytycka;Radom, ul. Przytycka 2;"21E06'46""";"51E24'34""";WGS84;H;5,0
+Dec. zmieniająca;2026-04-13;2028-06-08;Radio ZET;91,6;Dęblin Ryki;Dęblin Ryki;"21E57'59""";"51E37'25""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;91,6;Dęblin Ryki;Dęblin Ryki;"21E57'59""";"51E37'25""";WGS84;H;10,0
+Pozwolenie;2026-05-08;2036-05-07;Radio Regionalne;103,1;Kazimierz Dolny Góry I;Kazimierz Dolny, ul. Góry 46;"21E58'06""";"51E19'32""";WGS84;H;1,00
+Pozwolenie;2026-05-08;2036-05-07;Radio Regionalne;103,1;Dęblin Ryki;Ryki;"21E58'06""";"51E37'26""";WGS84;H;12,0
+Dec. zmieniająca;2025-12-22;2031-10-25;Program 1;105,1;Dęblin;Ryki;"21E58'06""";"51E37'26""";WGS84;H;10,0
+Pozwolenie;2026-04-27;2028-06-22;Radio Maryja;107,9;Dęblin Ryki;Dęblin Ryki;"21E57'59""";"51E37'25""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;107,9;Dęblin Ryki;Dęblin Ryki;"21E57'59""";"51E37'25""";WGS84;H;10,0
+Pozwolenie;2022-04-29;2032-02-18;ESKA Gorzów;93,8;Gorzów Wielkopolski;Gorzów Wielkopolski, ul. Energetyków 6;"15E16'18""";"52E45'00""";WGS84;H;10,0
+Pozwolenie;2019-12-13;2028-06-22;Radio Maryja;98,8;Gorzów Wlkp. Baczyna;Baczyna k/Gorzowa Wlkp. ul. Metalowców 4;"15E09'18""";"52E44'33""";WGS84;V;10,0
+Pozwolenie;2023-06-01;2031-08-17;Radio PLUS Gorzów;100,7;Gorzów Wielkopolski;Gorzów Wielkopolski ul. Jagiellończyka 8;"15E13'43""";"52E44'33""";WGS84;V;10,0
+Pozwolenie;2019-09-09;2028-06-22;Radio Maryja;103,5;Gogolice;Gogolice;"14E36'34""";"52E54'28""";WGS84;V;3,0
+Sprostowanie;2019-09-25;2028-06-22;Radio Maryja;103,5;Gogolice;Gogolice;"14E36'34""";"52E54'28""";WGS84;V;3,0
+Pozwolenie;2017-12-29;2027-12-29;Program 4 - Polskie Radio 24;105,4;Gorzów Wielkopolski;Gorzów Wielkopolski, ul. Energetyków 5;"15E16'17""";"52E44'59""";WGS84;H;1,00
+Dec. zmieniająca;2025-07-21;2029-05-16;Radio 5;102,6;Ełk;Ełk, ul. Ciepła 2;"22E22'28""";"53E49'00""";WGS84;V;2,0
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;105,1;Ełk;Ełk ul. Przemysłowa 10;"22E21'35""";"53E48'59""";WGS84;V;10,0
+Pozwolenie;2023-03-02;2028-05-25;RMF FM;106,5;Ełk Oracze;Ełk Oracze;"22E19'35""";"53E52'41""";WGS84;V;10,0
+Pozwolenie;2023-10-06;2028-05-25;RMF FM;106,5;Ełk Oracze;Ełk Oracze;"22E19'35""";"53E52'41""";WGS84;V;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;106,5;Ełk Oracze;Ełk Oracze;"22E19'35""";"53E52'41""";WGS84;V;10,0
+Pozwolenie;2018-10-31;2028-10-30;Program 1;95,7;Gdańsk Chwaszczyno;80-209 Chwaszczyno, ul. Telewizyjna 9;"18E26'00""";"54E27'11""";WGS84;H;120
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;98,4;Gdańsk Jaśkowa Kopa;Gdańsk, ul. Migowska 15;"18E36'09""";"54E22'00""";WGS84;H;2,00
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;98,4;Gdańsk Chwaszczyno;Gdańsk Chwaszczyno;"18E26'09""";"54E27'10""";WGS84;H;120
+Pozwolenie;2018-10-31;2028-10-30;Program 3;99,9;Gdańsk Chwaszczyno;80-209 Chwaszczyno, ul. Telewizyjna 9;"18E25'53""";"54E27'11""";WGS84;H;120
+Pozwolenie;2022-10-21;2031-12-01;Radio Plus;101,7;Gdańsk Chwaszczyno;Gdańsk Chwaszczyno;"18E25'53""";"54E27'11""";WGS84;H;120
+Dec. zmieniająca;2018-11-16;2028-06-25;Radio Regionalne;103,7;Gdańsk Chwaszczyno;80-209 Chwaszczyno, ul. Rewerenda 6;"18E26'00""";"54E27'12""";1942;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;105;Gdańsk Jaśkowa Kopa;Gdańsk Jaśkowa Kopa;"18E36'07""";"54E22'00""";WGS84;H;2,0
+Dec. zmieniająca;2018-11-16;2028-06-08;Radio ZET;105;Gdańsk Chwaszczyno;Gdańsk Chwaszczyno;"18E26'09""";"54E27'10""";WGS84;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;105;Gdańsk Chwaszczyno;Gdańsk Chwaszczyno;"18E26'09""";"54E27'10""";WGS84;H;120
+Dec. zmieniająca;2025-02-06;2028-03-27;Program 2;92,6;Giżycko Miłki;11-513 Miłki, ul. Jeziorna 2;"21E50'43""";"53E56'17""";WGS84;V;10,0
+Dec. zmieniająca;2025-02-06;2028-03-27;Program 3;94,4;Giżycko Miłki;11-513 Miłki, ul. Jeziorna 2;"21E50'43""";"53E56'17""";WGS84;V;10,0
+Dec. zmieniająca;2025-01-07;2029-09-11;Radio Regionalne;99,6;Giżycko Miłki;Miłki;"21E50'53""";"53E56'18""";1942;V;10,0
+Dec. zmieniająca;2025-01-15;2028-05-25;RMF FM;102;Giżycko Miłki;Giżycko Miłki;"21E50'46""";"53E56'17""";WGS84;V;10,0
+Dec. zmieniająca;2024-11-25;2028-06-08;Radio ZET;104;Giżycko Miłki;Giżycko Miłki;"21E50'46""";"53E56'17""";WGS84;V;10,0
+Pozwolenie;2018-08-12;2028-08-11;Meloradio 107,0;107;Giżycko;Giżycko, ul. 3 Maja 2;"21E46'04""";"54E02'14""";1942;V;2,0
+Pozwolenie;2026-11-19;2035-05-29;Radio Gryfice;90,7;Gryfice;Gryfice, ul. Trzygłowska 11a;"15E11'26""";"53E54'15""";WGS84;H;2,00
+Dec. zmieniająca;2020-01-24;2028-06-08;Radio ZET;92,9;Gryfice ul. Trzygłowska;Gryfice;"15E12'04""";"53E54'54""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;92,9;Gryfice;Gryfice;"15E12'04""";"53E54'54""";WGS84;H;10,0
+Pozwolenie;2025-11-02;2035-10-30;Radio Regionalne;98,7;Białogard ;Sławoborze;"15E41'03""";"53E53'08""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;102,9;Gryfice;Gryfice;"15E12'29""";"53E55'44""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;102;Bielsk Podlaski;Bielsk Podlaski ul. Kleszczelowska 84a;"23E12'17""";"52E44'42""";WGS84;V;10,0
+Pozwolenie;2018-07-16;2028-03-31;Program Regionalny;104,1;Makarki;Makarki;"22E46'09""";"52E32'59""";WGS84;V;10,0
+Pozwolenie;2021-05-27;2028-06-22;Radio Maryja;107,7;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;10,0
+Dec. zmieniająca;2025-03-17;2028-06-08;Radio ZET;100,7;Zamość Feliksówka;Zamość Feliksówka;"23E15'43""";"50E36'35""";WGS84;V;2,00
+Pozwolenie;2021-03-01;2028-06-08;Radio ZET;104,6;Hrubieszów;Hrubieszów Trzeszczany Pierwsze;"23E46'42""";"50E49'00""";WGS84;V;0,75
+Pozwolenie;2020-05-22;2030-05-22;Program 4 - Polskie Radio 24;107,4;Hrubieszów;Trzeszczany Pierwsze;"23E46'42""";"50E49'00""";WGS84;V;0,50
+Pozwolenie;2019-11-12;2028-06-22;Radio Maryja;93,1;Krynica g. Jaworzyna;Krynica Jaworzyna;"20E53'43""";"49E25'01""";WGS84;H;1,00
+Pozwolenie;2020-07-06;2028-06-22;Radio Maryja;95,1;Nowy Sącz Wysokie;Wysokie k/Nowego Sącza;"20E34'34""";"49E39'09""";WGS84;H;1,00
+Pozwolenie;2019-04-30;2029-04-25;Program 4 - Polskie Radio 24;98,4;Krynica G. Jaworzyna;Muszyna;"20E53'43""";"49E25'02""";WGS84;H;1,00
+Dec. zmieniająca;2021-12-15;2031-10-25;Program Regionalny;102,1;Krynica;G. Jaworzyna;"20E53'43""";"49E25'01""";WGS84;H;1,00
+Pozwolenie;2026-08-02;2036-07-29;RMF MAXXX - Nowy Sącz;104,6;Krynica Góra Parkowa;Krynica-Zdrój Góra Parkowa;"20E58'01""";"49E24'55""";WGS84;H;0,100
+Pozwolenie;2018-05-10;2028-05-09;Program 1;106,4;Krynica g. Jaworzyna;33-370 Muszyna;"20E53'43""";"49E25'02""";WGS84;H;1,00
+Pozwolenie;2024-01-11;2034-01-10;Program 1;92,5;Jelenia Góra Śnieżne Kotły;Jelenia Góra Śnieżne Kotły;"15E33'25""";"50E46'44""";WGS84;H;10,0
+Pozwolenie;2024-01-11;2034-01-10;Program 3;94;Jelenia Góra Śnieżne Kotły;Jelenia Góra Śnieżne Kotły;"15E33'25""";"50E46'44""";WGS84;H;10,0
+Pozwolenie;2021-07-13;2031-07-13;Radio Regionalne;96,7;Jelenia Góra;Śnieżne Kotły;"15E33'32""";"50E46'46""";1942;H;10,0
+Pozwolenie;2019-09-19;2029-09-19;Radio Regionalne;96,7;Jelenia Góra;Śnieżne Kotły;"15E33'32""";"50E46'46""";1942;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;100,8;Jelenia Góra Śnieżne Kotły;Jelenia Góra Śnieżne Kotły;"15E33'25""";"50E46'44""";WGS84;H;10,0
+Pozwolenie;2025-09-10;2028-06-08;Radio ZET;104,2;Jelenia Góra Łysa Góra;Jelenia Góra Łysa Góra;"15E48'06""";"50E57'39""";WGS84;H;10,0
+Pozwolenie;2022-05-17;2032-05-16;Muzyczne Radio;106,7;Góra Świeradowiec;Góra Świeradowiec;"15E19'43""";"50E53'04""";WGS84;V;5,0
+Pozwolenie;2022-05-17;2032-05-16;Muzyczne Radio;90,9;Wałbrzych Chełmiec;Wałbrzych Góra Chełmiec;"16E12'38""";"50E46'45""";WGS84;H;5,0
+Pozwolenie;2025-11-03;2035-11-03;Program 2;92,4;Kłodzko;Kłodzko, ul. Zajęcza 3;"16E37'57""";"50E26'36""";1942;H;2,00
+Pozwolenie;2019-03-14;2028-06-08;Radio ZET;97,2;Wałbrzych Chełmiec;Wałbrzych G. Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;1,00
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;97,2;Wałbrzych Chełmiec;Wałbrzych G. Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;1,00
+Pozwolenie;2022-05-17;2032-05-16;Muzyczne Radio;105,8;Komarno Góra Baraniec;Komarno, Góra Baraniec;"15E53'04""";"50E56'26""";WGS84;V;10,0
+Pozwolenie;2022-02-17;2031-07-14;Radio Rodzina;107,2;Bystrzyca Kłodzka ;Bystrzyca Kłodzka Góra Igliczna 1;"16E44'53""";"50E14'26""";WGS84;V;2,00
+Dec. zmieniająca;2025-03-24;2027-09-11;Radio Regionalne;91,1;Kalisz ;Kalisz Mikstat;"17E59'40""";"51E31'58""";WGS84;H;10,0
+Dec. zmieniająca;2025-02-08;2028-04-10;Program 2;95,6;Kalisz Mikstat;Kaliszkowice Kaliskie;"17E59'46""";"51E31'57""";1942;H;10,0
+Dec. zmieniająca;2025-01-15;2028-05-25;RMF FM;98;Kalisz Mikstat;Kalisz Mikstat;"17E59'40""";"51E31'58""";WGS84;H;10,0
+Dec. zmieniająca;2025-02-08;2028-04-10;Program 3;102,5;Kalisz Mikstat;Kaliszkowice Kaliskie;"17E59'39""";"51E31'56""";WGS84;H;10,0
+Dec. zmieniająca;2024-11-25;2028-06-08;Radio ZET;104,4;Kalisz Mikstat;Kalisz Mikstat;"17E59'40""";"51E31'58""";WGS84;H;10,0
+Dec. zmieniająca;2025-03-04;2032-01-24;Radio Centrum;106,4;Kalisz Mikstat;Kalisz Mikstat;"17E59'40""";"51E31'58""";WGS84;H;10,0
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;93;Katowice Bytków;Siemianowice Śląskie, ul. Wróblewskiego 75;"19E00'20""";"50E17'44""";WGS84;H;0,100
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;93;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;H;60
+Pozwolenie;2017-04-21;2027-04-20;PR I;97,9;Katowice Kosztowy;41-409 Mysłowice, ul. Orła Białego 34;"19E07'06""";"50E11'20""";1942;H;60
+Pozwolenie;2017-04-21;2027-04-20;PR III;99,7;Katowice Kosztowy;41-409 Mysłowice, ul. Orła Białego 34;"19E07'06""";"50E11'20""";1942;H;60
+Pozwolenie;2017-05-22;2027-05-18;Radio Regionalne;102,2;Katowice Kosztowy;41-403 Mysłowice, ul. Orła Białego 34;"19E07'06""";"50E11'20""";1942;H;60
+Pozwolenie;2017-04-21;2027-04-20;PR II;105,6;Katowice Kosztowy;41-409 Mysłowice, ul. Orła Białego 34;"19E07'06""";"50E11'20""";1942;H;60
+Pozwolenie;2021-08-23;2031-07-14;Radio EM;107,6;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;H;60
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;88,2;Kielce Targowa;Kielce, ul. Targowa 18;"20E37'53""";"50E52'35""";WGS84;V;0,50
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;88,2;Kielce Święty Krzyż;Kielce Święty Krzyż;"21E02'55""";"50E51'38""";WGS84;V;120
+Pozwolenie;2018-02-26;2028-02-20;Program 1;92,3;Kielce Święty Krzyż;26-004 Bieliny;"21E02'54""";"50E51'37""";WGS84;V;60
+Pozwolenie;2020-10-26;2030-10-22;Program 1;92,3;Kielce Święty Krzyż;Bieliny;"21E02'54""";"50E51'37""";WGS84;V;60
+Pozwolenie;2018-02-26;2028-02-20;Program 3;96,2;Kielce Święty Krzyż;26-004 Bieliny;"21E02'54""";"50E51'37""";WGS84;V;60
+Pozwolenie;2020-10-26;2030-10-23;Program 3;96,2;Kielce Święty Krzyż;Bieliny;"21E02'54""";"50E51'37""";WGS84;V;60
+Pozwolenie;2026-05-08;2036-05-07;Radio Regionalne;101,4;Sandomierz;Sandomierz, ul. Mokoszyńska 2;"21E45'55""";"50E41'54""";WGS84;V;0,100
+Pozwolenie;2026-05-08;2036-05-07;Radio Regionalne;101,4;Kielce Św. Krzyż;Św. Krzyż;"21E02'55""";"50E51'38""";WGS84;V;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;105,3;Kielce Święty Krzyż;Kielce Święty Krzyż;"21E02'55""";"50E51'38""";WGS84;V;60
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;105,3;Kielce ul. Targowa;Kielce ul. Targowa;"20E35'54""";"50E52'34""";WGS84;V;0,50
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;105,3;Kielce Święty Krzyż;Kielce Święty Krzyż;"21E02'55""";"50E51'38""";WGS84;V;60
+Pozwolenie;2026-02-04;2028-06-22;Radio Maryja;107,2;Kielce Święty Krzyż;Kielce Św. Krzyż;"21E02'55""";"50E51'38""";WGS84;V;120
+Pozwolenie;2026-02-04;2028-06-22;Radio Maryja;107,2;Kielce ul. Targowa;Kielce, ul. Targowa;"20E35'56""";"50E52'34""";WGS84;V;0,50
+Pozwolenie;2022-11-17;2032-11-15;Program 1;87,5;Częstochowa;Wręczyca;"18E51'57""";"50E50'56""";1942;H;10,0
+Dec. zmieniająca;2025-02-08;2028-02-20;Program 4 - Polskie Radio 24;94,2;Kalisz Mikstat;Kaliszkowice Kaliskie;"17E59'39""";"51E31'56""";WGS84;H;10,0
+Pozwolenie;2024-05-27;2034-05-17;Radio Regionalne;96,3;Kluczbork;Kluczbork komin EC ul. Kołłątaja 8;"18E11'56""";"50E58'51""";WGS84;H;30
+Pozwolenie;2023-06-27;2033-05-15;Radio Regionalne;96,3;Kluczbork;Kluczbork, ul. Kołłątaja 8;"18E11'56""";"50E58'51""";WGS84;H;30
+Dec. zmieniająca;2025-02-08;2034-04-26;Program 1;100;Kalisz Mikstat;Kaliszkowice Kaliskie;"17E59'39""";"51E31'56""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;102,8;Kluczbork Wierzbica;Kluczbork m. Wierzbica Górna;"18E00'29""";"51E01'55""";WGS84;H;10,0
+Pozwolenie;2019-12-13;2028-06-22;Radio Maryja;105,2;Wieluń;Wieluń ul. Ciepłownicza 26;"18E34'07""";"51E13'55""";WGS84;V;5,0
+Dec. zmieniająca;2023-02-08;2032-10-20;Program 3;89,2;Kłodzko Czarna Góra; Kłodzko Czarna Góra;"16E48'17""";"50E15'21""";1942;H;10,0
+Pozwolenie;2022-12-01;2032-12-01;Program Regionalny;96;Kłodzko Czarna Góra;Kłodzko Czarna Góra;"16E48'17""";"50E15'21""";1942;H;10,0
+Pozwolenie;2022-12-15;2032-11-09;Program 1;97,6;Kłodzko;Czarna Góra;"16E48'17""";"50E15'21""";1942;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;101,6;Kłodzko Czarna Góra;Kłodzko Czarna Góra;"16E48'10""";"50E15'19""";WGS84;H;10,0
+Pozwolenie;2019-04-04;2028-06-08;Radio ZET;103,8;Kłodzko Czarna Góra;Kłodzko Czarna Góra;"16E48'10""";"50E15'19""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;103,8;Kłodzko Czarna Góra;Kłodzko Czarna Góra;"16E48'10""";"50E15'19""";WGS84;H;10,0
+Pozwolenie;2019-10-22;2028-06-22;Radio Maryja;106,3;Kłodzko Czarna Góra;Kłodzko Czarna Góra;"16E48'10""";"50E15'19""";WGS84;H;5,0
+Pozwolenie;2020-05-12;2030-05-11;Program 1;87,7;Konin Żółwieniec;Konin Żółwieniec;"18E19'47""";"52E23'56""";1942;H;30
+Pozwolenie;2022-08-01;2032-08-01;Program Regionalny;91,9;Konin Żółwieniec;Konin Żółwieniec;"18E19'40""";"52E23'55""";WGS84;H;30
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;98,9;Konin ul. 11 Listopada;Konin, ul. 11 Listopada 17/33a;"18E16'19""";"52E13'49""";WGS84;V;0,79
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;98,9;Konin Żółwieniec;Konin Żółwieniec;"18E19'40""";"52E23'55""";WGS84;H;30
+Pozwolenie;2020-05-12;2030-05-11;Program 3;103,3;Konin Żółwieniec;Konin Żółwieniec;"18E19'47""";"52E23'56""";1942;H;30
+Pozwolenie;2026-02-04;2028-06-22;Radio Maryja;105,1;Konin ul. 11 Listopada;Konin, ul.11 Listopada;"18E16'19""";"52E13'49""";WGS84;V;0,80
+Pozwolenie;2026-02-04;2028-06-22;Radio Maryja;105,1;Konin Żółwieniec;Konin Żółwieniec;"18E19'40""";"52E23'55""";WGS84;H;30
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,1;Konin ul. 11 Listopada;Konin ul. 11 Listopada;"18E16'19""";"52E13'44""";WGS84;V;0,80
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,1;Konin Żółwieniec;Konin Żółwieniec;"18E19'40""";"52E23'55""";WGS84;H;30
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;89,3;Koszalin Gołogóra;Koszalin Gołogóra;"16E44'20""";"54E00'14""";WGS84;V;60
+Pozwolenie;2020-04-08;2030-04-07;Program 2;93,8;Koszalin Gołogóra;Koszalin Gołogóra;"16E44'27""";"54E00'15""";1942;H;60
+Pozwolenie;2020-04-08;2030-04-07;Program 3;97,4;Koszalin Gołogóra;Koszalin Gołogóra;"16E44'27""";"54E00'15""";1942;H;60
+Pozwolenie;2019-06-18;2029-06-18;Program Regionalny;103,1;Koszalin Gołogóra;Koszalin Gołogóra;"16E44'27""";"54E00'15""";1942;H;60
+Pozwolenie;2019-04-15;2028-06-08;Radio ZET;105,3;Koszalin Gołogóra;Koszalin Gołogóra;"16E44'20""";"54E00'14""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;105,3;Koszalin Gołogóra;Koszalin Gołogóra;"16E44'20""";"54E00'14""";WGS84;H;30
+Pozwolenie;2020-03-03;2030-03-02;Program 1;107,9;Koszalin;Gołogóra;"16E44'20""";"54E00'14""";WGS84;H;60
+Pozwolenie;2019-04-10;2028-06-08;Radio ZET;88,7;Koszalin Góra Chełmska;Koszalin Góra Chełmska;"16E13'35""";"54E12'14""";WGS84;H;1,00
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;88,7;Koszalin Góra Chełmska;Koszalin G. Chełmska;"16E13'35""";"54E12'14""";WGS84;H;1,00
+Pozwolenie;2021-12-02;2031-12-01;Radio Kołobrzeg;90,2;Kołobrzeg Stramnica;Stramnica k/Kołobrzegu;"15E38'13""";"54E08'58""";WGS84;V;1,00
+Pozwolenie;2021-09-13;2031-07-14;Radio PLUS Koszalin;102,6;Koszalin Chełmska Góra;Koszalin Chełmska Góra;"16E13'27""";"54E12'26""";WGS84;V;1,00
+Pozwolenie;2024-12-11;2031-07-14;Radio PLUS Koszalin;102,6;Koszalin Chełmska Góra;Koszalin Chełmska Góra;"16E13'27""";"54E12'26""";WGS84;V;1,00
+Pozwolenie;2019-03-22;2028-05-25;RMF FM;104,9;Koszalin Góra Chełmska;Koszalin G. Chełmska;"16E13'35""";"54E12'14""";WGS84;V;1,00
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;107,4;Koszalin G. Chełmska;Koszalin Góra Chełmska;"16E13'27""";"54E12'26""";WGS84;V;1,00
+Pozwolenie;2020-04-22;2030-04-22;Program 1;89,4;Kraków Chorągwica;Kraków Chorągwica;"20E05'04""";"49E57'25""";1942;H;60
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;96;Kraków Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'06""";"50E03'01""";WGS84;V;1,00
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;96;Kraków Chorągwica;Kraków Chorągwica;"20E04'57""";"49E57'24""";WGS84;H;60
+Pozwolenie;2020-04-22;2030-04-22;Program 3;99,4;Kraków Chorągwica;Kraków Chorągwica;"20E05'04""";"49E57'25""";1942;H;60
+Pozwolenie;2026-05-08;2036-05-07;Program Regionalny;101,6;Kraków Chorągwica;Kraków Chorągwica;"20E04'57""";"49E57'24""";WGS84;H;60
+Pozwolenie;2026-05-08;2036-05-07;Program Regionalny;101,6;Kraków Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'06""";"50E03'01""";WGS84;V;1,00
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;104,1;Kraków Chorągwica;Kraków Chorągwica;"20E04'57""";"49E57'24""";WGS84;H;60
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;104,1;Kraków ul. Malczewskiego;Kraków ul. Malczewskiego;"19E54'06""";"50E03'01""";WGS84;V;0,60
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;104,1;Kraków Chorągwica;Kraków Chorągwica;"20E04'57""";"49E57'24""";WGS84;H;60
+Pozwolenie;2022-09-29;2031-08-31;Radio PLUS Kraków;106,1;Kraków Chorągwica;Kraków Chorągwica;"20E04'57""";"49E57'24""";WGS84;H;10,0
+Pozwolenie;2023-02-28;2033-02-28;Program 2;89,6;Krynica G. Jaworzyna;Muszyna;"20E53'43""";"49E25'02""";WGS84;H;0,100
+Pozwolenie;2024-01-15;2034-01-09;Program 3;91,6;Gorlice;Gorlice, ul. Chopina 33;"21E10'57""";"49E40'38""";WGS84;H;0,200
+Pozwolenie;2022-08-01;2032-07-10;Radio Regionalne;97,4;Gorlice;Gorlice;"21E10'57""";"49E40'38""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,6;Krosno Czarnorzeki;Krosno Czarnorzeki;"21E49'58""";"49E44'20""";WGS84;H;10,0
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;102,6;Tarnów Tuchów Lubaszowa;Tarnów Tuchów Lubaszowa gm. Jodłówka Tuchowska;"21E02'48""";"49E50'56""";WGS84;H;10,0
+Pozwolenie;2017-07-26;2027-05-30;Lem.fm;106,6;Gorlice;Gorlice, ul. Chopina 33;"21E10'57""";"49E40'38""";WGS84;V;0,200
+Pozwolenie;2019-01-29;2029-01-29;Program 2;88,2;Lębork Skórowo Nowe;Nowe Skórowo;"17E29'54""";"54E29'42""";WGS84;H;10,0
+Pozwolenie;2024-10-03;2034-10-02;Radio Regionalne;91,1;Lębork Skórowo Nowe;Skórowo Nowe;"17E30'00""";"54E29'44""";WGS84;H;10,0
+Pozwolenie;2024-03-11;2034-03-11;Radio Regionalne;91,1;Lębork Skórowo Nowe;Skórowo Nowe;"17E30'00""";"54E29'44""";WGS84;H;10,0
+Pozwolenie;2019-04-04;2028-06-08;Radio ZET;96,6;Lębork Skórowo Nowe;Lębork Skórowo;"17E30'00""";"54E29'44""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;96,6;Lębork Skórowo Nowe;Lębork Skórowo;"17E30'00""";"54E29'44""";WGS84;H;10,0
+Pozwolenie;2021-05-27;2028-06-22;Radio Maryja;102,4;Szymbark;Szymbark;"18E07'39""";"54E12'39""";WGS84;V;1,00
+Pozwolenie;2022-05-30;2032-01-08;WEEKEND FM;105,8;Bytów;Bytów, ul. Przemysłowa 5;"17E29'38""";"54E10'52""";WGS84;V;0,50
+Pozwolenie;2024-04-02;2034-03-29;Program 4 - Polskie Radio 24;107,5;Lębork Skórowo Nowe;Nowe Skórowo;"17E29'54""";"54E29'42""";WGS84;H;10,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95;Leżajsk ul. Mickiewicza;Leżajsk ul. Mickiewicza;"22E25'17""";"50E15'33""";WGS84;V;0,53
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95;Leżajsk Giedlarowa;Leżajsk;"22E24'18""";"50E14'54""";WGS84;V;20,0
+Pozwolenie;2026-04-15;2036-04-03;Program 1;96,8;Leżajsk;Leżajsk Giedlarowa;"22E24'25""";"50E14'55""";1942;V;10,0
+Pozwolenie;2026-04-15;2036-04-07;Program 3;98,9;Leżajsk;Leżajsk Giedlarowa;"22E24'18""";"50E14'54""";WGS84;V;10,0
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;101,8;Leżajsk ul. Mickiewicza;Leżajsk, ul. Mickiewicza 50;"22E25'17""";"50E15'34""";WGS84;V;0,95
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;101,8;Leżajsk Giedlarowa;Leżajsk;"22E24'18""";"50E14'54""";WGS84;H;60
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;101,8;Leżajsk Giedlarowa;Leżajsk;"22E24'18""";"50E14'54""";WGS84;H;60
+Pozwolenie;2025-09-01;2035-09-01;Radio Regionalne;102,9;Leżajsk Giedlarowa;Leżajsk;"22E24'18""";"50E14'54""";WGS84;V;30
+Pozwolenie;2026-02-04;2028-06-22;Radio Maryja;106,3;Leżajsk ul. Mickiewicza;Leżajsk, ul. Mickiewicza 50;"22E25'17""";"50E15'34""";WGS84;V;0,95
+Pozwolenie;2026-02-04;2028-06-22;Radio Maryja;106,3;Leżajsk Giedlarowa;Leżajsk Giedlarowa;"22E24'18""";"50E14'54""";WGS84;V;20,0
+Pozwolenie;2026-04-21;2036-04-20;Program 2;88,4;Lubaczów Boble;Lubaczów, Boble;"23E10'22""";"50E06'04""";WGS84;V;10,0
+Pozwolenie;2026-04-21;2036-04-20;Program 3;96;Lubaczów Boble;Lubaczów, Boble;"23E10'22""";"50E06'04""";WGS84;V;10,0
+Pozwolenie;2026-04-21;2036-04-20;Program 1;100;Lubaczów Boble;Lubaczów, Boble;"23E10'22""";"50E06'04""";WGS84;V;10,0
+Pozwolenie;2019-11-12;2028-06-22;Radio Maryja;102,3;Lubaczów;Lubaczów;"23E10'21""";"50E06'03""";WGS84;V;10,0
+Pozwolenie;2025-09-01;2035-09-01;Radio Regionalne;103,7;Lubaczów;Krowica Lasowa;"23E10'22""";"50E06'04""";WGS84;V;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;105,1;Przemyśl Tatarska Góra;Przemyśl Tatarska Góra;"22E45'57""";"49E46'25""";WGS84;V;1,00
+Dec. zmieniająca;2026-03-10;2028-06-08;Radio ZET;89,4;Lubań Nowa Karczma;Lubań Nowa Karczma;"15E10'28""";"51E08'58""";WGS84;H;60
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;89,4;Lubań Nowa Karczma;Lubań Nowa Karczma;"15E10'28""";"51E08'58""";WGS84;H;28
+Pozwolenie;2018-10-11;2028-10-11;Program 3;91,5;Lubań Nowa Karczma;59-818 Nowa Karczma;"15E10'26""";"51E08'59""";WGS84;H;60
+Pozwolenie;2018-10-11;2028-10-11;Program 1;99;Lubań Nowa Karczma;59-818 Nowa Karczma;"15E10'26""";"51E08'59""";WGS84;H;10,0
+Pozwolenie;2018-06-15;2028-06-14;Radio Regionalne;103,6;Lubań Nowa Karczma;59-818 Siekierczyn, Nowa Karczma 8;"15E10'35""";"51E09'00""";1942;H;60
+Pozwolenie;2023-06-11;2033-06-10;Złote Przeboje 106,2 FM;106,2;Łysa Góra k. Dziwiszowa;Łysa Góra k/ Dziwiszowa;"15E47'50""";"50E57'40""";WGS84;V;1,00
+Pozwolenie;2023-08-26;2033-08-22;Program 4 - Polskie Radio 24;94,3;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,4;Jelenia Góra;Jelenie Góra ul. Karola Miarki 42;"15E42'43""";"50E53'26""";WGS84;V;1,00
+Pozwolenie;2022-09-07;2028-06-22;Radio Maryja;100,4;Łysa Góra;Łysa Góra Dziwiszów;"15E48'06""";"50E57'39""";WGS84;V;0,35
+Uchylenie w części;2023-03-11;2033-02-16;Program 4 - Polskie Radio 24;103,3;Legnica;Legnica ul. Złotoryjska 194;"16E06'48""";"51E11'05""";WGS84;V;0,30
+Pozwolenie;2025-01-08;2031-07-14;Radio Plus Lublin;87,9;Piotrków;Piotrków;"22E38'55""";"51E03'25""";WGS84;V;25
+Pozwolenie;2021-09-13;2031-07-14;Radio Plus Lublin;87,9;Piotrków;Piotrków;"22E38'55""";"51E03'25""";WGS84;V;25
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;89,3;Lublin Boży Dar;Lublin Boży Dar, działka nr 133, 23-110 Krzczonów;"22E39'12""";"51E00'17""";WGS84;V;7,9
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;89,3;Lublin Piaski;Lublin Piaski;"22E52'04""";"51E08'01""";WGS84;V;30
+Pozwolenie;2026-03-23;2036-03-23;Program 1;90,8;Lublin Piaski;21-050 Giełczew;"22E52'12""";"51E07'49""";WGS84;V;30
+Pozwolenie;2026-05-08;2036-05-07;Radio Lublin;102,2;Lublin Piaski;Lublin Piaski;"22E52'04""";"51E08'01""";WGS84;V;90
+Pozwolenie;2026-05-08;2036-05-07;Radio Regionalne;102,2;Lublin Boży Dar;Lublin Boży Dar;"22E39'12""";"51E00'17""";WGS84;V;8,0
+Pozwolenie;2020-01-24;2030-01-23;Program 3;104,2;Lublin Piaski;Giełczew;"22E52'12""";"51E07'49""";WGS84;V;90
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107;Lublin Boży Dar;Lublin Boży Dar;"22E39'12""";"51E00'17""";WGS84;V;14,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107;Lublin Piaski;Lublin Piaski;"22E52'04""";"51E08'01""";WGS84;V;40
+Pozwolenie;2026-05-08;2029-05-16;RMF MAXXX - CZĘSTOCHOWA;102,6;Częstochowa Błeszno;Częstochowa, ul. Palmowa 25a;"19E08'45""";"50E46'23""";WGS84;V;0,50
+Pozwolenie;2026-02-19;2028-06-22;Radio Maryja;103,7;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;3,0
+Pozwolenie;2026-02-19;2028-06-22;Radio Maryja;103,7;Katowice Bytków;Siemianowice Śl., ul. Wróblewskiego 75;"19E00'20""";"50E17'44""";WGS84;H;0,100
+Pozwolenie;2020-03-30;2028-06-22;Radio Maryja;107;Częstochowa;Częstochowa, ul. Koksowa 11;"19E10'51""";"50E47'42""";WGS84;V;10,0
+Pozwolenie;2020-12-08;2028-06-22;Radio Maryja;92,7;Lębork Czarnówko;Lębork/Czarnówko, Czarnówko 34;"17E42'10""";"54E34'16""";WGS84;H;7,0
+Pozwolenie;2021-07-27;2031-07-14;Radio PLUS Koszalin;99,5;Słupsk Bierkowo;Bierkowo, k. Słupska;"16E56'30""";"54E29'07""";WGS84;V;1,00
+Pozwolenie;2019-01-29;2029-01-29;Program 1;100,5;Lębork Skórowo Nowe;Nowe Skórowo;"17E29'54""";"54E29'42""";WGS84;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;103,4;Lębork Skórowo Nowe;Lębork Skórowo;"17E30'00""";"54E29'44""";WGS84;H;7,0
+Pozwolenie;2023-05-20;2033-05-16;Program 3;106,3;Lębork Skórowo Nowe; Nowe Skórowo;"17E29'54""";"54E29'42""";WGS84;H;5,0
+Dec. zmieniająca;2025-02-17;2030-04-22;Radio Regionalne;88,1;Piła;Piła Rusinowo;"16E15'42""";"53E10'13""";WGS84;H;3,0
+Dec. zmieniająca;2025-10-20;2028-05-25;RMF FM;91,3;Łobez Toporzyk;Łobez Toporzyk;"16E03'52""";"53E43'21""";WGS84;H;10,0
+Pozwolenie;2019-12-10;2028-06-22;Radio Maryja;95;Szczecinek Dalęcino;Szczecinek Dalęcino;"16E37'17""";"53E45'30""";WGS84;H;3,0
+Dec. zmieniająca;2025-10-16;2031-12-27;Program 4 - Polskie Radio 24;100,6;Łobez ;Łobez Toporzyk;"16E03'52""";"53E43'21""";WGS84;H;3,0
+Dec. zmieniająca;2025-10-20;2028-06-22;Radio Maryja;104,7;Łobez Toporzyk;Łobez Toporzyk;"16E03'52""";"53E43'21""";WGS84;H;10,0
+Pozwolenie;2019-05-27;2028-12-01;ESKA Szczecinek;106,5;Łobez Toporzyk;Łobez Toporzyk;"16E03'52""";"53E43'21""";WGS84;V;3,0
+Pozwolenie;2017-12-21;2027-12-20;Program 1;101,6;Kutno;Kutno, ul. Metalowa 10;"19E24'16""";"52E12'34""";WGS84;H;10,0
+Pozwolenie;2021-08-11;2031-07-14;RADIO VICTORIA MIĘDZY ŁODZIĄ A WARSZAWĄ;103,5;Łowicz;Łowicz ul. Seminaryjna 6 A;"19E56'36""";"52E06'59""";WGS84;V;5,0
+Pozwolenie;2022-04-13;2032-02-01;ESKA Warszawa;105,6;Warszawa Rondo ONZ 1;Warszawa Rondo ONZ 1;"20E59'58""";"52E13'58""";WGS84;V;5,0
+Pozwolenie;2025-12-15;2032-02-01;ESKA Warszawa;105,6;Warszawa Varso;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;5,0
+Pozwolenie;2025-12-15;2032-02-01;ESKA Warszawa;105,6;Warszawa ;Warszawa, Al. Jerozolimskie 65/79;"21E00'17""";"52E13'40""";WGS84;V;0,30
+Dec. zmieniająca;2017-12-21;2027-04-12;PR II;91,4;Łódź;Łódź ul. Andrzejewskiej 5;"19E32'17""";"51E44'44""";WGS84;V;10,0
+Pozwolenie;2022-03-01;2028-05-25;RMF FM;93,5;Łódź;Łódź;"19E32'16""";"51E44'44""";WGS84;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;93,5;Łódź;Łódź;"19E32'16""";"51E44'44""";WGS84;H;10,0
+Dec. zmieniająca;2026-09-14;2035-11-26;Radio Regionalne;99,2;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;30
+Dec. zmieniająca;2017-12-21;2027-04-12;PR III;103,8;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'17""";"51E44'44""";WGS84;V;10,0
+Pozwolenie;2026-07-17;2036-07-01;Program 1;107,8;Łódź;Łódź ul Andrzejewskiej 5;"19E32'17""";"51E44'44""";WGS84;H;30
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;87,9;Łódź;Łódź ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;H;10,0
+Pozwolenie;2018-08-25;2028-08-24;Antyradio;89,6;Łódź;Łódź, ul. Traugutta 25;"19E27'53""";"51E45'59""";WGS84;V;1,13
+Pozwolenie;2018-12-04;2028-12-01;ESKA Łódź;90,1;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;2,00
+Pozwolenie;2024-12-19;2028-12-01;ESKA Łódź;90,1;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;2,00
+Pozwolenie;2025-01-08;2031-12-01;Radio Plus Łódź;100,4;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;5,0
+Pozwolenie;2017-09-22;2027-09-21;Program 4 - Polskie Radio 24;107,3;Łódź;Łódź ul. Andrzejewskiej  5;"19E32'17""";"51E44'44""";WGS84;V;1,50
+Pozwolenie;2019-03-21;2028-12-01;Radio Leliwa;102,4;Mielec;Mielec;"21E26'08""";"50E17'52""";WGS84;V;1,00
+Pozwolenie;2019-09-17;2028-06-22;Radio Maryja;104,4;Stalowa Wola;Stalowa Wola ul. Energetyków 13;"22E04'32""";"50E33'20""";WGS84;V;1,00
+Pozwolenie;2023-11-10;2033-11-09;Radio Rzeszów;105,5;Stalowa Wola;Stalowa Wola, ul. Jana Pawła II 25a;"22E03'32""";"50E34'35""";WGS84;H;0,100
+Pozwolenie;2022-09-14;2032-09-14;Radio Regionalne;105,5;Stalowa Wola;ul. Jana Pawła II 25a;"22E03'32""";"50E34'35""";WGS84;H;0,100
+Pozwolenie;2019-02-06;2029-01-30;Program 3;87,8;Żagań Wichów;Wichów;"15E28'48""";"51E44'49""";WGS84;H;30
+Pozwolenie;2019-01-24;2028-05-25;RMF FM;94,8;Żagań Wichów;Żagań Wichów;"15E28'34""";"51E44'52""";WGS84;H;30
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;94,8;Żagań Wichów;Żagań Wichów;"15E28'34""";"51E44'52""";WGS84;H;30
+Pozwolenie;2018-12-12;2028-06-08;Radio ZET;97,5;Żagań Wichów;Żagań Wichów;"15E28'34""";"51E44'52""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;97,5;Żagań Wichów;Żagań Wichów;"15E28'34""";"51E44'52""";WGS84;H;30
+Pozwolenie;2019-09-09;2028-06-22;Radio Maryja;100,6;Głogów;Głogów;"16E00'31""";"51E35'43""";WGS84;V;10,0
+Pozwolenie;2025-04-04;2027-04-30;Radio Plus Legnica;102,6;Jakubów;Jakubów;"16E00'21""";"51E35'49""";WGS84;V;20,0
+Pozwolenie;2022-04-08;2032-02-13;Radio Plus Legnica;102,6;Polkowice;Polkowice, ul. Kopalniana 1;"16E03'52""";"51E28'48""";WGS84;V;20,0
+Pozwolenie;2019-02-06;2029-01-31;Radio Regionalne;106;Żagań Wichów;Wichów;"15E28'41""";"51E44'54""";WGS84;H;30
+Pozwolenie;2026-11-08;2036-07-12;WaMa;91,3;Ostróda Morliny;Ostróda Morliny 15;"19E55'04""";"53E40'57""";WGS84;H;1,00
+Pozwolenie;2020-02-12;2030-02-11;Program 2;93,7;Olsztyn Pieczewo;Olsztyn ul. Masztowa 1;"20E31'05""";"53E45'11""";WGS84;H;2,5
+Pozwolenie;2019-02-04;2029-02-01;Program 2;98,1;PŁOCK RACHOCIN;Rachocin;"19E39'06""";"52E53'30""";1942;H;2,5
+Pozwolenie;2019-04-10;2028-06-22;Radio Maryja;100,4;Wysoka Wieś Dylewska Góra;Wysoka Wieś Dylewska Góra;"19E56'22""";"53E32'58""";WGS84;H;5,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,4;Wysoka Wieś Dylewska Góra;Wysoka Wieś Dylewska Góra;"19E56'22""";"53E32'58""";WGS84;H;0,82
+Pozwolenie;2022-08-26;2032-08-26;Program 4 - Polskie Radio 24;104,8;Iława Kisielice;Limża;"19E13'07""";"53E36'49""";WGS84;H;5,0
+Pozwolenie;2024-07-02;2034-07-01;Radio Regionalne;106,9;Cielęta k. Brodnicy;Cielęta;"19E27'35""";"53E13'56""";WGS84;H;10,0
+Pozwolenie;2018-02-28;2028-02-22;Program 1;93;Olsztyn Pieczewo;10-664 Olsztyn, ul. Masztowa 1;"20E31'05""";"53E45'11""";WGS84;V;30
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;95,3;Olsztyn Miasto;Olsztyn, ul. Dąbrowszczaków 39;"20E29'08""";"53E46'47""";WGS84;V;0,50
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;95,3;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;60
+Pozwolenie;2020-04-16;2030-04-15;Program 3;99,1;Olsztyn Pieczewo;Olsztyn ul. Masztowa 1;"20E31'05""";"53E45'11""";WGS84;V;120
+Pozwolenie;2026-05-04;2036-05-04;Radio Regionalne;103,2;Olsztyn Miasto;Olsztyn, ul. Dąbrowszczaków 39;"20E29'08""";"53E46'47""";WGS84;V;0,50
+Pozwolenie;2026-05-04;2036-05-04;Radio Regionalne;103,2;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;120
+Pozwolenie;2019-04-15;2028-06-08;Radio ZET;105,7;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;20,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;105,7;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;20,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;105,7;Olsztyn Miasto;Olsztyn Miasto;"20E29'08""";"53E46'47""";WGS84;V;0,50
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;105,7;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;20,0
+Pozwolenie;2026-02-06;2028-06-22;Radio Maryja;107,7;Olsztyn Miasto;Olsztyn, ul. Erwina Kruka 39;"20E29'08""";"53E46'47""";WGS84;V;0,50
+Pozwolenie;2026-02-06;2028-06-22;Radio Maryja;107,7;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;20,0
+Pozwolenie;2026-08-01;2036-07-28;Radio Regionalne;89,1;Radom;Radom, ul. Przytycka;"21E06'46""";"51E24'34""";WGS84;H;5,0
+Pozwolenie;2018-08-03;2028-08-03;Program 1;92;Przysucha Kozłowiec;Kozłowiec;"20E34'19""";"51E21'31""";WGS84;H;10,0
+Pozwolenie;2020-01-27;2028-06-22;Radio Maryja;95,4;Skierniewice;Skierniewice, ul. Jana III Sobieskiego 83;"20E10'15""";"51E58'17""";WGS84;V;5,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;102,9;Przysucha Kozłowiec;Przysucha Kozłowiec;"20E34'08""";"51E21'31""";WGS84;H;12,0
+Pozwolenie;2019-05-24;2029-05-24;Program 2;104,8;Przysucha Kozłowiec;Kozłowiec;"20E34'19""";"51E21'31""";WGS84;H;10,0
+Czasowe;2026-08-11;2027-01-30;ESKA Radom;106,9;Radom ul. Przytycka;Radom, ul. Przytycka 2;"21E06'50""";"51E24'29""";WGS84;H;3,5
+Pozwolenie;2018-04-11;2028-04-11;Program 1;88,3;Opole Chrzelice;48-220 Chrzelice;"17E43'41""";"50E29'43""";WGS84;H;60
+Pozwolenie;2018-04-11;2028-04-11;Program 3;90,3;Opole Chrzelice;48-220 Chrzelice;"17E43'41""";"50E29'43""";WGS84;H;60
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;95,3;Opole Chrzelice;Opole Chrzelice;"17E43'38""";"50E29'41""";WGS84;H;60
+Pozwolenie;2026-05-08;2036-05-07;Program Regionalny;103,2;Opole ;Opole, ul. Harcerska 15;"17E55'13""";"50E41'12""";WGS84;H;3,0
+Pozwolenie;2026-05-08;2036-05-07;Program Regionalny;103,2;Opole Chrzelice;Opole Chrzelice;"17E43'38""";"50E29'41""";WGS84;H;60
+Pozwolenie;2020-08-31;2030-08-30;WAWA Opole;105,7;Opole;Opole, ul. Harcerska 15;"17E54'56""";"50E41'06""";WGS84;V;1,00
+Pozwolenie;2025-01-29;2030-08-30;WAWA Opole;105,7;Opole;Opole, ul. Harcerska 15;"17E54'56""";"50E41'06""";WGS84;V;1,00
+Pozwolenie;2021-09-24;2031-07-14;RADIO DOXA;107,9;Opole Brzezie; Elektrownia Opole;"17E52'53""";"50E44'58""";WGS84;V;10,0
+Pozwolenie;2021-09-24;2031-07-14;RADIO DOXA;89,6;Wysoka g. Św. Anny;Wysoka g. Św. Anny;"18E09'12""";"50E27'56""";WGS84;V;1,00
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;92,2;Opole;Opole ul. Harcerska 15;"17E54'56""";"50E41'06""";WGS84;H;10,0
+Pozwolenie;2020-11-09;2030-11-06;Program 2;94,5;Opole Chrzelice;Chrzelice;"17E43'41""";"50E29'43""";WGS84;H;10,0
+Pozwolenie;2025-02-28;2029-07-15;Radio Regionalne;101,2;Opole;Opole, ul. Piastowska 19a;"17E55'18""";"50E39'52""";WGS84;H;1,00
+Pozwolenie;2019-07-19;2029-07-15;Radio Regionalne;101,2;Opole;Opole, ul. Piastowska 19a;"17E55'18""";"50E39'52""";WGS84;H;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;104,6;Wysoka Góra Św. Anny;Wysoka Góra Św. Anny;"18E09'19""";"50E27'58""";WGS84;V;2,00
+Pozwolenie;2021-12-02;2031-12-01;Rock Radio 106,6 FM;106,6;Wysoka Góra Św. Anny;Wysoka Góra Św. Anny;"18E09'12""";"50E27'56""";WGS84;V;4,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;91,5;Ostrołęka;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'35""";"53E04'41""";WGS84;V;30
+Pozwolenie;2024-04-17;2034-04-16;Program 2;96,3;Ostrołęka Ławy;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'42""";"53E04'42""";WGS84;V;5,0
+Pozwolenie;2024-04-17;2034-04-16;Program 3;98,5;Ostrołęka Ławy;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'42""";"53E04'42""";WGS84;V;10,0
+Pozwolenie;2026-08-01;2036-07-28;Radio Regionalne;100,8;Ostrołęka;Ostrołęka ul. Kopernika;"21E34'27""";"53E05'14""";WGS84;V;0,25
+Pozwolenie;2019-04-30;2028-06-08;Radio ZET;102,8;Ostrołęka;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'35""";"53E04'41""";WGS84;V;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;102,8;Ostrołęka;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'35""";"53E04'41""";WGS84;V;10,0
+Pozwolenie;2024-04-18;2034-04-17;Program 1;106,7;Ostrołęka Ławy;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'42""";"53E04'42""";WGS84;V;10,0
+Pozwolenie;2026-08-01;2036-07-28;Radio Regionalne;87,6;Ostrów Mazowiecka;Ostrów Mazowiecka Podborze;"21E55'43""";"52E49'27""";WGS84;H;1,00
+Pozwolenie;2022-07-08;2032-06-06;Radio OKO;88,5;Ostrołęka Ławy;Ostrołęka Ławy, ul. Przemysłowa 2;"21E37'35""";"53E04'41""";WGS84;V;0,50
+Pozwolenie;2021-06-15;2028-06-22;Radio Maryja;100,4;Ostrów Mazowiecka;Ostrów Mazowiecka;"21E55'24""";"52E49'20""";WGS84;V;10,0
+Pozwolenie;2025-05-19;2035-05-19;Program 2;104,9;Warszawa Varso Tower; Warszawa ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;2,5
+Pozwolenie;2025-10-17;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;105,4;Zduńska Wola;Zduńska Wola, ul. Murarska 21;"18E58'05""";"51E35'59""";WGS84;V;2,00
+Pozwolenie;2025-10-17;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;105,4;Zduńska Wola;Zduńska Wola, ul. Murarska 21;"18E58'05""";"51E35'59""";WGS84;V;2,00
+Dec. zmieniająca;2025-02-12;2030-05-12;Program 3;90,9;Piła;Piła Rusinowo;"16E15'42""";"53E10'13""";WGS84;H;30
+Dec. zmieniająca;2025-01-16;2028-05-25;RMF FM;96,6;Piła Rusinowo;Piła Rusinowo;"16E15'42""";"53E10'13""";WGS84;H;30
+Dec. zmieniająca;2024-11-25;2028-06-08;Radio ZET;97,9;Piła Rusinowo;Piła Rusinowo;"16E15'42""";"53E10'13""";WGS84;H;60
+Dec. zmieniająca;2025-02-13;2030-05-12;Program 1;101,9;Piła;Piła Rusinowo;"16E15'42""";"53E10'13""";WGS84;H;30
+Pozwolenie;2028-01-28;2036-01-28;Radio Regionalne;103,6;Piła ;Piła Rusinowo;"16E15'41""";"53E10'14""";WGS84;H;60
+Pozwolenie;2022-02-21;2032-02-20;ESKA Piła;105,6;Piła;Piła, Al. Piastów 15;"16E44'16""";"53E09'02""";WGS84;V;1,00
+Pozwolenie;2024-12-19;2032-02-20;ESKA Piła;105,6;Piła;Piła, Al. Piastów 15;"16E44'16""";"53E09'02""";WGS84;V;1,00
+Dec. zmieniająca;2025-02-06;2028-03-27;Program 1;97,1;Giżycko Miłki;11-513 Miłki, ul. Jeziorna 2;"21E50'43""";"53E56'17""";WGS84;V;6,0
+Pozwolenie;2019-12-13;2028-06-22;Radio Maryja;101,6;Pisz Liski;Liski k/Pisza;"21E55'39""";"53E34'21""";WGS84;V;10,0
+Dec. zmieniająca;2019-12-02;2028-07-14;Diecezjalne Radio Nadzieja;103,6;Łomża;Łomża, ul. Ciepła 16;"22E01'56""";"53E10'14""";WGS84;V;10,0
+Pozwolenie;2020-07-23;2030-07-22;Program 1;92,2;Płock;Rachocin;"19E38'59""";"52E53'29""";WGS84;H;60
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;94,3;Płock Rachocin;Płock Rachocin;"19E38'59""";"52E53'29""";WGS84;H;60
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;94,3;Płock Radziwie;Płock, ul. Tartaczna 2;"19E39'32""";"52E31'40""";WGS84;H;0,50
+Pozwolenie;2020-07-23;2030-07-22;Program 3;96,1;Płock;Rachocin;"19E38'59""";"52E53'29""";WGS84;H;60
+Pozwolenie;2026-08-01;2036-07-27;Radio Regionalne;101,9;Płock Rachocin;Płock Rachocin;"19E38'59""";"52E53'29""";WGS84;H;60
+Pozwolenie;2021-12-02;2031-12-01;KRDP - Katolickie Radio Diecezji Płockiej;104,3;Płock;Płock ul. Chemików 7;"19E41'17""";"52E35'00""";WGS84;V;1,00
+Pozwolenie;2026-02-19;2028-06-22;Radio Maryja;106,3;Płock Rachocin;Płock Rachocin;"19E38'59""";"52E53'29""";WGS84;H;60
+Pozwolenie;2026-02-19;2028-06-22;Radio Maryja;106,3;Płock Radziwie;Płock, ul. Tartaczna 2;"19E39'32""";"52E31'40""";WGS84;V;0,50
+Dec. zmieniająca;2025-08-05;2030-05-15;Radio Regionalne;102,4;Bolewice;Bolewice;"16E08'25""";"52E23'59""";WGS84;V;3,0
+Pozwolenie;2019-12-10;2028-06-22;Radio Maryja;104,5;Rosko;Rosko;"16E19'37""";"52E51'53""";WGS84;V;5,0
+Dec. zmieniająca;2025-10-23;2029-01-23;Program 2;107,7;Bolewice;64-305 Bolewice, ul. Szkolna 71;"16E08'25""";"52E23'59""";WGS84;V;10,0
+Pozwolenie;2018-05-02;2028-04-26;Program 2;107,7;Bolewice;64-305 Bolewice, ul. Szkolna 71;"16E08'25""";"52E23'59""";WGS84;V;10,0
+Dec. zmieniająca;2025-02-13;2030-04-08;Program 1;92,3;Poznań;Poznań Śrem;"16E59'05""";"52E07'02""";WGS84;H;120
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;94,6;Poznań Piątkowo;Poznań, ul. Szymanowskiego 17;"16E54'20""";"52E27'33""";WGS84;V;1,00
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;94,6;Poznań Śrem;Poznań Śrem;"16E59'05""";"52E07'02""";WGS84;H;120
+Dec. zmieniająca;2025-02-13;2030-04-08;Program 3;96,4;Poznań;Poznań Śrem;"16E59'05""";"52E07'02""";WGS84;H;120
+Dec. zmieniająca;2026-07-31;2036-01-27;Radio Regionalne;100,9;Poznań Piątkowo;Poznań ul. Szymanowskiego 17;"16E54'20""";"52E27'33""";WGS84;V;1,00
+Pozwolenie;2026-01-27;2036-01-27;Radio Regionalne;100,9;Poznań Śrem;Poznań Śrem;"16E59'03""";"52E07'02""";WGS84;H;120
+Pozwolenie;2025-06-27;2030-12-28;Rock Radio 105,4 FM;105,4;Poznań;Poznań;"16E54'50""";"52E22'48""";WGS84;V;0,50
+Pozwolenie;2025-06-27;2030-12-28;Rock Radio 105,4 FM;105,4;Poznań;Poznań;"16E59'23""";"52E26'08""";WGS84;V;1,00
+Pozwolenie;2026-02-06;2028-06-22;Radio Maryja;106,8;Poznań Piątkowo;Poznań, ul. Szymanowskiego 17;"16E54'20""";"52E27'33""";WGS84;V;1,00
+Pozwolenie;2026-02-06;2028-06-22;Radio Maryja;106,8;Poznań Śrem;Poznań Śrem;"16E59'05""";"52E07'02""";WGS84;H;120
+Pozwolenie;2025-08-22;2032-02-20;ESKA Poznań;93;Poznań;Poznań Piekary 14/15;"16E55'38""";"52E24'15""";WGS84;V;2,0
+Czasowe;2026-09-15;2027-03-10;ESKA Poznań;93;Poznań;Poznań, ul. Szymanowskiego 17;"16E54'20""";"52E27'33""";WGS84;V;1,30
+Pozwolenie;2025-08-22;2032-02-20;ESKA Poznań;93;Poznań;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;H;10,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;97;Poznań Śrem;Poznań Śrem;"16E59'03""";"52E07'02""";WGS84;H;2,9
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;97;Poznań Mosina;Mosina k.Poznania;"16E51'02""";"52E14'20""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;97;Poznań Mosina;Mosina k/Poznania;"16E51'02""";"52E14'20""";WGS84;H;30
+Pozwolenie;2022-03-03;2029-07-02;Meloradio 90,6 99,4;99,4;Poznań Śrem;Poznań Śrem;"16E59'05""";"52E07'02""";WGS84;H;10,8
+Pozwolenie;2019-12-08;2029-07-02;Meloradio 90,6 99,4;99,4;Poznań Śrem;Poznań Śrem;"16E59'05""";"52E07'02""";WGS84;H;10,8
+Pozwolenie;2023-09-30;2033-09-30;Program Regionalny;102,7;Poznań;Poznań Piątkowo;"16E54'20""";"52E27'33""";WGS84;V;2,00
+Pozwolenie;2025-08-26;2029-05-20;107,4 VOX FM;107,4;Poznań;Poznań Piekary 14/15;"16E55'38""";"52E24'15""";WGS84;V;1,00
+Pozwolenie;2025-08-25;2029-05-20;107,4 VOX FM;107,4;Poznań Karolin;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;H;1,00
+Pozwolenie;2021-11-01;2031-10-31;KRDP - Katolickie Radio Diecezji Płockiej;103,9;Ciechanów;Ciechanów ul. Tysiąclecia 18;"20E36'13""";"52E51'22""";WGS84;V;1,50
+Dec. zmieniająca;2023-08-07;2028-10-02;Program 1;105,9;Przasnysz;06-300 Przasnysz, ul. Szosa Ciechanowska 26;"20E51'43""";"53E00'23""";WGS84;V;10,0
+Dec. zmieniająca;2023-08-07;2032-04-22;Program 2;107,1;Przasnysz;Przasnysz;"20E51'50""";"53E00'24""";1942;V;8,0
+Pozwolenie;2018-05-17;2028-05-16;PR I;87,8;Przemyśl Tatarska Góra;37-700 Przemyśl, ul. Przemysława 33;"22E45'57""";"49E46'24""";WGS84;H;5,0
+Pozwolenie;2024-12-12;2034-12-11;PR I;87,8;Przemyśl Tatarska Góra;37-700 Przemyśl, ul. Przemysława 33;"22E45'57""";"49E46'24""";WGS84;H;5,0
+Pozwolenie;2021-12-30;2031-07-14;Radio FARA - Rozgłośnia Archidiecezji Przemyskiej;98,2;Średnia k. Przemyśla;Średnia k. Przemyśla;"22E34'20""";"49E50'19""";WGS84;H;5,0
+Pozwolenie;2018-05-17;2028-05-16;Program 3;99,6;Przemyśl Tatarska Góra;37-700 Przemyśl, ul. Przemysława 33;"22E45'57""";"49E46'24""";WGS84;H;5,0
+Pozwolenie;2024-12-10;2034-12-05;Program 3;99,6;Przemyśl Tatarska Góra; Przemyśl, ul. Przemysława 33;"22E45'57""";"49E46'24""";WGS84;H;5,0
+Pozwolenie;2017-10-11;2027-07-19;Radio Rezonans;102;Przemyśl Tatarska Góra;37-700 Przemyśl, ul. Przemysłowa 33;"22E45'57""";"49E46'25""";WGS84;H;10,0
+Pozwolenie;2025-02-28;2035-02-28;Radio Rezonans;102;Przemyśl Tatarska Góra;37-700 Przemyśl, ul. Przemysłowa 33;"22E45'57""";"49E46'25""";WGS84;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;103,4;Przemyśl Tatarska Góra;Przemyśl G. Tatarska;"22E45'57""";"49E46'25""";WGS84;H;10,0
+Pozwolenie;2019-04-15;2028-06-08;Radio ZET;107,9;Przemyśl Tatarska Góra;Przemyśl G. Tatarska;"22E45'57""";"49E46'25""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;107,9;Przemyśl Tatarska Góra;Przemyśl G. Tatarska;"22E45'57""";"49E46'25""";WGS84;H;10,0
+Pozwolenie;2020-10-02;2030-07-31;Radio Regionalne;87,6;Rabka;Rabka G. Luboń Wielki;"19E59'41""";"49E39'13""";1942;H;5,0
+Pozwolenie;2019-02-07;2029-02-07;Program 2;90,4;Rabka Luboń Wielki;Rabka-Zdrój;"19E59'31""";"49E39'11""";WGS84;H;5,0
+Pozwolenie;2019-01-02;2028-12-28;Program 1;93,4;Rabka Luboń Wielki;34-700 Rabka-Zdrój;"19E59'31""";"49E39'11""";WGS84;H;5,0
+Pozwolenie;2021-04-14;2028-06-22;Radio Maryja;100,7;Rabka Luboń Wielki;Rabka Góra Luboń Wielki;"19E59'34""";"49E39'12""";WGS84;H;5,0
+Pozwolenie;2022-09-29;2029-11-17;Radio Plus Podhale;102,7;Rabka Luboń Wielki;Rabka Luboń Wielki;"19E59'34""";"49E39'12""";WGS84;H;5,0
+Pozwolenie;2023-12-07;2028-05-25;RMF FM;104,7;Rabka Luboń Wielki;Rabka Luboń Wielki;"19E59'34""";"49E39'12""";WGS84;H;3,0
+Pozwolenie;2021-04-08;2028-05-25;RMF FM;104,7;Rabka Luboń Wielki;Rabka Luboń Wielki;"19E59'34""";"49E39'12""";WGS84;H;3,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;104,7;Rabka Luboń Wielki;Rabka Luboń Wielki;"19E59'34""";"49E39'12""";WGS84;H;3,0
+Pozwolenie;2021-09-24;2031-07-14;RADIO DOXA;87,8;Racibórz;Racibórz, ul. Kozielska 10A;"18E12'18""";"50E05'59""";WGS84;V;0,100
+Pozwolenie;2022-07-06;2032-02-08;Radio Silesia;96,2;Zabrze;Zabrze ul. Wolności 416;"18E48'44""";"50E17'57""";WGS84;V;2,00
+Pozwolenie;2024-06-01;2034-06-01;Radio Regionalne;97;Racibórz;Racibórz, ul. Cmentarna;"18E11'31""";"50E05'10""";WGS84;V;1,00
+Pozwolenie;2018-11-27;2028-08-17;Radio VANESSA;100,3;Racibórz Strzybnik;Strzybnik k/ Raciborza, ul. Strzybniczek 1;"18E09'09""";"50E07'16""";WGS84;V;3,0
+Pozwolenie;2024-12-27;2028-08-17;Radio VANESSA;100,3;Racibórz Strzybnik;Strzybnik k/ Raciborza, ul. Strzybniczek 1;"18E09'09""";"50E07'16""";WGS84;V;3,0
+Pozwolenie;2021-08-18;2031-08-17;AntyRadio 106,4 FM;106,4;Zabrze;EC Zabrze;"18E48'44""";"50E17'57""";WGS84;V;1,00
+Pozwolenie;2024-06-12;2034-06-11;Program 2;100,3;Radom;Radom ul. Przytycka;"21E06'46""";"51E24'34""";WGS84;H;1,00
+Pozwolenie;2020-05-28;2030-05-28;Program 1;104,5;Radom;Radom ul. Przytycka 2;"21E06'50""";"51E24'29""";WGS84;H;0,100
+Pozwolenie;2022-02-21;2032-02-20;ESKA Leszno;102;Leszno;Leszno, ul. Dekana 3;"16E35'44""";"51E50'25""";WGS84;V;1,00
+Pozwolenie;2021-09-20;2031-07-14;Radio Rodzina Diecezji Kaliskiej;103,1;Kalisz Chełmce;Kalisz Chełmce ;"18E10'02""";"51E42'04""";WGS84;V;1,00
+Pozwolenie;2022-12-04;2032-12-02;Program 4 - Polskie Radio 24;107,9;Leszno;Leszno ul. Dekana 3;"16E35'51""";"51E50'27""";WGS84;V;1,00
+Pozwolenie;2020-05-21;2030-05-20;Program 1;88;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'56""";"49E45'23""";1942;H;120
+Pozwolenie;2020-05-21;2030-05-18;Radio Regionalne;90,5;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'56""";"49E45'23""";1942;H;120
+Pozwolenie;2020-05-21;2030-05-20;Program 3;92;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'56""";"49E45'23""";1942;H;120
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;100,1;Rzeszów Baranówka;Rzeszów, ul. Broniewskiego 1;"21E59'09""";"50E03'01""";WGS84;V;0,200
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;100,1;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'49""";"49E45'22""";WGS84;H;120
+Pozwolenie;2020-12-30;2030-12-19;ESKA Rzeszów;104,9;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'49""";"49E45'22""";WGS84;H;10,0
+Pozwolenie;2025-05-27;2030-12-19;ESKA Rzeszów;104,9;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'49""";"49E45'22""";WGS84;H;10,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,4;Rzeszów Baranówka;Rzeszów Baranówka;"21E59'10""";"50E03'01""";WGS84;V;0,20
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,4;Rzeszów Sucha Góra;Rzeszów Sucha Góra;"21E48'49""";"49E45'22""";WGS84;H;60
+Pozwolenie;2016-06-11;2035-06-10;Program 4 - Polskie Radio 24;91,5;Rzeszów;Rzeszów, ul. Ciepłownicza 8;"22E01'50""";"50E03'54""";WGS84;V;1,00
+Pozwolenie;2021-09-22;2031-08-07;VIA - Katolickie Radio Rzeszów;103,8;Malawa k/Rzeszowa; 36-007 Malawa k/Rzeszowa Wzgórze Magdalenka;"22E07'41""";"50E00'41""";WGS84;V;10,0
+Pozwolenie;2024-02-05;2031-08-07;VIA - Katolickie Radio Rzeszów;103,8;Malawa k. Rzeszowa;Malawa k. Rzeszowa;"22E07'41""";"50E00'41""";WGS84;V;10,0
+Pozwolenie;2025-06-11;2035-06-11;Program 2;105,8;Rzeszów;Komin EC Rzeszów ul Ciepłownicz 8;"22E01'57""";"50E03'55""";1942;V;1,00
+Pozwolenie;2019-05-28;2029-05-27;Program 1;88,3;Siedlce Łosice;Chotycze;"22E46'58""";"52E11'08""";WGS84;H;30
+Pozwolenie;2019-02-20;2029-02-20;Program 3;90,5;Siedlce Łosice;Chotycze;"22E46'58""";"52E11'08""";WGS84;H;30
+Pozwolenie;2026-05-11;2028-05-25;RMF FM;91,9;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;30
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;91,9;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;30
+Pozwolenie;2021-07-16;2031-07-14;Katolickie Radio Podlasie;101,7;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;35
+Pozwolenie;2026-08-01;2036-07-28;Radio Regionalne;103,4;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;120
+Pozwolenie;2019-04-15;2028-06-08;Radio ZET;105,4;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;105,4;Siedlce Łosice;Siedlce Łosice;"22E46'58""";"52E11'15""";WGS84;H;30
+Pozwolenie;2023-01-02;2031-07-26;RADIO RSC;88,6;Skierniewice;Skierniewice, ul. Sobieskiego 83;"20E10'15""";"51E58'18""";WGS84;V;1,00
+Pozwolenie;2021-08-11;2031-07-14;RADIO VICTORIA MIĘDZY ŁODZIĄ A WARSZAWĄ;96,7;Skierniewice;Skierniewice ul. Ks. Kard. Wyszyńskiego 12;"20E08'38""";"51E58'19""";WGS84;H;1,00
+Pozwolenie;2021-12-02;2031-08-31;RADIO NIEPOKALANÓW;102,7;Skierniewice Bartniki;Skierniewice Bartniki;"20E13'55""";"52E00'57""";WGS84;H;1,00
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;88,5;Słupsk;Słupsk ul. Grunwaldzka 1b;"17E00'44""";"54E28'47""";WGS84;H;10,0
+Pozwolenie;2019-05-06;2029-02-19;RMF MAXXX - Pomorze;91,5;Słupsk Bierkowo;Bierkowo k. Słupska;"16E56'30""";"54E29'07""";WGS84;V;0,80
+Pozwolenie;2026-05-11;2036-05-11;Radio Koszalin;95,3;Słupsk;76-200 Słupsk, ul. Banacha 6;"17E00'26""";"54E28'10""";WGS84;V;2,00
+Dec. zmieniająca;2026-12-10;2028-05-25;RMF FM;100,9;Słupsk;Bierkowo k. Słupska;"16E56'30""";"54E29'07""";WGS84;H;10,0
+Pozwolenie;2019-01-04;2028-12-27;Program 1;104,3;SŁUPSK;Słupsk ul. Św. Klary z Asyżu 15;"17E00'51""";"54E28'48""";WGS84;H;2,8
+Czasowe;2026-06-26;2026-12-25;Program 1;104,3;Słupsk;Słupsk, ul. Banacha 6;"17E00'26""";"54E28'10""";WGS84;H;2,8
+Pozwolenie;2019-01-04;2028-12-27;Program 4 - Polskie Radio 24;106,8;Słupsk;Słupsk, ul. Św. Klary z Asyżu 15;"17E00'51""";"54E28'48""";WGS84;H;5,0
+Czasowe;2026-06-26;2026-12-25;Program 4 - Polskie Radio 24;106,8;Słupsk;Słupsk, ul. Banacha 6;"17E00'26""";"54E28'10""";WGS84;H;5,0
+Pozwolenie;2022-03-25;2032-03-24;Program 2;92;Suwałki Krzemianucha;Suwałki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;30
+Pozwolenie;2022-03-28;2032-03-24;Program 3;96,6;Suwałki Krzemianucha;Suwałki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;30
+Pozwolenie;2025-11-02;2032-09-06;Program Regionalny;98,6;Osinki;Osinki, działka  nr 5;"22E59'15""";"54E08'36""";WGS84;H;0,50
+Pozwolenie;2025-11-02;2032-09-06;Program Regionalny;98,6;Suwałki Krzemianucha;Suwałki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;30
+Dec. zmieniająca;2020-11-20;2028-06-08;Radio ZET;101,4;Suwałki Krzemianucha;Suwałki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;101,4;Suwałki Krzemianucha;Suwałki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;30
+Pozwolenie;2022-03-24;2032-03-24;Program 1;105,5;Suwałki;Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;20,0
+Dec. zmieniająca;2020-12-14;2028-06-22;Radio Maryja;107,9;Suwałki Krzemianucha;Suwałki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;20,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;87,7;Lubin;Lubin wyspa Wolin;"14E25'59""";"53E52'02""";WGS84;V;3,0
+Pozwolenie;2024-09-12;2032-10-15;Złote Przeboje na Fali 89,8 FM;89,8;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2022-10-16;2032-10-15;Złote Przeboje na Fali 89,8 FM;89,8;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2019-04-04;2028-06-08;Radio ZET;91,8;Świnoujście ul. Chrobrego;Świnoujście;"14E15'33""";"53E55'00""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;91,8;Świnoujście;Świnoujście ul. Chrobrego;"14E15'33""";"53E55'00""";WGS84;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;101,2;Świnoujście ul. Chrobrego;Świnoujście;"14E15'33""";"53E55'00""";WGS84;H;10,0
+Pozwolenie;2020-02-12;2030-02-11;Radio Regionalne;106,3;Świnoujście;Świnoujście ul. Chrobrego;"14E15'40""";"53E55'02""";1942;H;10,0
+Pozwolenie;2020-02-12;2030-02-11;Program 1;107,7;Świnoujście;Świnoujście;"14E15'40""";"53E55'02""";1942;H;10,0
+Pozwolenie;2024-12-10;2034-12-09;Program 1;88;Szczawnica ;G. Przehyba;"20E33'19""";"49E28'01""";WGS84;H;10,0
+Pozwolenie;2024-11-06;2034-11-05;Radio Regionalne;90;Szczawnica g. Przehyba;góra Przehyba, działka nr 1/2, 33-388 Szczawnica;"20E33'19""";"49E28'01""";WGS84;H;10,0
+Pozwolenie;2020-03-23;2030-03-23;Program 3;94,7;Szczawnica;G. Przechyba;"20E33'19""";"49E28'01""";WGS84;H;5,0
+Pozwolenie;2022-03-24;2031-08-31;RDN Nowy Sącz;101,2;Szczawnica g. Przehyba;Szczawnica Przehyba;"20E33'19""";"49E28'01""";WGS84;V;2,5
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;103,2;Szczawnica G. Przechyba;Szczawnica Góra Przechyba;"20E33'19""";"49E28'01""";WGS84;H;10,0
+Pozwolenie;2025-04-11;2035-04-10;Program 1;105,4;Gorlice;Gorlice ul. Chopina 33;"21E10'57""";"49E40'38""";WGS84;H;10,0
+Pozwolenie;2022-03-15;2031-12-01;Radio Plus Szczecin;88,9;Szczecin Kołowo;Szczecin Kołowo;"14E40'29""";"53E20'01""";WGS84;H;15,0
+Pozwolenie;2020-07-22;2030-07-22;Radio Szczecin;92;Szczecin;Szczecin Kołowo;"14E40'32""";"53E20'02""";WGS84;H;60
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95,2;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95,2;Szczecin Kołowo;Szczecin Kołowo;"14E40'30""";"53E20'01""";WGS84;H;60
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;95,2;Szczecin Kołowo;Szczecin Kołowo;"14E40'30""";"53E20'01""";WGS84;H;60
+Pozwolenie;2018-11-29;2028-11-28;Program 1;100,3;Szczecin Kołowo;74-106 Kołowo;"14E40'29""";"53E20'01""";WGS84;H;60
+Pozwolenie;2018-11-29;2028-11-28;Program 3;102,3;Szczecin Kołowo;74-106 Kołowo;"14E40'29""";"53E20'01""";WGS84;H;60
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;106,7;Szczecin Warszewo;Szczecin, ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;0,38
+Pozwolenie;2025-11-12;2028-05-25;RMF FM;106,7;Szczecin Kołowo;Szczecin Kołowo;"14E40'30""";"53E20'01""";WGS84;H;60
+Pozwolenie;2018-04-06;2028-04-05;Program 1;94,8;Iława Kisielice;14-220 Limża;"19E13'07""";"53E36'49""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;96,9;Iława Kisielice;Iława Kisielice;"19E13'09""";"53E36'49""";WGS84;H;7,5
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;98,7;Iława Kisielice;Iława Kisielice;"19E13'09""";"53E36'49""";WGS84;H;10,0
+Pozwolenie;2018-04-06;2028-04-05;Program 2;102,7;Iława Kisielice;14-220 Limża;"19E13'07""";"53E36'49""";WGS84;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;107,4;Iława Kisielice;Iława Kisielice;"19E13'09""";"53E36'49""";WGS84;H;10,0
+Pozwolenie;2025-12-18;2035-12-18;Program 2;88,6;Tarnów;Tarnów Lichwin;"20E55'42""";"49E53'29""";WGS84;H;10,0
+Pozwolenie;2025-12-17;2035-12-17;Program 1;91,1;Tarnów;Tarnów Lichwin;"20E55'42""";"49E53'29""";WGS84;H;10,0
+Pozwolenie;2026-12-10;2036-12-09;Program 4 - Polskie Radio 24;99,9;Tarnów;Tarnów G. Św. Marcina;"21E00'51""";"49E59'04""";WGS84;H;2,5
+Uchylenie;2026-12-10;2026-12-10;Program 4 - Polskie Radio 24;99,9;Tarnów;Tarnów G.Sw.Marcina;"21E00'51""";"49E59'04""";WGS84;H;2,5
+Pozwolenie;2025-09-01;2035-08-13;Radio Regionalne;101;Tarnów;Tarnów G. Św. Marcina;"21E00'51""";"49E59'04""";WGS84;H;10,0
+Pozwolenie;2021-12-12;2031-12-11;RDN Małopolska;103,6;Tarnów Lichwin;Tarnów Lichwin;"20E56'53""";"49E52'49""";WGS84;H;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;107,8;Tarnów Lichwin;Tarnów Lichwin;"20E55'42""";"49E53'30""";WGS84;H;10,0
+Dec. zmieniająca;2023-10-18;2031-12-11;Radio GRA;88,8;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;V;0,50
+Pozwolenie;2022-02-01;2031-12-11;Radio GRA;88,8;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;V;0,50
+Pozwolenie;2018-08-25;2028-08-24;WAWA Toruń;96,7;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;H;3,0
+Pozwolenie;2025-02-28;2028-08-24;Eska2 Toruń;96,7;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;H;3,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,6;Toruń;Toruń ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;V;10,0
+Dec. zmieniająca;2026-07-13;2031-08-17;Radio Plus Bydgoszcz;102,6;Bydgoszcz ;Bydgoszcz, ul. Roztoczańska 2;"18E03'35""";"53E10'08""";WGS84;V;1,00
+Pozwolenie;2022-02-23;2032-02-01;ESKA Toruń;104,6;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;H;1,00
+Pozwolenie;2024-12-31;2032-02-01;ESKA Toruń;104,6;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;H;1,00
+Pozwolenie;2018-08-18;2028-08-17;Anioł Beskidów - Beskidzkie Radio Katolickie;90,2;Góra Magurka Wilkowicka;Góra Magurka Wilkowicka - wieża RM;"19E07'23""";"49E46'31""";WGS84;H;1,00
+Pozwolenie;2018-12-02;2028-12-01;Radio Bielsko;99,9;Wisła Skrzyczne;Wisła Skrzyczne, 43-370 Szczyrk;"19E01'49""";"49E41'05""";WGS84;V;0,100
+Dec. zmieniająca;2023-10-01;2028-06-22;Radio Maryja;101,7;Istebna;Istebna Góra Złoty Groń;"18E53'58""";"49E33'58""";WGS84;H;1,00
+Pozwolenie;2018-12-02;2028-12-01;Radio Bielsko;103,3;Ustroń g. Czantoria;Ustroń Góra Czantoria, ul. 3 Maja 130;"18E49'08""";"49E40'58""";WGS84;V;0,200
+Pozwolenie;2021-08-19;2031-08-17;AntyRadio 106,4 FM;105;Bielsko-Biała;Bielsko-Biała Góra Szyndzielnia;"19E00'05""";"49E45'35""";WGS84;V;1,00
+Pozwolenie;2024-07-31;2034-07-30;Program 2;87,9;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'44""";"50E46'45""";1942;H;5,0
+Pozwolenie;2019-09-25;2029-09-24;Radio Regionalne;95,5;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'44""";"50E46'45""";1942;H;5,0
+Pozwolenie;2021-07-14;2031-07-14;Radio Regionalne;95,5;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'44""";"50E46'45""";1942;H;5,0
+Pozwolenie;2024-07-31;2034-07-30;Program 3;99,8;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;5,0
+Pozwolenie;2019-11-21;2029-09-04;RMF MAXXX - Dolny Śląsk;101,1;Wałbrzych Chełmiec;Wałbrzych Góra Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;5,0
+Pozwolenie;2022-01-20;2028-05-25;RMF FM;102,9;Wałbrzych Chełmiec;Wałbrzych G. Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;8,0
+Pozwolenie;2019-11-19;2028-06-22;Radio Maryja;107,4;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'37""";"50E46'43""";WGS84;H;2,5
+Pozwolenie;2026-03-25;2028-05-25;RMF FM;91;Warszawa Raszyn;Warszawa Raszyn Al. Krakowska 180;"20E53'01""";"52E04'23""";WGS84;V;120
+Pozwolenie;2026-03-25;2028-05-25;RMF FM;91;Warszawa PKiN;Warszawa, Plac Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;1,00
+Pozwolenie;2022-04-26;2031-07-14;Radio PLUS Warszawa;96,5;Warszawa PKiN;Warszawa PKiN Plac Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;10,0
+Pozwolenie;2021-08-03;2031-07-14;Radio PLUS Warszawa;96,5;Warszawa PKiN;Warszawa PKiN Plac Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;10,0
+Pozwolenie;2025-12-19;2035-12-18;Program 3;98,8;Warszawa Raszyn;Warszawa Raszyn;"20E53'01""";"52E04'23""";WGS84;V;120
+Pozwolenie;2026-08-01;2036-07-28;Radio Regionalne;101;Warszawa;Warszawa Plac Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;12,9
+Pozwolenie;2026-08-01;2036-07-28;Radio dla Ciebie;101;Warszawa Raszyn;al. Krakowska 180, Łazy;"20E53'02""";"52E04'21""";WGS84;V;61
+Pozwolenie;2025-12-19;2035-12-18;Program 1;102,4;Warszawa Raszyn;Warszawa Raszyn;"20E53'01""";"52E04'23""";WGS84;V;120
+Pozwolenie;2019-04-30;2028-06-08;Radio ZET;107,5;Warszawa PKiN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;30
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,5;Warszawa Raszyn;Warszawa Raszyn;"20E53'02""";"52E04'21""";WGS84;V;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;107,5;Warszawa PKiN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;88;Wągrowiec Chojna;Wągrowiec Chojna;"17E17'24""";"53E00'47""";WGS84;H;3,0
+Pozwolenie;2021-09-16;2031-07-14;Radio PLUS GNIEZNO;89,5;Gniezno;Gniezno ul. Spichrzowa 109;"17E34'01""";"52E31'13""";WGS84;V;10,0
+Pozwolenie;2023-12-15;2033-12-14;Radio Poznań;98,3;Gniezno Chojna;Chojna k. Wągrowca;"17E17'25""";"53E00'47""";WGS84;V;10,0
+Pozwolenie;2023-10-17;2032-11-18;RMF MAXXX Piła;104,1;Piła;Piła, ul. Masztowa;"16E44'56""";"53E07'49""";WGS84;V;5,0
+Pozwolenie;2022-11-19;2032-11-18;RMF MAXXX Piła;104,1;Piła;Piła, ul. Masztowa;"16E44'56""";"53E07'49""";WGS84;V;5,0
+Pozwolenie;2023-10-18;2031-09-28;RMF MAXXX - Bydgoszcz;106,1;Osielsko k. Bydgoszczy;Osielsko k. Bydgoszczy;"18E04'51""";"53E10'07""";WGS84;V;5,0
+Pozwolenie;2021-11-16;2031-09-28;RMF MAXXX - Bydgoszcz;106,1;Osielsko k. Bydgoszczy;Osielsko k. Bydgoszczy;"18E04'51""";"53E10'07""";WGS84;V;5,0
+Dec. zmieniająca;2024-02-27;2028-12-21;VOX FM;87,6;Wetlina;Wetlina Góra Wideta;"22E24'43""";"49E09'48""";WGS84;H;0,50
+Pozwolenie;2021-01-27;2030-12-19;ESKA Rzeszów;89,5;Góra Tokarnia;Góra Tokarnia;"22E01'50""";"49E25'57""";WGS84;V;1,00
+Pozwolenie;2019-11-19;2028-06-22;Radio Maryja;94,5;Ustrzyki Dolne g. Gromadzyń;Ustrzyki Dolne Góra Gromadzyń;"22E35'34""";"49E25'16""";WGS84;H;1,00
+Pozwolenie;2018-08-08;2028-05-08;Radio Złote Przeboje 103,6 FM;103,6;Wetlina Góra Jawor;Wetlina Góra Jawor;"22E29'33""";"49E23'02""";WGS84;V;1,00
+Pozwolenie;2021-01-27;2030-12-19;ESKA Rzeszów;106,5;Góra Laworta;Góra Laworta Kamienna k. Ustrzyk Dolnych;"22E34'57""";"49E26'40""";WGS84;H;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;88,4;Bielsko-Biała g. Magurka;Bielsko-Biała Góra Magurka;"19E07'23""";"49E46'31""";WGS84;H;10,0
+Pozwolenie;2020-12-11;2030-12-10;Program 1;91,5;Wisła Skrzyczne;Szczyrk ul. Skrzyczeńska 15;"19E01'46""";"49E41'06""";WGS84;H;10,0
+Dec. zmieniająca;2019-11-21;2028-05-18;Program 1;91,5;Wisła Skrzyczne;43-370 Szczyrk, ul. Skrzyczeńska 15;"19E01'46""";"49E41'06""";WGS84;H;10,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95,7;Szyndzielnia;Szyndzielnia;"19E00'05""";"49E45'38""";WGS84;V;0,70
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;95,7;Wisła Skrzyczne;Wisła G. Skrzyczne;"19E01'49""";"49E41'05""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;95,7;Wisła Skrzyczne;Wisła G. Skrzyczne;"19E01'49""";"49E41'05""";WGS84;H;10,0
+Pozwolenie;2020-12-11;2030-12-10;Program 3;100,8;Wiała Skrzyczne;Szczyrk ul. Skrzyczeńska 15;"19E01'46""";"49E41'06""";WGS84;H;10,0
+Dec. zmieniająca;2019-11-21;2028-04-11;Program 3;100,8;Wisła Skrzyczne;Szczyrk, ul. Skrzyczeńska 15;"19E01'46""";"49E41'06""";WGS84;H;10,0
+Pozwolenie;2021-01-14;2027-11-02;Radio Regionalne;103;Wisła Skrzyczne;Wisła Skrzyczne;"19E01'56""";"49E41'07""";1942;H;10,0
+Pozwolenie;2017-11-07;2027-11-03;Radio Katowice;103;Wisła Skrzyczne;43-370 Szczyrk, ul. Skrzyczeńska 15;"19E01'56""";"49E41'07""";1942;H;10,0
+Pozwolenie;2021-02-17;2028-12-01;Radio Bielsko;106,7;Góra Szyndzielnia;Góra Szyndzielnia;"19E00'03""";"49E45'40""";WGS84;V;1,00
+Pozwolenie;2018-12-02;2028-12-01;Radio Bielsko;106,7;Szyndzielnia;Góra Szyndzielnia, Bielsko-Biała;"19E00'03""";"49E45'40""";WGS84;V;1,00
+Pozwolenie;2020-08-04;2028-06-22;Radio Maryja;100,6;Parczew;Parczew;"22E58'04""";"51E38'32""";WGS84;V;5,0
+Dec. zmieniająca;2025-02-12;2029-07-12;Program 2;102,5;Włodawa;Włodawa, ul. Żołnierzy WiN 22a;"23E32'12""";"51E33'12""";WGS84;V;10,0
+Pozwolenie;2022-07-25;2028-06-22;Radio Maryja;104,5;Włodawa;Włodawa ul. Żołnierzy WiN 22a;"23E33'23""";"51E32'48""";WGS84;V;10,0
+Dec. zmieniająca;2024-11-25;2028-06-22;Radio Maryja;104,5;Włodawa;Włodawa ul. Żołnierzy WiN 22a;"23E33'23""";"51E32'48""";WGS84;V;10,0
+Dec. zmieniająca;2020-12-18;2028-06-22;Radio Maryja;90,2;Kamieńsk Zwałowisko;Kamieńsk;"19E26'11""";"51E12'35""";WGS84;V;10,0
+Pozwolenie;2021-09-20;2031-07-14;Radio Plus Radom;94;Kupimierz;Kupimierz, 26-225 Gowarczów;"20E27'59""";"51E17'08""";WGS84;V;1,00
+Pozwolenie;2026-05-06;2028-05-25;RMF FM;97,1;Dobromierz;Dobromierz;"19E55'23""";"50E59'59""";WGS84;V;12,0
+Dec. zmieniająca;2020-02-12;2028-05-25;RMF FM;97,1;Dobromierz;Dobromierz;"19E55'23""";"50E59'59""";WGS84;V;12,0
+Pozwolenie;2022-12-12;2032-12-11;RMF MAXXX;101,1;Dobromierz;Dobromierz;"19E55'30""";"50E59'59""";WGS84;V;1,50
+Pozwolenie;2022-12-12;2032-12-11;RMF MAXXX;106,5;Kielce Święty Krzyż;Kielce Św. Krzyż;"21E02'55""";"50E51'38""";WGS84;V;20,0
+Pozwolenie;2026-02-06;2028-06-22;Radio Maryja;88,9;Trzebnica g. Farna;Trzebnica, ul. Obornicka 22;"17E02'08""";"51E18'10""";WGS84;H;7,7
+Pozwolenie;2026-02-06;2028-06-22;Radio Maryja;88,9;Wrocław Ślęża;Wrocław Ślęża;"16E42'35""";"50E51'53""";WGS84;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;93,6;Trzebnica g. Farna;Trzebnica g. Farna;"17E02'08""";"51E18'10""";WGS84;H;7,3
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;93,6;Wrocław Ślęża;Wrocław Ślęża;"16E42'35""";"50E51'53""";WGS84;H;120
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;93,6;Wrocław Ślęża;Wrocław Ślęża;"16E42'35""";"50E51'53""";WGS84;H;120
+Pozwolenie;2019-04-10;2028-06-08;Radio ZET;93,6;Wrocław Ślęża;Wrocław Ślęża;"16E42'35""";"50E51'53""";WGS84;H;120
+Pozwolenie;2019-05-28;2029-05-28;Program 1;98,8;Wrocław;Ślęża;"16E42'42""";"50E51'55""";1942;H;120
+Pozwolenie;2019-05-28;2029-05-28;PR III;100,2;Wrocław;Ślęża;"16E42'42""";"50E51'55""";1942;H;120
+Pozwolenie;2019-02-11;2029-02-11;Radio Regionalne;102,3;Wrocław Ślęża;Ślęża;"16E42'42""";"50E51'55""";1942;H;120
+Pozwolenie;2022-04-13;2032-03-01;Radio ESKA Wrocław;104,9;Wrocław Ślęża;Wrocław Ślęża;"16E42'35""";"50E51'53""";WGS84;H;60
+Pozwolenie;2020-04-16;2030-04-16;Program 2;87,7;Wrocław;Wrocław Żurawina;"17E01'51""";"50E59'10""";1942;H;10,0
+Pozwolenie;2024-01-10;2034-01-09;Radio Regionalne;89,8;Wrocław Żórawina;Żórawina;"17E01'44""";"50E59'08""";WGS84;H;6,0
+Pozwolenie;2022-12-16;2031-07-14;Radio Rodzina;92;Wrocław;Wrocław, ul. Powstańców Śląskich 95;"17E01'08""";"51E05'40""";WGS84;V;1,12
+Pozwolenie;2025-11-07;2028-05-25;RMF FM;92,9;Trzebnica g. Farna;Trzebnica, ul. Obornicka 22;"17E02'08""";"51E18'10""";WGS84;H;2,3
+Pozwolenie;2025-11-07;2028-05-25;RMF FM;92,9;Wrocław Żórawina;Wrocław Żórawina;"17E01'44""";"50E59'08""";WGS84;H;10,0
+Pozwolenie;2021-12-02;2031-12-01;Radio POGODA 106,1 FM;106,1;Wrocław Żórawina;Wrocław Żórawina;"17E01'16""";"50E59'00""";WGS84;V;10,0
+Pozwolenie;2023-12-04;2033-12-04;Program 4 - Polskie Radio 24;107,5;Wrocław Żórawina; Wrocław Żórawina;"17E01'44""";"50E59'08""";WGS84;H;5,0
+Pozwolenie;2020-07-23;2030-07-22;Program 1;92,8;Zakopane;Gubałówka;"19E56'11""";"49E18'29""";WGS84;H;10,0
+Pozwolenie;2020-07-23;2030-07-22;Program 3;98,2;Zakopane;Gubałówka;"19E56'11""";"49E18'29""";WGS84;H;10,0
+Pozwolenie;2023-12-20;2033-12-19;Program Regionalny;100;Zakopana Gubałówka;Gubałówka;"19E56'18""";"49E18'30""";1942;H;10,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;101,8;Zakopane Gubałówka;Zakopane Gubałówka;"19E56'11""";"49E18'29""";WGS84;H;10,0
+Pozwolenie;2023-06-03;2028-09-21;ALEX;105,2;Zakopane Gubałówka;Zakopane Gubałówka;"19E56'11""";"49E18'29""";WGS84;V;3,1
+Pozwolenie;2018-10-19;2028-09-21;ALEX;105,2;Zakopane;Zakopane Góra Kasprowy Wierch;"19E59'05""";"49E13'55""";1942;V;1,00
+Pozwolenie;2019-03-14;2028-06-08;Radio ZET;106,3;Zakopane Gubałówka;Zakopane Gubałówka;"19E56'11""";"49E18'29""";WGS84;H;10,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;106,3;Zakopane Gubałówka;Zakopane Gubałówka;"19E56'11""";"49E18'29""";WGS84;H;8,2
+Dec. zmieniająca;2025-09-08;2028-02-23;Program 2;87,6;Zamość Tarnawatka;22-604 Tarnawatka;"23E23'50""";"50E31'24""";WGS84;V;30
+Dec. zmieniająca;2025-09-04;2031-07-14;Katolickie Radio Zamość;90,1;Zamość Tarnawatka;Zamość Tarnawatka;"23E23'44""";"50E31'25""";WGS84;V;12,5
+Dec. zmieniająca;2025-09-05;2028-03-13;Program 3;91,3;Zamość Tarnawatka;22-604 Tarnawatka;"23E23'50""";"50E31'24""";WGS84;V;30
+Pozwolenie;2026-12-10;2036-12-10;Radio Regionalne;103,2;Zamość ;Zamość, ul. Partyzantów 11;"23E15'51""";"50E42'51""";WGS84;V;0,150
+Pozwolenie;2026-12-10;2036-12-10;Radio Regionalne;103,2;Zamość Tarnawatka;RTCN Zamość Tarnawatka;"23E23'51""";"50E31'26""";WGS84;V;30
+Uchylenie;2026-12-10;2026-12-10;Radio Regionalne;103,2;Zamość Tarnawatka;RTCN Zamość Tarnawatka;"23E23'51""";"50E31'26""";WGS84;V;30
+Pozwolenie;2024-05-27;2034-05-27;Program 1;105,7;Zamość Feliksówka;Feliksówka;"23E15'39""";"50E36'30""";WGS84;V;10,0
+Pozwolenie;2026-12-10;2028-05-25;RMF FM;107,7;Zamość Tarnawatka;Zamość Tarnawatka;"23E23'44""";"50E31'25""";WGS84;V;15,0
+Uchylenie;2026-12-10;2026-12-10;RMF FM;107,7;Zamość Tarnawatka;Zamość Tarnawatka;"23E23'44""";"50E31'25""";WGS84;V;15,0
+Czasowe;2026-07-06;2027-01-06;Radio Andrychów;90,9;Andrychów;Andrychów, ul. Żwirki i Wigury 75;"19E19'40""";"49E50'57""";WGS84;V;0,35
+Czasowe;2026-10-15;2027-04-15;Radio 90 FM;95,2;Cieszyn ul. Mickiewicza;Cieszyn, ul. Mickiewicza 13;"18E38'19""";"49E44'19""";WGS84;V;0,47
+Pozwolenie;2018-10-05;2028-09-14;Radio 90 FM;95,2;Cieszyn;Cieszyn, ul. Węgielna 1;"18E38'12""";"49E45'40""";WGS84;V;0,25
+Czasowe;2026-11-16;2027-05-05;Radio 90 FM;98,5;Żywiec G. Grójec;Żywiec Góra Grójec;"19E11'46""";"49E39'36""";WGS84;V;1,00
+Pozwolenie;2021-12-23;2029-07-21;Meloradio 101,3;101,3;Kraków Krzemionki;Kraków Krzemionki;"19E56'46""";"50E02'20""";WGS84;V;1,00
+Dec. zmieniająca;2022-09-28;2032-04-18;Rock Radio 103,8 FM;103,8;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Pozwolenie;2021-12-22;2031-10-06;Radio CCM;107,1;Ustroń Góra Czantoria;Ustroń Góra Czantoria;"18E49'09""";"49E40'59""";WGS84;V;1,00
+Dec. zmieniająca;2026-05-21;2031-10-06;ESKA Południe;107,1;Ustroń Góra Czantoria;Ustroń Góra Czantoria;"18E49'09""";"49E40'59""";WGS84;V;1,00
+Pozwolenie;2019-04-10;2028-06-08;Radio ZET;88,3;Zielona Góra Jemiołów;Zielona Góra Jemiołów;"15E16'34""";"52E20'49""";WGS84;V;60
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;88,3;Zielona Góra Jemiołów;Zielona Góra Jemiołów;"15E16'34""";"52E20'49""";WGS84;V;60
+Pozwolenie;2018-11-29;2028-11-28;Program 2;89,9;Zielona Góra Jemiołów;66-220 Jemiołów;"15E16'33""";"52E20'48""";WGS84;V;60
+Pozwolenie;2018-11-29;2028-11-28;Program 3;94,1;Zielona Góra Jemiołów;66-220 Jemiołów;"15E16'33""";"52E20'48""";WGS84;V;60
+Pozwolenie;2021-07-14;2031-07-13;Radio Regionalne;103;Zielona Góra;Zielona Góra Jemiołów;"15E16'41""";"52E20'51""";1942;V;120
+Pozwolenie;2018-11-29;2028-11-28;Program 1;105;Zielona Góra Jemiołów;66-220  Jemiołów;"15E16'33""";"52E20'48""";WGS84;V;60
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;106,4;Zielona Góra Jemiołów;Zielona Góra Jemiołów;"15E16'34""";"52E20'49""";WGS84;V;60
+Pozwolenie;2021-05-27;2028-06-22;Radio Maryja;90,3;Zielona Góra;Zielona Góra ul. Kordiana 7;"15E30'42""";"51E55'35""";WGS84;V;1,00
+Pozwolenie;2022-03-25;2031-08-17;Radio Plus Zielona Góra;91,7;Zielona Góra;Zielona Góra ul. Kordiana 12;"15E30'42""";"51E55'35""";WGS84;V;1,00
+Pozwolenie;2026-03-08;2036-03-04;Program Regionalny;97,1;Zielona Góra;Zielona Góra, ul. Kukułcza 1;"15E29'35""";"51E55'36""";WGS84;V;1,00
+Pozwolenie;2019-11-19;2028-06-22;Radio Maryja;100;Zielona Góra Jemiołów;Zielona Góra Jemiołów;"15E16'34""";"52E20'49""";WGS84;V;5,0
+Pozwolenie;2017-12-21;2027-12-20;Program 4 - Polskie Radio 24;104;Zielona Góra Wilkanowo;Góra Wilkanowska;"15E27'39""";"51E54'55""";WGS84;H;2,00
+Pozwolenie;2022-02-21;2032-02-20;ESKA Zielona Góra;105,7;Zielona Góra g. Wilkanowska;Wilkanowo k. Zielonej Góry;"15E27'41""";"51E54'50""";WGS84;V;0,200
+Pozwolenie;2024-12-27;2032-02-20;ESKA Zielona Góra;105,7;Zielona Góra g. Wilkanowska;Wilkanowo k. Zielonej Góry;"15E27'41""";"51E54'50""";WGS84;V;0,200
+Pozwolenie;2018-12-10;2028-06-22;Radio Maryja;101,1;Złotów;Złotów ul. Brzozowa 11;"17E06'53""";"53E22'30""";WGS84;H;10,0
+Pozwolenie;2026-12-04;2036-12-03;Program 2;102,5;Piła Staszyce;Piła, ul. Masztowa;"16E44'43""";"53E07'32""";WGS84;V;10,0
+Uchylenie;2026-12-04;2026-12-04;Program 2;102,5;Piła Staszyce;Piła, ul. Masztowa;"16E44'43""";"53E07'32""";WGS84;V;10,0
+Pozwolenie;2019-02-06;2029-01-30;Program 1;91,2;Żagań Wichów;Wichów;"15E28'48""";"51E44'49""";WGS84;H;30
+Pozwolenie;2024-07-27;2034-07-26;TWOJE RADIO ZŁOTE PRZEBOJE;94,4;Żary;Żary;"15E07'01""";"51E37'28""";WGS84;H;1,00
+Pozwolenie;2020-12-09;2028-06-22;Radio Maryja;101,2;Żagań Wichów;Żagań Wichów;"15E28'34""";"51E44'52""";WGS84;H;10,0
+Pozwolenie;2019-01-24;2028-06-22;Radio Maryja;101,2;Żagań Wichów;Żagań Wichów (LUBUSKIE);"15E28'34""";"51E44'52""";WGS84;H;10,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;101,2;Żagań Wichów;Żagań Wichów;"15E28'34""";"51E44'52""";WGS84;H;10,0
+Pozwolenie;2019-02-06;2029-01-31;Program 2;104,7;Żagań Wichów;Wichów;"15E28'48""";"51E44'49""";WGS84;H;30
+Pozwolenie;2019-05-07;2029-05-06;ESKA 106,6;106,6;Olbrachtów;Olbrachtów 39;"15E06'09""";"51E35'43""";WGS84;H;5,0
+Dec. zmieniająca;2021-11-30;2028-06-22;Radio Maryja;100,9;Szpetal Górny;Szpetal Górny, ul. Leśna 2;"19E05'53""";"52E40'59""";WGS84;M;0,50
+Czasowe;2026-07-30;2027-07-29;Białoruskie Radio Racja;98,1;Białystok Krynice;Białystok Krynice;"23E01'28""";"53E13'52""";WGS84;V;120
+Pozwolenie;2021-01-02;2030-07-01;Radio Złote Przeboje 99,3 FM;99,5;Hrubieszów;Hrubieszów Leszczany;"23E32'59""";"51E02'00""";WGS84;V;1,00
+Pozwolenie;2019-05-21;2029-05-20;ESKA Koszalin;95,9;Koszalin;Koszalin, ul. Mieszka I 30;"16E09'28""";"54E11'39""";WGS84;V;1,00
+Pozwolenie;2018-12-04;2028-12-01;ESKA Szczecinek;99;Szczecinek;Szczecinek, ul. Fabryczna 13;"16E42'40""";"53E41'31""";WGS84;V;1,00
+Dec. zmieniająca;2026-09-14;2028-06-08;Radio ZET;92,6;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;12,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;92,6;Łódź;Łódź ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;12,0
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;93,8;Lubań Nowa Karczma;Lubań Nowa Karczma;"15E10'28""";"51E08'58""";WGS84;H;60
+Pozwolenie;2023-01-05;2029-03-22;Katolickie Radio FIAT;94,7;Częstochowa;Częstochowa, ul. Rejtana 37/39;"19E08'25""";"50E47'39""";WGS84;V;10,0
+Pozwolenie;2021-08-30;2031-08-24;Złote Przeboje C 96,6 FM;96,6;Częstochowa;Częstochowa, ul. Dekabrystów 41;"19E07'03""";"50E49'35""";WGS84;V;1,00
+Pozwolenie;2025-06-10;2031-08-24;Złote Przeboje C 96,6 FM;96,6;Częstochowa;Częstochowa, ul. Dekabrystów 41;"19E07'03""";"50E49'35""";WGS84;V;1,00
+Pozwolenie;2021-11-16;2031-11-16;Program 2;93,2;Lubań Stóg Izerski;Lubań Stóg Izerski;"15E18'20""";"50E53'29""";WGS84;H;10,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;97,3;Płock Rachocin;Płock Rachocin;"19E38'59""";"52E53'29""";WGS84;H;60
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;97,3;Płock Radziwie;Płock Radziwie;"19E39'33""";"52E31'40""";WGS84;V;0,50
+Pozwolenie;2025-06-30;2033-10-22;Radio 88,4 FM Złote Przeboje;88,4;Poznań;Poznań, ul. 28 Czerwca 1956 r. nr 223/229;"16E54'50""";"52E22'48""";WGS84;V;1,00
+Pozwolenie;2025-06-30;2033-10-22;Radio 88,4 FM Złote Przeboje;88,4;Poznań;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;V;5,0
+Dec. zmieniająca;2025-10-29;2031-12-11;EMAUS-KATOLICKIE RADIO POZNAŃ;89,8;Poznań Piekary 14/15;Poznań ;"16E55'38""";"52E24'15""";WGS84;V;1,00
+Pozwolenie;2019-12-13;2028-06-22;Radio Maryja;95,4;Gniezno;Gniezno ul. 22 Lipca 109;"17E34'01""";"52E31'13""";WGS84;V;1,00
+Pozwolenie;2018-09-19;2028-09-14;Radio 90 FM;90;Rybnik;Rybnik, ul. Podmiejska;"18E31'08""";"50E07'59""";WGS84;V;3,0
+Pozwolenie;2019-10-23;2028-06-22;Radio Maryja;94,3;Racibórz Strzybniczek;Racibórz Strzybniczek gm. Rudnik;"18E09'09""";"50E07'16""";WGS84;V;2,0
+Pozwolenie;2019-03-14;2028-06-08;Radio ZET;97,8;Szczawnica g. Przehyba;Szczawnica Góra Przehyba;"20E33'19""";"49E28'01""";WGS84;H;2,5
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;97,8;Szczawnica g. Przehyba;Szczawnica Góra Przehyba;"20E33'19""";"49E28'01""";WGS84;H;2,5
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;95,4;Tarnów G. Św. Marcina;Tarnów G. Św. Marcina;"21E00'51""";"49E59'04""";WGS84;H;10,0
+Dec. zmieniająca;2024-11-25;2028-06-08;Radio ZET;92,1;Włodawa;Włodawa;"23E33'23""";"51E32'48""";WGS84;V;1,00
+Pozwolenie;2023-10-21;2027-10-15;SuperNova Biała Podlaska;95,8;Biała Podlaska;Biała Podlaska, ul. Warszawska 111;"23E04'26""";"52E02'04""";WGS84;V;0,50
+Czasowe;2026-07-30;2027-07-29;Białoruskie Radio Racja;99,2;Biała Podlaska;Biała Podlaska, Al. Solidarności 4;"23E11'09""";"52E02'16""";WGS84;V;10,0
+Pozwolenie;2021-12-27;2031-12-27;Program 1;88,9;Dobromierz;Dobromierz;"19E55'30""";"51E00'00""";WGS84;V;3,1
+Pozwolenie;2021-12-06;2031-08-24;RADIO AKADERA;87,7;Białystok;Białystok, ul. Zwierzyniecka 4;"23E08'56""";"53E07'10""";WGS84;V;2,00
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;88,6;Białystok;Białystok, ul. Skłodowskiej 14;"23E09'03""";"53E08'09""";WGS84;H;0,50
+Pozwolenie;2023-06-27;2028-12-21;VOX FM;88,6;Białystok;Białystok, ul. Andersa 15;"23E10'11""";"53E08'53""";WGS84;V;0,50
+Pozwolenie;2019-12-23;2028-12-21;VOX FM;88,6;Białystok;Białystok, ul. Andersa 15;"23E10'11""";"53E08'53""";WGS84;V;0,50
+Pozwolenie;2025-08-18;2031-05-11;Radio JARD;89,2;Białystok;Białystok, ul. Andersa 15;"23E10'11""";"53E08'53""";WGS84;V;3,0
+Pozwolenie;2025-08-18;2031-05-11;Radio JARD;89,2;Białystok;Białystok, ul. Cieszyńska 3;"23E08'58""";"53E07'57""";WGS84;V;2,2
+Pozwolenie;2019-06-25;2029-05-14;RMF Classic;90;Białystok;Białystok, ul. Starowiejska;"23E06'23""";"53E06'39""";WGS84;V;0,100
+Pozwolenie;2022-02-23;2032-02-01;ESKA Białystok;90,6;Białystok;Białystok, ul. Andersa 15;"23E10'11""";"53E08'53""";WGS84;V;0,30
+Pozwolenie;2018-07-30;2028-07-30;Program 4 - Polskie Radio 24;91,1;Białystok;Białystok, ul. Starosielce 2/1;"23E06'24""";"53E06'38""";WGS84;H;0,100
+Pozwolenie;2022-12-14;2032-12-13;Złote Przeboje 101 FM;101;Białystok;Białystok Starosielce;"23E06'23""";"53E06'37""";WGS84;V;0,50
+Pozwolenie;2021-04-13;2031-04-09;Radio ORTHODOXIA;102,7;Białystok;Białystok, ul. Antoniuk Fabryczny 13;"23E07'17""";"53E08'49""";WGS84;V;5,0
+Pozwolenie;2021-12-15;2031-07-14;RADIO i;103,3;Białystok;Białystok ul. Ks. Abramowicza 1A;"23E08'39""";"53E08'02""";WGS84;V;1,00
+Pozwolenie;2023-01-09;2028-10-17;Radio Wnet;103,9;Białystok Południe;Białystok, ul. Starosielce 2;"23E06'24""";"53E06'39""";WGS84;V;1,00
+Pozwolenie;2019-02-20;2029-02-20;Program 2;106,4;Białystok;Białystok, Starosielce 2/1;"23E06'24""";"53E06'38""";WGS84;V;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;88,5;Bydgoszcz;Bydgoszcz Al. Wojska Polskiego 7;"18E00'53""";"53E06'59""";WGS84;V;1,00
+Pozwolenie;2019-10-23;2028-06-22;Radio Maryja;88,5;Bydgoszcz;Bydgoszcz Al. Wojska Polskiego 7;"18E00'53""";"53E06'59""";WGS84;V;1,00
+Pozwolenie;2021-09-30;2031-08-17;RMF MAXXX - Inowrocław;90,8;Inowrocław;Inowrocław, ul. Nowa 19;"18E16'28""";"52E46'20""";WGS84;V;1,00
+Pozwolenie;2024-05-10;2034-05-09;Złote Przeboje ELITA 92,1 FM;92,1;Bydgoszcz;Bydgoszcz, ul. Roztoczańska 2;"18E03'35""";"53E10'08""";WGS84;V;1,00
+Pozwolenie;2018-08-30;2028-08-17;ESKA Bydgoszcz;94,4;Bydgoszcz Osielsko;Osielsko k/ Bydgoszczy;"18E04'52""";"53E10'09""";WGS84;V;5,0
+Dec. zmieniająca;2021-05-14;2029-05-14;RMF Classic;95,1;Bydgoszcz Osielsko;Bydgoszcz Osielsko, działka 265;"18E04'57""";"53E10'09""";WGS84;V;1,00
+Pozwolenie;2025-11-16;2035-11-05;Program 4 - Polskie Radio 24;96,2;Bydgoszcz;Bydgoszcz ul. Chodkiewicza 61;"18E01'44""";"53E07'57""";WGS84;V;1,00
+Pozwolenie;2017-12-21;2027-12-20;Program 4 - Polskie Radio 24;96,2;Bydgoszcz;Bydgoszcz, ul. Piękna 13;"17E58'58""";"53E07'04""";WGS84;V;1,00
+Pozwolenie;2023-04-26;2031-08-17;Katolicka Rozgłośnia Diecezji Pelplińskiej - RADIO GŁOS;97,1;Chojnice;Chojnice Pl. Kościelny 5;"17E33'41""";"53E41'48""";WGS84;H;0,100
+Pozwolenie;2024-05-24;2034-05-23;Meloradio Inowrocław;98,1;Inowrocław;Inowrocław, ul. Fabryczna 4;"18E14'29""";"52E44'57""";WGS84;V;1,00
+Pozwolenie;2024-09-16;2031-08-17;Radio POGODA 103,5 FM;103,5;Bydgoszcz;Bydgoszcz, ul. Roztoczańska 2;"18E03'35""";"53E10'08""";WGS84;V;1,00
+Pozwolenie;2025-04-04;2034-03-13;Radio Nakło;107,5;Nakło n. Notecią;Nakło nad Notecią, ul. Mickiewicza 3;"17E35'28""";"53E09'04""";WGS84;V;1,00
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;88,4;Gdańsk Jaśkowa Kopa;Gdańsk Jaśkowa Kopa, ul. Wiślna 6/16;"18E38'27""";"54E22'34""";WGS84;V;0,40
+Pozwolenie;2022-03-01;2029-05-14;RMF Classic;88,4;Gdańsk ;Gdańsk, ul. Grunwaldzka 472;"18E34'14""";"54E24'12""";WGS84;V;0,40
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;88,9;Gdańsk;Gdańsk ul. Swojska 9;"18E38'27""";"54E22'34""";WGS84;H;2,00
+Pozwolenie;2022-04-04;2032-04-04;Program 2;89,5;Gdańsk;Gdańsk, ul. Wiślna 6;"18E38'25""";"54E22'43""";WGS84;H;1,00
+Pozwolenie;2018-08-30;2028-08-24;ESKA Trójmiasto;90,7;Gdynia;Gdynia, ul. Pucka 118;"18E28'44""";"54E33'11""";WGS84;H;2,00
+Pozwolenie;2025-01-07;2028-08-24;ESKA Trójmiasto;90,7;Gdynia;Gdynia, ul. Pucka 118;"18E28'44""";"54E33'11""";WGS84;H;2,00
+Pozwolenie;2023-04-17;2031-08-17;Katolicka Rozgłośnia Diecezji Pelplińskiej - RADIO GŁOS;91,4;Pelplin;Pelplin ul. Mickiewicza 21;"18E42'01""";"53E55'31""";WGS84;H;1,00
+Pozwolenie;2019-08-29;2028-08-24;Antyradio;92;Gdańsk;Gdańsk, ul. Wiślna 6;"18E38'27""";"54E22'34""";WGS84;H;1,00
+Pozwolenie;2018-09-26;2028-08-24;Antyradio;92;Gdańsk;Gdańsk, ul. Wiślna 6;"18E38'27""";"54E22'34""";WGS84;H;1,00
+Pozwolenie;2018-11-16;2028-05-25;RMF FM;92,6;Elbląg;Elbląg ul. Królewiecka 217;"19E26'08""";"54E11'03""";WGS84;H;0,150
+Dec. zmieniająca;2021-07-29;2027-12-20;Program 4 - Polskie Radio 24;93,4;Gdańsk;Gdańsk ul. Wiślna 6;"18E38'25""";"54E22'43""";WGS84;H;0,100
+Pozwolenie;2019-05-17;2028-08-24;ESKA Trójmiasto;94,6;Gdańsk Wiślna;Gdańsk ul Wiślna 6;"18E38'27""";"54E22'34""";WGS84;H;1,00
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;95,2;Gdynia;Gdynia, ul. Kołłątaja 1;"18E31'37""";"54E31'15""";WGS84;H;1,00
+Pozwolenie;2023-08-10;2029-04-28;RMF MAXXX - Trójmiasto;96,4;Gdańsk Olivia Gate;Gdańsk, ul. Grunwaldzka 472;"18E34'14""";"54E24'12""";WGS84;V;1,00
+Pozwolenie;2025-05-21;2035-05-21;Program 2;97,2;Gdynia;Gdynia ul. Pucka 118;"18E28'51""";"54E33'12""";WGS84;H;2,00
+Pozwolenie;2017-12-21;2027-12-19;PR II;97,2;Gdynia;Gdynia, ul. Pucka 118;"18E28'51""";"54E33'12""";WGS84;H;2,00
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,8;Gdańsk;Gdańsk, ul. Wiślna 6/16;"18E38'27""";"54E22'34""";WGS84;V;0,50
+Pozwolenie;2024-02-23;2034-02-22;Radio Trefl 103 i 99,2 Złote Przeboje;99,2;Gdynia;Gdynia, ul. Kołłątaja 1;"18E31'30""";"54E31'14""";WGS84;V;0,50
+Dec. zmieniająca;2022-04-07;2028-08-24;Antyradio;101,1;Gdynia Oksywie;Gdynia Oksywie, ul. Bosmańska 51;"18E32'09""";"54E32'42""";WGS84;H;0,80
+Pozwolenie;2018-09-26;2028-08-24;Antyradio;101,1;Gdynia Oksywie;Gdynia, ul. Bosmańska 51;"18E32'03""";"54E32'49""";WGS84;H;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;102,3;Gdynia;Gdynia ul. Chwarznieńska 136;"18E29'52""";"54E29'58""";WGS84;V;0,200
+Pozwolenie;2024-02-23;2034-02-22;Radio Trefl 103 i 99,2 Złote Przeboje;103;Gdańsk;Gdańsk, ul. Wiślna 6;"18E38'27""";"54E22'34""";WGS84;V;2,00
+Pozwolenie;2019-09-13;2028-12-21;VOX FM;104,4;Gdańsk;Gdańsk, ul. Wiślna 6;"18E38'27""";"54E22'34""";WGS84;H;1,00
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;105,6;Gdynia;Gdynia, ul. Pucka 118;"18E28'44""";"54E33'11""";WGS84;H;1,00
+Dec. zmieniająca;2025-04-01;2028-12-21;VOX FM;105,6;Gdynia;Gdynia, ul. Pucka 118;"18E28'44""";"54E33'11""";WGS84;H;1,00
+Dec. zmieniająca;2020-10-07;2029-04-28;RMF MAXXX - Trójmiasto;106,7;Gdynia Oksywie;Gdynia Oksywie, ul. Bosmańska 51;"18E32'03""";"54E32'49""";WGS84;V;3,0
+Pozwolenie;2020-10-16;2030-10-15;RMF MAXXX Śląsk;88,1;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'57""";WGS84;V;1,00
+Pozwolenie;2020-12-18;2030-12-15;Radio Piekary;88,7;Radzionków;Radzionków, ul. Wawelska;"18E54'47""";"50E23'02""";WGS84;V;1,00
+Pozwolenie;2023-12-15;2032-02-01;Radio Regionalne;89,3;Zabrze;Zabrze, ul. Wolności 416;"18E48'51""";"50E17'58""";1942;V;0,50
+Dec. zmieniająca;2017-07-14;2027-02-02;Radio Regionalne;89,3;Zabrze;Zabrze, ul. Wolności 416;"18E48'51""";"50E17'58""";1942;V;0,50
+Pozwolenie;2022-09-26;2032-09-25;Złote Przeboje Karolina 91,2 FM;91,2;Siemianowice Śląskie;Siemianowice Śląskie, ul. Siemianowicka 60;"19E03'16""";"50E17'19""";WGS84;V;2,00
+Pozwolenie;2024-07-27;2034-07-26;Chilli ZET Katowice/Chilli ZET;93,6;Siemianowice Śląskie;Siemianowice Śląskie;"19E03'16""";"50E17'09""";WGS84;V;0,20
+Pozwolenie;2021-09-28;2031-09-27;Radio POGODA 94,5 FM;94,5;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;0,50
+Pozwolenie;2019-06-26;2029-06-25;Meloradio 95,1;95,1;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'57""";WGS84;V;1,00
+Pozwolenie;2018-02-11;2028-02-08;Program 4 - Polskie Radio 24;95,9;Katowice Siemianowice Śląskie;41-100 Siemianowice Śląskie, ul. Olimpijska 14;"19E01'14""";"50E18'15""";WGS84;H;0,100
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,4;Siemianowice Śląskie;Siemianowice Śląskie, ul. Siemianowicka 60;"19E03'16""";"50E17'19""";WGS84;V;1,00
+Pozwolenie;2026-01-22;2032-02-20;ESKA Śląsk;99,1;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;0,30
+Pozwolenie;2026-01-22;2032-02-20;ESKA Śląsk;99,1;Katowice Bytków;Siemianowice Śląskie, ul. Wróblewskiego 75;"19E00'19""";"50E17'44""";WGS84;V;0,30
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;102,8;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;5,0
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;102,8;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;5,0
+Pozwolenie;2026-02-13;2028-06-08;Radio ZET;102,8;Katowice Bytków;Katowice Bytków;"19E00'19""";"50E17'44""";WGS84;H;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;104,6;Olkusz;Olkusz ul. Szpitalna 1;"19E32'32""";"50E17'12""";WGS84;V;0,200
+Pozwolenie;2017-12-20;2027-12-20;Program 4 - Polskie Radio 24;87,6;Kielce Góra Telegraf;Kielce Góra Telegraf;"20E38'33""";"50E50'17""";WGS84;V;0,100
+Pozwolenie;2022-12-12;2032-12-11;RMF MAXXX;89,7;Końskie;Końskie, ul. Gimnazjalna;"20E23'38""";"51E11'41""";WGS84;V;0,100
+Pozwolenie;2024-10-02;2034-09-30;Radio Regionalne;90,4;Kielce;Kielce, ul. Targowa 18;"20E35'56""";"50E52'34""";WGS84;V;0,25
+Sprostowanie;2023-11-20;2032-06-04;muzo.fm;92,9;Kielce EC;Kielce, ul. Hubalczyków 30;"20E36'58""";"50E53'53""";WGS84;V;0,200
+Pozwolenie;2024-07-29;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;94,9;Kielce;Kielce, ul. Hubalczyków 30;"20E36'58""";"50E53'53""";WGS84;V;1,00
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;95,5;Kielce;Kielce Wzgórze Telegraf;"20E38'40""";"50E50'29""";WGS84;V;0,200
+Dec. zmieniająca;2024-12-31;2028-12-21;VOX FM;95,5;Kielce;Kielce Wzgórze Telegraf;"20E38'40""";"50E50'29""";WGS84;V;0,200
+Pozwolenie;2022-12-12;2032-12-11;RMF MAXXX;98;Kielce;Kielce, ul. Hubalczyków 30;"20E36'58""";"50E53'53""";WGS84;V;0,100
+Czasowe;2026-06-30;2026-12-30;Program 4 - Polskie Radio 24;98,6;Starachowice;Starachowice, ul. Martenowska 2;"21E05'38""";"51E02'55""";WGS84;V;0,100
+Pozwolenie;2025-04-11;2035-04-10;Program 4 - Polskie Radio 24;98,6;Starachowice;Starachowice, ul. Kościelna 100;"21E06'01""";"51E03'02""";WGS84;V;0,100
+Pozwolenie;2022-12-12;2032-12-11;RMF MAXXX;99,8;Pińczów;Pińczów, ul. Przemysłowa 11;"20E31'33""";"50E31'33""";WGS84;V;0,100
+Pozwolenie;2024-03-01;2032-10-11;Radio Rekord Kielce;100,8;Kielce;Kielce, ul. Hubalczyków 30;"20E36'59""";"50E53'51""";WGS84;V;5,0
+Pozwolenie;2020-12-03;2030-11-06;ESKA Starachowice;102,1;Starachowice;Starachowice;"21E04'39""";"51E03'01""";WGS84;V;0,100
+Pozwolenie;2017-12-21;2027-12-19;Program 2;102,7;Kielce Góra Telegraf;Kielce Góra Telegraf;"20E38'33""";"50E50'17""";WGS84;V;1,00
+Pozwolenie;2022-02-23;2032-02-01;ESKA Kielce;103,3;Kielce;Kielce, ul. Hubalczyków 30;"20E36'59""";"50E53'52""";WGS84;V;1,00
+Pozwolenie;2022-12-23;2032-12-22;Meloradio Kielce;103,9;Kielce;Kielce;"20E38'33""";"50E50'17""";WGS84;V;1,00
+Pozwolenie;2018-06-26;2028-02-14;WAWA Kielce;104,6;Kielce;Kielce, ul. Hubalczyków 30;"20E36'58""";"50E53'53""";WGS84;V;0,100
+Pozwolenie;2026-04-15;2032-03-22;Radio eM Kielce;107,9;Kielce;Kielce ul. Hubalczyków 30;"20E37'03""";"50E53'49""";WGS84;V;1,00
+Dec. zmieniająca;2023-11-21;2032-03-22;Radio eM Kielce;107,9;Kielce;Kielce ul. Hubalczyków 30;"20E37'03""";"50E53'49""";WGS84;V;1,00
+Pozwolenie;2025-10-13;2035-10-10;Program 4 - Polskie Radio 24;92,8;Koszalin;Koszalin Chełmska Góra;"16E13'42""";"54E12'15""";1942;H;0,30
+Pozwolenie;2021-07-28;2031-07-14;Radio PLUS Koszalin;93,3;Kołobrzeg;Kołobrzeg ul. Kołłątaja 3;"15E35'13""";"54E10'53""";WGS84;V;0,100
+Dec. zmieniająca;2019-09-16;2028-12-21;VOX FM;95,4;Koszalin;Koszalin, ul. Mieszka I;"16E09'28""";"54E11'39""";WGS84;H;0,50
+Pozwolenie;2023-11-23;2033-11-23;Radio Regionalne;97,8;Koszalin;Koszalin Góra Chełmska;"16E13'35""";"54E12'14""";WGS84;V;0,100
+Pozwolenie;2019-02-28;2029-02-19;RMF MAXXX-Pomorze;99,7;Koszalin Góra Chełmska;Koszalin Chełmska Góra;"16E13'42""";"54E12'15""";1942;V;1,00
+Pozwolenie;2019-07-18;2028-08-24;Antyradio;106,9;Koszalin Góra Chełmska;Koszalin Góra Chełmska;"16E13'35""";"54E12'14""";WGS84;H;0,100
+Pozwolenie;2018-09-26;2028-08-24;Antyradio;106,9;Koszalin Góra Chełmska;Koszalin Góra Chełmska;"16E13'35""";"54E12'14""";WGS84;H;0,100
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;87,8;Kraków;Kraków, al. Waszyngtona 1;"19E53'49""";"50E03'31""";WGS84;V;1,00
+Pozwolenie;2019-09-09;2028-06-22;Radio Maryja;90,6;Kraków;Kraków;"20E05'33""";"50E04'59""";WGS84;V;5,0
+Pozwolenie;2024-09-15;2032-01-24;Złote Przeboje Wanda 92,5 FM;92,5;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Dec. zmieniająca;2022-09-29;2032-01-24;Złote Przeboje Wanda 92,5 FM;92,5;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Pozwolenie;2021-12-24;2030-11-28;Chilli Zet;93,7;Kraków;Kraków, Al. Pokoju 1;"19E57'38""";"50E03'26""";WGS84;V;1,60
+Pozwolenie;2023-10-20;2031-08-29;ESKA Kraków;97,7;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Dec. zmieniająca;2022-09-26;2031-08-29;ESKA Kraków;97,7;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Pozwolenie;2023-09-03;2033-04-17;Famka;100,5;Kraków;Kraków, Al. Pokoju 1;"19E57'38""";"50E03'26""";WGS84;V;1,00
+Pozwolenie;2021-12-23;2028-08-24;Antyradio;101;Kraków Krzemionki;Kraków Krzemionki;"19E56'46""";"50E02'20""";WGS84;V;1,00
+Pozwolenie;2024-09-17;2032-01-24;Radio Pogoda 102,4 FM;102,4;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Dec. zmieniająca;2022-09-29;2032-01-24;Radio Pogoda 102,4 FM;102,4;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,00
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;102,9;Kraków Krzemionki;Kraków, ul. Krzemionki 29;"19E56'46""";"50E02'20""";WGS84;V;3,0
+Pozwolenie;2023-09-21;2032-06-04;muzo.fm;104,9;Kraków ;Kraków, Al. Pokoju 1;"19E57'38""";"50E03'26""";WGS84;V;1,26
+Dec. zmieniająca;2022-09-26;2028-12-21;VOX FM;107;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,58
+Pozwolenie;2019-10-10;2028-12-21;VOX FM;107;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,58
+Pozwolenie;2019-05-21;2028-12-21;VOX FM;107;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;1,58
+Pozwolenie;2026-05-08;2036-05-07;Radio Lokalne;89,9;Lublin WCT ul. Chodźki;Lublin, ul. Chodźki 10;"22E33'38""";"51E15'52""";WGS84;V;0,50
+Pozwolenie;2026-05-08;2036-05-07;Radio Lokalne;89,9;Lublin;Lublin, ul. Raabego 2a;"22E32'41""";"51E14'38""";WGS84;V;1,00
+Pozwolenie;2025-06-02;2035-06-02;Program 2;91,8;Lublin Wrotków;Lublin ul Inżynierska 4;"22E33'28""";"51E12'57""";WGS84;V;0,200
+Pozwolenie;2024-07-29;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;93,8;Lublin;Lublin, ul. Mełgiewska 7-9;"22E36'01""";"51E14'30""";WGS84;V;0,50
+Pozwolenie;2021-08-18;2031-08-17;Złote Przeboje Puls 95,6 FM;95,6;Lublin EC Megatem;Lublin, ul. Mełgiewska 7-9;"22E36'01""";"51E14'30""";WGS84;V;1,00
+Pozwolenie;2021-12-02;2031-08-31;Akademickie Radio Centrum;98,2;Lublin;Lublin, Pl. M. Curie-Skłodowskiej 5;"22E32'16""";"51E14'43""";WGS84;V;0,100
+Pozwolenie;2025-06-02;2035-06-02;Program 4 - Polskie Radio 24;99;Lublin Wrotków;Lublin, ul. Inżynierska 4;"22E33'28""";"51E12'57""";WGS84;V;0,200
+Pozwolenie;2020-05-22;2030-05-22;Program 4 - Polskie Radio 24;100,2;Chełm;Chełm Kumowa Dolina;"23E25'14""";"51E08'49""";WGS84;V;1,00
+Pozwolenie;2026-05-08;2036-05-04;Radio Regionalne;100,9;Chełm;Chełm Kumowa Dolina;"23E25'14""";"51E08'49""";WGS84;V;0,25
+Pozwolenie;2019-11-23;2029-11-22;ESKA Lublin;103,6;Lublin;Lublin, ul. Inżynierska 4;"22E33'28""";"51E12'56""";WGS84;V;1,00
+Pozwolenie;2023-12-20;2033-12-19;BON TON Radio;104,9;Chełm Kumowa Dolina;Chełm Kumowa Dolina, ul. Wojsławicka 7;"23E25'06""";"51E08'48""";WGS84;V;1,00
+Pozwolenie;2019-10-31;2028-12-21;VOX FM;106,1;Lublin;Lublin, ul. Inżynierska 4;"22E33'28""";"51E12'56""";WGS84;V;2,0
+Pozwolenie;2023-11-28;2033-11-17;"Studenckie Radio ""ŻAK"" Politechniki Łódzkiej";88,8;Łódź;Łódź, Al. Politechniki 9;"19E26'56""";"51E44'46""";WGS84;V;1,00
+Pozwolenie;2022-11-18;2032-11-17;ESKA Bełchatów;89,4;Bełchatów;Bełchatów, ul. Czapliniecka 4b/307;"19E22'23""";"51E21'59""";WGS84;V;0,100
+Pozwolenie;2023-02-06;2032-12-28;Radio Parada;96;Łódź;Łódź, Al. Piłsudskiego 141;"19E30'12""";"51E45'37""";WGS84;V;6,0
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,4;Łódź;Łódź, ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;V;0,50
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;97,9;Łódź;Łódź,  Al. Piłsudskiego 12;"19E27'29""";"51E45'40""";WGS84;V;0,50
+Pozwolenie;2023-06-30;2028-12-21;VOX FM;97,9;Łódź;Łódź,  Al. Piłsudskiego 12;"19E27'29""";"51E45'40""";WGS84;V;0,50
+Pozwolenie;2021-12-02;2031-08-31;RADIO NIEPOKALANÓW;98,6;Łódź;Łodź ul. Andrzejewskiej 5;"19E32'16""";"51E44'44""";WGS84;H;2,00
+Pozwolenie;2020-09-12;2030-09-11;WAWA Łódź;99,8;Łódź;Łódź, al. Piłsudskiego 12;"19E27'29""";"51E45'40""";WGS84;V;0,60
+Pozwolenie;2025-01-27;2030-09-11;WAWA Łódź;99,8;Łódź;Łódź, al. Piłsudskiego 12;"19E27'29""";"51E45'40""";WGS84;V;0,60
+Pozwolenie;2019-06-28;2029-06-27;Radio SUD;101,7;Kępno;Kępno, ul. Grabowska 7;"18E00'23""";"51E17'03""";WGS84;V;1,00
+Dec. zmieniająca;2023-04-29;2029-06-27;Radio SUD;101,7;Kępno;Kępno, ul. Grabowska 7;"18E00'12""";"51E17'51""";WGS84;V;1,00
+Pozwolenie;2019-01-25;2029-01-24;Meloradio 104,5;104,5;Łódź;Łódź, ul. Traugutta 25;"19E27'53""";"51E45'59""";WGS84;V;1,00
+Pozwolenie;2023-03-20;2029-05-14;RMF Classic;105;Łódź;Łódź, ul. Piotrkowska 182;"19E27'36""";"51E45'26""";WGS84;V;0,200
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;105;Łódź;Łódź, ul. Piotrkowska 182;"19E27'36""";"51E45'26""";WGS84;V;0,200
+Pozwolenie;2022-07-03;2030-02-01;Radio Plus Olsztyn;88,1;Olsztyn;Olsztyn, ul. Budowlana 2;"20E32'00""";"53E46'58""";WGS84;V;1,00
+Pozwolenie;2020-02-07;2030-02-01;Radio Plus Olsztyn;88,1;Olsztyn Pieczewo;Olsztyn Pieczewo ul. Masztowa 1;"20E31'07""";"53E45'12""";WGS84;V;0,50
+Pozwolenie;2023-12-04;2033-11-28;Meloradio Mazury;89,4;Olsztynek;Olsztynek, ul. Mierkowska 2;"20E17'37""";"53E34'54""";WGS84;V;0,63
+Pozwolenie;2022-02-03;2032-02-01;ESKA Olsztyn;89,9;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;0,50
+Pozwolenie;2022-02-01;2031-08-31;Meloradio 90,5;90,5;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;0,40
+Pozwolenie;2021-09-01;2031-08-31;Meloradio 90,5;90,5;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;0,40
+Pozwolenie;2019-07-23;2028-08-24;Antyradio;91,9;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;0,50
+Pozwolenie;2018-09-28;2028-08-24;Antyradio;91,9;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'07""";"53E45'12""";WGS84;V;0,50
+Pozwolenie;2022-11-29;2028-12-21;VOX FM;94,7;Olsztyn;Olsztyn, ul. Towarowa 19c;"20E32'00""";"53E46'58""";WGS84;V;0,50
+Pozwolenie;2019-05-21;2028-12-21;VOX FM;94,7;Olsztyn Pieczewo;Olsztyn Pieczewo;"20E31'14""";"53E45'13""";1942;V;0,50
+Pozwolenie;2022-11-02;2030-12-27;Radio UWM FM;95,9;Olsztyn;Olsztyn, ul. Żołnierska 14 b;"20E29'11""";"53E46'15""";WGS84;V;1,00
+Pozwolenie;2023-12-04;2033-11-28;Meloradio Mazury;96,4;Morąg;Morąg, ul. Dąbrowskiego 11;"19E55'24""";"53E54'50""";WGS84;V;0,35
+Pozwolenie;2018-01-18;2028-01-16;Program 4 - Polskie Radio 24;97,9;Olsztyn Pieczewo;10-664 Olsztyn ul. Masztowa 1;"20E31'05""";"53E45'11""";WGS84;H;0,100
+Pozwolenie;2019-11-12;2028-06-22;Radio Maryja;99,8;Przasnysz;Przasnysz ul. Szosa Ciechanowska 26;"20E51'43""";"53E00'23""";WGS84;V;0,32
+Pozwolenie;2022-01-25;2029-05-14;RMF Classic;100,9;Olsztyn Pieczewo;Olsztyn, ul. Masztowa 1;"20E31'07""";"53E45'12""";WGS84;V;0,100
+Pozwolenie;2023-12-04;2033-11-28;Meloradio Mazury;101,5;Morliny ;Morliny 15 dz. 10/53;"19E55'04""";"53E40'57""";WGS84;V;0,40
+Pozwolenie;2026-11-08;2036-07-12;WaMa;102,2;Olsztyn;Olsztyn, ul. Budowlana 2;"20E32'00""";"53E46'58""";WGS84;V;0,60
+Pozwolenie;2022-01-24;2031-08-31;Meloradio 104,9;104,9;Mrągowo;Mrągowo, ul. Spacerowa 2;"21E17'46""";"53E51'53""";WGS84;V;1,50
+Pozwolenie;2019-04-25;2029-04-22;ESKA Opole;90,8;Opole;Opole, ul. Harcerska 15;"17E54'56""";"50E41'06""";WGS84;V;0,100
+Pozwolenie;2025-04-08;2029-04-22;ESKA Opole;90,8;Opole;Opole, ul. Harcerska 15;"17E54'56""";"50E41'06""";WGS84;V;0,100
+Pozwolenie;2025-08-27;2032-09-20;Złote Przeboje O'Le 92,8 FM;92,8;Opole;Opole, ul. Wschodnia 23;"17E58'42""";"50E39'45""";WGS84;V;1,00
+Pozwolenie;2025-08-27;2032-09-20;Złote Przeboje O'Le 92,8 FM;92,8;Opole;Opole, ul. Wschodnia 23;"17E58'42""";"50E39'45""";WGS84;V;1,00
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;96,9;Opole;Opole, ul. Wschodnia 23;"17E58'42""";"50E39'45""";WGS84;V;0,100
+Pozwolenie;2019-02-22;2028-06-08;Radio ZET;97,7;Kędzierzyn-Koźle;Kędzierzyn-Koźle ul. Energetyków;"18E17'25""";"50E21'22""";WGS84;V;0,100
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;97,7;Kędzierzyn-Koźle;Kędzierzyn-Koźle ul. Energetyków;"18E17'25""";"50E21'22""";WGS84;V;0,100
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;99,5;Kluczbork;Kluczbork, ul. Młyńska 8;"18E11'49""";"50E58'23""";WGS84;H;1,00
+Pozwolenie;2025-02-21;2035-02-20;Program 1;101,8;Kędzierzyn Koźle;Kędzierzyn Koźle ul. Piramowicza;"18E08'39""";"50E20'10""";WGS84;V;0,100
+Pozwolenie;2022-12-19;2032-12-18;Radio POGODA 104,1 FM;104,1;Opole;Opole, ul. Wschodnia 23;"17E58'42""";"50E39'45""";WGS84;V;0,100
+Pozwolenie;2018-02-28;2028-02-21;Program 2;89,1;Poznań Piątkowo;60-685 Poznań, ul. Szymanowskiego 17;"16E54'20""";"52E27'33""";WGS84;V;0,100
+Pozwolenie;2022-01-27;2029-07-02;Meloradio 90,6 99,4;90,6;Poznań Piątkowo;Poznań Piątkowo;"16E54'20""";"52E27'33""";WGS84;V;0,100
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;91,7;Gniezno Chojna;Gniezno Chojna;"17E17'25""";"53E00'47""";WGS84;V;2,00
+Pozwolenie;2025-07-01;2029-01-24;RMF MAXXX - Poznań;93,5;Poznań;Poznań, ul. 28 Czerwca 1956 r. nr 223/229;"16E54'50""";"52E22'48""";WGS84;V;0,50
+Pozwolenie;2025-07-01;2029-01-24;RMF MAXXX - Poznań;93,5;Poznań;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;V;0,40
+Pozwolenie;2025-06-30;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,7;Poznań;Poznań, ul. 28 Czerwca 1956 r. nr 223/229;"16E54'50""";"52E22'48""";WGS84;V;0,50
+Pozwolenie;2025-06-30;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,7;Poznań;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;V;0,100
+Pozwolenie;2026-06-18;2032-07-08;Radio Afera;98,6;Poznań;Poznań, ul. Św. Rocha 11 A;"16E57'01""";"52E23'51""";WGS84;V;0,100
+Pozwolenie;2026-06-18;2032-07-08;Radio Afera;98,6;Poznań;Poznań, ul. Św. Rocha 11 A;"16E57'01""";"52E23'51""";WGS84;V;0,100
+Pozwolenie;2018-02-28;2028-02-21;Program 4 - Polskie Radio 24;100,2;Poznań Piątkowo;60-685 Poznań, ul. Szymanowksiego 17;"16E54'20""";"52E27'33""";WGS84;V;0,100
+Pozwolenie;2026-06-15;2028-08-24;Antyradio;101,6;Poznań Piątkowo;Poznań Piątkowo;"16E54'20""";"52E27'33""";WGS84;V;1,00
+Pozwolenie;2026-06-15;2028-08-24;Antyradio;101,6;Poznań AE;Poznań AE;"16E55'18""";"52E24'17""";WGS84;V;1,00
+Pozwolenie;2018-09-28;2028-08-24;Antyradio;101,6;Poznań Piątkowo;Poznań Piątkowo, ul. Szymanowskiego 17;"16E54'20""";"52E27'33""";WGS84;V;1,00
+Pozwolenie;2025-06-27;2032-09-25;Radio POGODA 103,4 FM;103,4;Poznań;Poznań;"16E54'50""";"52E22'48""";WGS84;V;0,50
+Pozwolenie;2025-06-27;2032-09-25;Radio POGODA 103,4 FM;103,4;Poznań;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;V;0,200
+Pozwolenie;2026-02-13;2028-06-08;RADIO ZET;104,7;Poznań ;Poznań, ul. Powstańców Wielkopolskich 16;"16E55'18""";"52E24'17""";WGS84;V;0,29
+Pozwolenie;2019-03-14;2028-06-08;Radio ZET;104,7;Poznań Piątkowo;Poznań Piątkowo;"16E54'20""";"52E27'33""";WGS84;V;0,100
+Pozwolenie;2026-02-13;2028-06-08;RADIO ZET;104,7;Poznań Piątkowo;Poznań Piątkowo;"16E54'20""";"52E27'33""";WGS84;V;0,100
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;104,7;Poznań Piątkowo;Poznań Piątkowo;"16E54'20""";"52E27'33""";WGS84;V;0,100
+Dec. zmieniająca;2024-05-14;2031-12-01;Akademickie Radio Centrum;89;Rzeszów;Rzeszów;"21E58'54""";"50E01'11""";WGS84;H;0,100
+Pozwolenie;2019-06-07;2028-06-08;Radio ZET;89,9;Rzeszów Baranówka;Rzeszów Baranówka;"21E59'09""";"50E03'01""";WGS84;V;0,100
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;89,9;Rzeszów Baranówka;Rzeszów Baranówka;"21E59'09""";"50E03'01""";WGS84;V;0,100
+Pozwolenie;2020-10-18;2030-10-17;Złote Przeboje RES 95,7 FM;95,7;Malawa;Malawa, Wzgórze Magdalenka;"22E07'41""";"50E00'41""";WGS84;V;1,00
+Pozwolenie;2019-07-08;2028-08-24;Antyradio;96,4;Rzeszów Baranówka;Rzeszów Baranówka, ul. Broniewskiego 1;"21E59'09""";"50E03'01""";WGS84;V;0,100
+Pozwolenie;2018-09-28;2028-08-24;Antyradio;96,4;Rzeszów Baranówka;Rzeszów Baranówka, ul. Broniewskiego 1;"21E59'09""";"50E03'01""";WGS84;V;0,100
+Pozwolenie;2019-05-21;2028-12-21;VOX FM;97,1;Rzeszów Baranówka;Rzeszów Baranówka;"21E59'09""";"50E03'01""";WGS84;H;0,100
+Pozwolenie;2021-03-05;2031-02-15;WAWA Rzeszów;98,4;Tyczyn;Tyczyn;"22E02'34""";"49E59'12""";WGS84;V;0,50
+Pozwolenie;2025-01-27;2031-02-15;WAWA Rzeszów;98,4;Tyczyn;Tyczyn;"22E02'34""";"49E59'12""";WGS84;V;0,50
+Pozwolenie;2021-01-25;2030-12-19;ESKA Rzeszów;99,4;Rzeszów;Rzeszów, ul. Armii Krajowej 80;"22E01'56""";"50E01'44""";WGS84;V;0,100
+Pozwolenie;2024-12-31;2030-12-19;ESKA Rzeszów;99,4;Rzeszów;Rzeszów, ul. Armii Krajowej 80;"22E01'56""";"50E01'44""";WGS84;V;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,9;Rzeszów Wzgórze Magdalenka;Rzeszów Wzgórze Magdalenka;"22E07'41""";"50E00'43""";WGS84;V;0,50
+Pozwolenie;2020-05-13;2030-05-13;Radio Regionalne;106,7;Malawa k.Rzeszowa;Malawa k.Rzeszowa, Góra Magdalenka;"22E07'48""";"50E00'46""";WGS84;V;2,00
+Pozwolenie;2022-03-22;2032-01-26;SuperNova Szczecin;93,2;Szczecin Warszewo;Szczecin, ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;2,00
+Pozwolenie;2024-11-19;2028-12-21;VOX FM;95,7;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;H;1,00
+Pozwolenie;2019-05-24;2028-12-21;VOX FM;95,7;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;H;1,00
+Pozwolenie;2019-01-21;2029-01-18;Program 2;96,3;Szczecin Warszewo;71-785 Szczecin, ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2025-09-09;2031-12-01;ESKA Szczecin;96,9;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2021-12-02;2031-12-01;ESKA Szczecin;96,9;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2023-12-23;2033-12-22;Twoje Radio;97,4;Myślibórz;Myślibórz, ul. Lipowa 13;"14E52'27""";"52E55'35""";WGS84;V;0,20
+Dec. zmieniająca;2024-02-26;2029-05-14;RMF Classic;98;Szczecin;Szczecin, Pl. Rodła 8;"14E33'20""";"53E26'00""";WGS84;V;0,100
+Dec. zmieniająca;2024-02-21;2029-05-20;RMF MAXXX Szczecin;98,4;Szczecin Plac Rodła;Szczecin, Pl. Rodła 8;"14E33'20""";"53E26'00""";WGS84;V;0,30
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;99,3;Szczecin Warszewo;Szczecin, ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;101,6;Szczecin Warszewo;Szczecin Warszewo;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Dec. zmieniająca;2022-03-11;2031-03-28;Radio Złote Przeboje w Wolinie;105,6;Międzyzdroje;Międzyzdroje Woliński Park Narodowy Wzgórze Grzywacz;"14E30'02""";"53E57'08""";WGS84;V;1,00
+Pozwolenie;2023-10-06;2031-08-17;Meloradio Toruń;92,8;Toruń;Toruń, ul. Ceramiczna 6;"18E41'41""";"53E02'37""";WGS84;V;1,13
+Pozwolenie;2019-07-08;2028-06-22;Radio Maryja;89;WARSZAWA;Warszawa, Al. Jerozolimskie 65/79;"21E00'17""";"52E13'40""";WGS84;V;5,0
+Pozwolenie;2025-12-11;2030-06-30;Eska2 Warszawa;89,8;Warszawa;Warszawa, Aleje Jerozolimskie 65/79;"21E00'17""";"52E13'40""";WGS84;V;0,100
+Pozwolenie;2020-07-22;2030-06-30;Radio WAWA;89,8;Warszawa Rondo ONZ;Warszawa Rondo ONZ 1;"20E59'58""";"52E13'58""";WGS84;V;1,00
+Pozwolenie;2025-05-19;2035-05-19;Program 4 - Polskie Radio 24;92;Warszawa Varso Tower;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,20
+Pozwolenie;2025-05-14;2029-07-17;Eska ROCK Warszawa;93,3;Warszawa Varso;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;2,00
+Pozwolenie;2019-09-23;2029-07-17;ESKA Rock;93,3;Warszawa Rondo ONZ;Warszawa Rondo ONZ 1;"20E59'58""";"52E13'58""";WGS84;V;2,00
+Pozwolenie;2022-02-03;2029-06-04;Meloradio Warszawa;94;Warszawa PKiN;Warszawa PKiN, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;1,00
+Pozwolenie;2019-06-05;2029-06-04;Meloradio Warszawa;94;Warszawa PKiN;Warszawa PKiN, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;1,00
+Pozwolenie;2019-06-12;2029-03-18;RMF MAXXX - Warszawa;95,8;Warszawa PKiN;Warszawa PKiN;"21E00'22""";"52E13'54""";WGS84;V;1,00
+Pozwolenie;2022-08-17;2032-02-16;Akademickie Radio Kampus;97,1;Warszawa Rondo ONZ;Warszawa, Rondo ONZ 1;"20E59'50""";"52E13'57""";WGS84;V;0,25
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,7;Warszawa PKIN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;0,35
+Pozwolenie;2026-11-23;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,7;Warszawa Varso;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,35
+Pozwolenie;2026-11-23;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;97,7;Warszawa PKiN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;0,35
+Pozwolenie;2022-01-24;2031-07-23;Radio Jutrzenka;99,5;Warszawa;Warszawa, ul. Dereniowa 4/32;"21E03'12""";"52E08'53""";WGS84;H;0,100
+Pozwolenie;2022-05-16;2031-12-01;Kolor 103 FM;103;Warszawa PKiN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;3,0
+Uchylenie;2026-11-23;2026-11-23;Rock Radio 103,7 FM;103,7;Warszawa PKiN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;0,30
+Pozwolenie;2026-11-23;2033-11-28;radio kiss fm Warszawa;103,7;Warszawa Varso;Warszawa Varso, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,30
+Pozwolenie;2025-12-15;2028-12-21;VOX FM;104,4;Warszawa ;Warszawa, Al. Jerozolimskie 65/79;"21E00'17""";"52E13'40""";WGS84;V;0,100
+Pozwolenie;2025-12-15;2028-12-21;VOX FM;104,4;Warszawa Varso;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,90
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;104,4;Warszawa Rondo ONZ;Warszawa Rondo ONZ 1;"20E59'58""";"52E13'58""";WGS84;V;0,90
+Pozwolenie;2023-03-31;2031-07-14;RADIO WARSZAWA;106,2;Warszawa;Warszawa Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;1,00
+Pozwolenie;2022-01-25;2032-01-24;Złote Przeboje Kolor 90,4 FM;90,4;Wrocław;Wrocław, ul. Łowiecka;"17E01'29""";"51E07'25""";WGS84;V;3,0
+Pozwolenie;2026-09-27;2036-09-26;Akademickie Radio LUZ;91,6;Wrocław;Wrocław, ul. Janiszewskiego 9;"17E03'32""";"51E06'33""";WGS84;V;0,30
+Pozwolenie;2022-05-10;2032-02-10;Radio GRA Wrocław;95,1;Wrocław;Wrocław, Pl. Grunwaldzki 69;"17E04'00""";"51E06'54""";WGS84;V;0,50
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;95,8;Wrocław;Wrocław, ul. Łowiecka 24 ;"17E01'29""";"51E07'25""";WGS84;V;0,90
+Pozwolenie;2021-01-08;2027-07-18;Meloradio 97,8;97,8;Wrocław;Wrocław, ul. Powstańców Śląskich 95;"17E01'08""";"51E05'40""";WGS84;V;1,34
+Pozwolenie;2017-07-19;2027-07-18;Radio ZET Gold 97,8;97,8;Wrocław;Wrocław, ul. Św. Elżbiety 1;"17E01'55""";"51E06'43""";1942;V;0,50
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;99,2;Wrocław;Wrocław, ul. Grunwaldzka 69;"17E04'00""";"51E06'54""";WGS84;V;0,50
+Pozwolenie;2019-05-09;2028-12-21;VOX FM;101,5;Wrocław;Wrocław, ul. Łowiecka;"17E01'29""";"51E07'25""";WGS84;V;2,0
+Pozwolenie;2025-10-24;2035-10-23;Eska2 Wrocław;105,5;Wrocław;Wrocław, ul. Fabryczna 12;"16E58'51""";"51E06'27""";WGS84;V;3,0
+Pozwolenie;2025-10-24;2035-10-23;Eska2 Wrocław;105,5;Wrocław;Wrocław, ul. Łowiecka;"17E01'29""";"51E07'25""";WGS84;V;3,0
+Pozwolenie;2019-11-29;2028-08-28;Antyradio;106,9;Wrocław;Wrocław, ul. Grunwaldzka 69;"17E04'00""";"51E06'54""";WGS84;V;1,85
+Pozwolenie;2018-08-25;2028-08-28;Antyradio;106,9;Wrocław;Wrocław, ul. Grunwaldzka 69;"17E04'00""";"51E06'54""";WGS84;V;1,85
+Pozwolenie;2019-06-25;2029-05-14;RMF Classic;89;Zielona Góra ul. Ptasia;Zielona Góra, ul. Ptasia;"15E29'35""";"51E55'36""";WGS84;V;0,40
+Pozwolenie;2018-08-25;2028-08-24;Antyradio;92,9;Zielona Góra Wilkanowo;Zielona Góra Wilkanowo, Góra Wilkanowska;"15E27'41""";"51E54'50""";WGS84;V;0,100
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;95,3;Zielona Góra;Zielona Góra Góra Wilkanowska;"15E27'41""";"51E54'50""";WGS84;V;0,20
+Pozwolenie;2024-12-31;2028-12-21;VOX FM;95,3;Zielona Góra;Zielona Góra Góra Wilkanowska;"15E27'41""";"51E54'50""";WGS84;V;0,20
+Pozwolenie;2023-10-26;2033-09-30;Akademickie Radio INDEX;96;Zielona Góra;Zielona Góra, ul. Lubuska 2;"15E31'36""";"51E56'10""";WGS84;V;1,00
+Pozwolenie;2024-07-27;2034-07-26;TWOJE RADIO ZŁOTE PRZEBOJE;98,1;Wilkanowo k. Zielonej Góry;Wilkanowo k. Zielonej Góry;"15E27'41""";"51E54'50""";WGS84;V;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;98,7;Wolsztyn;Wolsztyn ul. Fabryczna 16;"16E06'58""";"52E06'10""";WGS84;V;0,200
+Pozwolenie;2019-01-25;2028-12-01;RMF MAXXX - Lubuskie;101,7;Zielona Góra;Zielona Góra ul. Ptasia 34;"15E29'35""";"51E55'36""";WGS84;V;0,80
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;107;Zielona Góra Wilkanów;Zielona Góra Wilkanów;"15E27'33""";"51E54'54""";WGS84;V;0,100
+Pozwolenie;2021-09-20;2031-08-31;Meloradio 87,9;87,9;Szyndzielnia;Bielsko-Biała Góra Szyndzielnia;"19E00'05""";"49E45'35""";WGS84;V;0,100
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;89,2;Bielsko-Biała g. Klimczok;Bielsko-Biała g. Klimczok;"18E59'38""";"49E44'21""";WGS84;H;0,100
+Pozwolenie;2018-04-12;2028-04-10;Program 2;104,5;Bielsko-Biała;Bielsko-Biała, ul. Armii Krajowej 220;"19E01'34""";"49E47'02""";WGS84;H;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;98,7;Brzesko;Brzesko ul. Przemyslowa 1;"20E37'35""";"49E58'24""";WGS84;V;0,200
+Pozwolenie;2019-09-09;2028-06-22;Radio Maryja;98,7;Brzesko;Brzesko ul. Przemysłowa 1;"20E37'35""";"49E58'24""";WGS84;V;0,50
+Pozwolenie;2019-02-11;2029-02-11;Program 1;99,6;Grudziądz;Grudziądz ul. Kalinkowa 72;"18E44'23""";"53E28'32""";WGS84;H;0,180
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;102,5;Jastrzębie-Zdrój;Jastrzębie-Zdrój ul. Rybnicka 6;"18E37'33""";"49E57'51""";WGS84;H;0,50
+Pozwolenie;2019-02-28;2029-02-19;RMF MAXXX - Pomorze;103,9;Darłowo;Darłowo, ul. Wojska Polskiego;"16E24'43""";"54E24'39""";WGS84;V;0,100
+Pozwolenie;2017-10-11;2027-04-19;Radio ZET Gold 96,4;96,4;Dzierżoniów;Dzierżoniów ul. Pocztowa 5;"16E38'54""";"50E43'40""";WGS84;V;0,150
+Pozwolenie;2021-10-13;2031-10-12;Program 4 - Polskie Radio 24;101,2;Elbląg Jagodnik;Elbląg Jagodnik;"19E29'41""";"54E12'28""";WGS84;H;0,25
+Pozwolenie;2018-12-12;2028-06-08;Radio ZET;99,6;Gorzów Wielkopolski;Gorzów Wielkopolski ul. Podmiejska;"15E16'34""";"52E44'15""";WGS84;H;0,200
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;99,6;Gorzów Wielkopolski ul. Podmiejska;Gorzów Wielkopolski ul. Podmiejska;"15E16'34""";"52E44'15""";WGS84;H;0,200
+Pozwolenie;2024-06-18;2034-06-18;Program 2;99,1;Męcina G. Wysokie;Męcina;"20E33'56""";"49E39'11""";WGS84;H;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;99,8;Grójec;Grójec ul. Worowska 1;"20E51'46""";"51E52'06""";WGS84;H;0,100
+Pozwolenie;2024-01-10;2034-01-09;ESKA Grudziądz;90,6;Grudziądz;Grudziądz, ul. Kalinkowa 72;"18E44'23""";"53E28'32""";WGS84;V;0,100
+Pozwolenie;2021-09-21;2031-08-31;Meloradio 90,2;90,2;Iława;Iława, ul. Lubawska 3;"19E34'45""";"53E35'01""";WGS84;V;0,50
+Pozwolenie;2019-07-08;2028-08-24;Antyradio;98,4;Zielona Góra Jemiołów;Zielona Góra Jemiołów;"15E16'34""";"52E20'49""";WGS84;H;0,40
+Pozwolenie;2018-09-28;2028-09-24;Antyradio;98,4;Zielona Góra Jemiołów;Zielona Góra Jemiołów;"15E16'34""";"52E20'49""";WGS84;H;0,40
+Pozwolenie;2020-04-28;2028-06-08;Radio ZET;98,6;Nysa ul. Szopena;Nysa;"17E19'42""";"50E28'28""";WGS84;H;1,00
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;98,6;Nysa;Nysa;"17E19'42""";"50E28'28""";WGS84;H;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;98;Kraśnik ul. Lubelska;Kraśnik ul. Lubelska 91;"22E14'36""";"50E55'41""";WGS84;V;0,200
+Pozwolenie;2023-01-31;2028-06-22;Radio Maryja;98;Kraśnik;Kraśnik Kolonia Czubówka dz. 1062/6;"22E12'11""";"50E58'39""";WGS84;V;0,200
+Pozwolenie;2021-07-15;2031-02-06;RMF MAXXX - Krosno;97,6;Czarnorzeki;Czarnorzeki;"21E48'49""";"49E45'22""";WGS84;V;0,100
+Pozwolenie;2023-12-20;2031-08-31;RDN Nowy Sącz;88,3;Krynica g. Jaworzyna;Krynica Góra Jaworzyna;"20E53'43""";"49E25'01""";WGS84;H;0,50
+Pozwolenie;2021-10-14;2031-08-31;RDN Nowy Sącz;88,3;Krynica g. Jaworzyna;Krynica Góra Jaworzyna;"20E53'43""";"49E25'01""";WGS84;H;0,50
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;96,1;Legnica ul. Piastowska;Legnica;"16E09'18""";"51E12'26""";WGS84;H;1,00
+Pozwolenie;2022-09-21;2032-08-07;Radio ELKA;98,5;Leszno;Leszno, ul. Spółdzielcza 12;"16E33'48""";"51E51'40""";WGS84;V;1,00
+Pozwolenie;2024-07-29;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;87,9;Gorzów Wielkopolski;Gorzów Wielkopolski, ul. Niemcewicza 5;"15E12'23""";"52E44'12""";WGS84;V;0,80
+Dec. zmieniająca;2021-12-03;2028-06-22;Radio Maryja;95,2;Lubań Stóg Izerski;Lubań Stóg Izerski;"15E18'13""";"50E53'27""";WGS84;V;2,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;89,8;Mielec;Mielec ul. Solskiego 1;"21E26'08""";"50E17'58""";WGS84;H;1,00
+Pozwolenie;2025-02-22;2035-02-22;Radio Regionalne;96,4;Mielec;Mielec, ul. Solskiego 1;"21E26'12""";"50E17'50""";WGS84;H;1,00
+Pozwolenie;2020-01-27;2028-06-22;Radio Maryja;88,4;Mrągowo;Mrągowo Młynowo;"21E20'17""";"53E53'17""";WGS84;H;0,200
+Pozwolenie;2023-04-14;2032-04-16;Złote Przeboje Echo;91,3;Krynica g. Jaworzyna;Jaworzyna Krynicka;"20E53'42""";"49E25'02""";WGS84;V;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,4;Nysa;Nysa;"17E20'27""";"50E28'43""";WGS84;H;1,00
+Pozwolenie;2019-01-25;2029-01-24;Radio Opatów;93,7;Opatów;Opatów, ul. Leszka Czarnego 64;"21E24'38""";"50E47'48""";WGS84;V;0,25
+Dec. zmieniająca;2026-05-18;2031-10-06;ESKA Południe;94,9;Oświęcim;Oświęcim, ul. Chemików 1;"19E16'27""";"50E02'22""";WGS84;V;1,00
+Pozwolenie;2021-12-22;2031-10-06;Radio CCM;94,9;Oświęcim;Oświęcim, ul. Chemików 1;"19E16'27""";"50E02'22""";WGS84;V;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100,4;Piła;Piła ul. Złota 1;"16E43'26""";"53E09'36""";WGS84;V;0,30
+Pozwolenie;2022-04-22;2029-03-19;RMF MAXXX - Kraków;96,7;Kraków ul. Malczewskiego;Kraków, ul. Malczewskiego 45;"19E54'25""";"50E03'01""";WGS84;V;2,00
+Pozwolenie;2021-08-25;2031-08-24;EXPRESS FM;92,3;Łaziska Górne;Łaziska Górne, ul. Wyzwolenia 30;"18E50'40""";"50E08'04""";WGS84;V;1,00
+Pozwolenie;2019-10-31;2028-12-21;VOX FM;91,3;Siedlce;Siedlce, ul. Terespolska 12;"22E18'38""";"52E09'21""";WGS84;V;0,40
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;91,3;Siedlce;Siedlce, ul. Starzyńskiego 7;"22E18'19""";"52E09'39""";WGS84;H;0,100
+Pozwolenie;2024-06-07;2034-06-07;Radio Lokalne;95,6;Gorzów Wielkopolski;Gorzów Wielkopolski ul. Energetyków 6;"15E16'18""";"52E45'00""";WGS84;V;1,00
+Pozwolenie;2023-12-28;2033-12-28;Radio Regionalne;102;Słupsk Bierkowo;Bierkowo, gmina Słupsk;"16E56'30""";"54E29'07""";WGS84;H;1,00
+Dec. zmieniająca;2019-03-05;2028-01-09;Program 1;98,3;Stalowa Wola;Stalowa Wola, ul. Okulickiego 1B;"22E03'29""";"50E34'04""";WGS84;H;0,100
+Pozwolenie;2023-01-25;2032-10-11;Radio Rekord Kielce;100,9;Ostrowiec Świętokrzyski;Ostrowiec Świętokrzyski, ul. Samsonowicza 2;"21E26'45""";"50E56'52""";WGS84;H;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;87,6;Starogard Gdański Jabłowo;Starogard Gdański Jabłowo;"18E34'48""";"53E55'18""";WGS84;V;0,30
+Pozwolenie;2019-07-22;2029-05-16;Radio 5;91,2;Suwałki;Suwałki, ul .Przemysłowa 6a;"22E58'02""";"54E06'16""";WGS84;V;0,50
+Pozwolenie;2022-01-09;2032-01-08;ESKA Tarnów;98,1;Lichwin Góra Wał;Lichwin Góra Wał;"20E54'37""";"49E53'03""";WGS84;V;2,00
+Pozwolenie;2020-07-28;2030-03-13;Radio Strefa FM Piotrków;98,2;Piotrków Trybunalski;Piotrków Trybunalski, ul. Rolnicza 75;"19E41'08""";"51E25'28""";WGS84;V;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;94,3;Kalwaria Zebrzydowska;Kalwaria Zebrzydowska ul. Bernardyńska 46;"19E40'13""";"49E51'36""";WGS84;V;0,200
+Pozwolenie;2022-12-19;2032-12-18;Złote Przeboje 91,8 FM;91,8;Wałbrzych Chełmiec;Wałbrzych Chełmiec;"16E12'39""";"50E46'45""";WGS84;V;0,200
+Pozwolenie;2020-03-30;2028-06-22;Radio Maryja;100,2;Giżycko Gajewo;Giżycko Gajewo, ul. Leśna 58;"21E47'09""";"54E03'19""";WGS84;V;1,00
+Dec. zmieniająca;2023-10-13;2028-08-31;Radio Ziemi Wieluńskiej;88,6;Wieluń;Wieluń, ul. Częstochowska;"18E34'28""";"51E12'57""";WGS84;V;0,50
+Pozwolenie;2020-03-02;2029-11-17;Radio Plus Podhale;107,9;Zakopane Gubałówka;Zakopane Gubałówka;"19E56'11""";"49E18'29""";WGS84;V;0,100
+Pozwolenie;2022-02-13;2032-02-13;Program 4 - Polskie Radio 24;90,6;Lubań Stóg Izerski;Lubań Stóg Izerski;"15E18'20""";"50E53'29""";WGS84;H;1,00
+Pozwolenie;2025-07-16;2027-04-30;Program 2;95,7;Polkowice Jakubów;Jakubów;"16E00'21""";"51E35'49""";WGS84;V;0,200
+Pozwolenie;2019-06-03;2029-05-14;RMF Classic;91,2;Elbląg;Elbląg, ul. Królewiecka 217;"19E26'08""";"54E11'03""";WGS84;V;0,21
+Pozwolenie;2022-04-17;2032-04-16;Złote Przeboje Echo;93,8;Szczawnica Góra Przehyba;Szczawnica Góra Przehyba;"20E33'19""";"49E28'01""";WGS84;H;0,50
+Pozwolenie;2019-12-10;2028-06-22;Radio Maryja;97;Ciechanowiec;Ciechanowiec;"22E30'37""";"52E39'59""";WGS84;H;2,00
+Pozwolenie;2024-01-12;2031-12-11;Radio Emaus;90,4;Lwówek Józefowo;Lwówek, Józefowo;"16E10'38""";"52E26'06""";WGS84;V;0,50
+Pozwolenie;2018-09-01;2028-08-31;Radio Ziemi Wieluńskiej;97,7;Niżankowice;Niżankowice;"18E47'51""";"51E09'10""";WGS84;V;0,150
+Dec. zmieniająca;2024-12-05;2032-01-08;WEEKEND FM;92,6;Sępólno Krajeńskie;Sępólno Krajeńskie, ul. Przemysłowa 5;"17E32'59""";"53E27'22""";WGS84;V;1,00
+Pozwolenie;2020-12-30;2030-12-14;ESKA Ostrów-Kalisz;101,1;Kalisz Chełmce;Kalisz Chełmce;"18E10'02""";"51E42'04""";WGS84;V;2,00
+Pozwolenie;2021-12-15;2031-07-14;RADIO i;90,9;Mońki;Mońki ul. Ks. Małynicza 1;"22E47'33""";"53E24'19""";WGS84;H;0,200
+Pozwolenie;2022-05-30;2032-01-08;WEEKEND FM;99,3;Chojnice;Chojnice, ul. Towarowa 17 a;"17E34'56""";"53E41'41""";WGS84;V;2,00
+Pozwolenie;2024-11-12;2030-01-10;RMF MAXXX Mazowsze;89,6;Ciechanów;Ciechanów;"20E36'14""";"52E51'23""";WGS84;H;0,100
+Pozwolenie;2020-01-15;2030-01-10;RMF MAXXX Mazowsze;89,6;Ciechanów;Ciechanów;"20E36'14""";"52E51'23""";WGS84;H;0,100
+Pozwolenie;2022-07-11;2032-06-05;Radio Kaszebe;90,1;Kościerzyna;Kościerzyna, ul. Sienkiewicza 15;"17E58'13""";"54E07'25""";WGS84;V;1,00
+Pozwolenie;2021-12-22;2031-10-06;Radio CCM;90,5;Cieszyn;Cieszyn, ul. Bielska 1;"18E38'25""";"49E44'32""";WGS84;V;0,100
+Dec. zmieniająca;2026-05-21;2031-10-06;ESKA Południe;90,5;Cieszyn;Cieszyn, ul. Bielska 1;"18E38'25""";"49E44'32""";WGS84;V;0,100
+Pozwolenie;2019-02-20;2029-02-19;RMF MAXXX-Pomorze;102,9;Czarnówko k. Lęborka;Czarnówko k. Lęborka;"17E42'06""";"54E34'17""";WGS84;V;1,00
+Pozwolenie;2019-12-13;2028-06-22;Radio Maryja;101,3;Łomża;Łomża ul. Wojska Polskiego 169;"22E01'56""";"53E10'14""";WGS84;V;3,0
+Pozwolenie;2019-09-06;2029-09-06;Radio Regionalne;103,4;Elbląg Jagodnik;Jagodnik;"19E29'41""";"54E12'28""";1942;V;0,50
+Dec. zmieniająca;2025-09-02;2031-09-14;Radio Rekord FM;106,2;Radom;Radom, ul. Przytycka 2;"21E06'50""";"51E24'29""";WGS84;V;1,00
+Pozwolenie;2022-07-12;2030-11-28;Chilli Zet;101,5;Warszawa WTT;Warszawa, ul. Chłodna 51;"20E58'57""";"52E14'07""";WGS84;V;0,54
+Pozwolenie;2025-12-11;2032-06-04;ESKA Rock;102;Warszawa Varso;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;1,00
+Pozwolenie;2022-06-07;2032-06-04;muzo.fm;102;Warszawa Rondo 1;Warszawa Rondo ONZ 1;"20E59'57""";"52E13'58""";WGS84;V;1,00
+Pozwolenie;2025-12-11;2032-06-04;ESKA Rock;102;Warszawa ;Warszawa, Al. Jerozolimskie 65/79;"21E00'17""";"52E13'40""";WGS84;V;0,100
+Dec. zmieniająca;2020-01-21;2028-08-24;Antyradio;106,8;Warszawa PKiN;Warszawa PKiN, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;0,40
+Pozwolenie;2018-09-28;2028-08-24;Antyradio;106,8;Warszawa PKiN;Warszawa Plac Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;0,40
+Pozwolenie;2024-09-04;2031-08-17;Radio Plus Głogów;107,3;Głogów;Głogów ;"16E00'31""";"51E35'43""";WGS84;V;0,200
+Pozwolenie;2022-02-19;2031-08-17;Radio Plus Głogów;107,3;Głogów;Głogów Jakubów, działka 125/7, wieża radia Maryja;"16E00'31""";"51E35'43""";WGS84;V;0,200
+Pozwolenie;2020-12-14;2028-07-30;Program 2;95;Konin;Konin, Al. 1 Maja 13;"18E15'00""";"52E13'42""";WGS84;V;1,00
+Pozwolenie;2022-08-24;2032-07-24;Program 2;95;Konin;Konin,ul.11 Listopada17;"18E16'19""";"52E13'49""";WGS84;V;1,00
+Pozwolenie;2022-04-29;2031-03-31;Meloradio 99,6;99,6;Krzymów Potażniki;Krzymów, Potażniki, dz. 1471;"18E19'30""";"52E10'19""";WGS84;V;1,34
+Pozwolenie;2023-11-29;2033-11-28;Radio Złote Przeboje 100,1 FM;100,1;Warszawa;Warszawa, Al. Jerozolimskie 65/97;"21E00'11""";"52E13'38""";WGS84;V;4,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;90,1;Kudowa Jerzykowice;Kudowa / Jerzykowice;"16E15'47""";"50E26'03""";WGS84;V;0,100
+Pozwolenie;2020-03-27;2030-03-25;Radio Regionalne;98;Kudowa Zdrój;Kudowa Zdrój, ul. Góra Parkowa;"16E15'11""";"50E26'45""";1942;V;0,100
+Pozwolenie;2026-08-03;2036-07-22;PR III;99,3;Kudowa/Jerzykowice;Kudowa-Zdrój/Jerzykowice;"16E15'47""";"50E26'02""";WGS84;V;0,100
+Pozwolenie;2026-08-03;2036-07-22;PR II;91,2;Kudowa/Jerzykowice;Kudowa-Zdrój/Jerzykowice;"16E15'47""";"50E26'02""";WGS84;V;0,100
+Pozwolenie;2019-11-18;2028-06-22;Radio Maryja;87,9;Kwidzyn;Kwidzyn ul. Południowa 14A;"18E55'26""";"53E43'13""";WGS84;V;0,100
+Pozwolenie;2022-06-29;2032-06-09;Radio Sochaczew;94,9;Sochaczew;Sochaczew, ul. Chodakowska 10;"20E16'27""";"52E15'24""";WGS84;V;1,00
+Pozwolenie;2018-10-19;2028-10-18;Program 2;98,3;BIAŁA PODLASKA;21-500 Biała Podlaska, ul. Solidarności 4;"23E11'16""";"52E02'17""";WGS84;H;0,100
+Pozwolenie;2025-04-28;2028-02-27;Radio Bartoszyce;90,9;Sędławki Bartoszyce;Sędławki 24;"20E50'07""";"54E13'53""";WGS84;V;0,50
+Pozwolenie;2018-10-10;2028-02-27;Radio Bartoszyce;90,9;Bartoszyce;Bartoszyce ul. Kajki 8;"20E49'07""";"54E15'15""";WGS84;V;0,25
+Pozwolenie;2025-03-31;2033-09-30;Radio Gniezno;104,3;Gniezno;Gniezno, ul. Sobieskiego 20;"17E36'15""";"52E31'59""";WGS84;V;0,50
+Pozwolenie;2020-07-06;2028-06-22;Radio Maryja;102,8;Chełm;Chełm, ul Towarowa 9;"23E29'42""";"51E08'55""";WGS84;V;2,0
+Pozwolenie;2025-11-23;2040-11-23;Program 4 - Polskie Radio 24;96,9;Kutno;Kutno, ul. Metalowa 10;"19E24'16""";"52E12'34""";WGS84;V;1,00
+Pozwolenie;2019-05-13;2029-05-12;ESKA Płock;95,2;Płock;Płock, ul. Kochanowskiego 1;"19E41'49""";"52E32'57""";WGS84;V;0,100
+Pozwolenie;2023-09-20;2032-06-04;muzo.fm;93,9;Poznań Karolin;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;V;0,40
+Pozwolenie;2018-09-17;2028-09-17;Program 2;93,9;Włocławek;87-800 Włocławek, ul. Dobrzyńska 26;"19E05'40""";"52E40'21""";WGS84;H;1,00
+Pozwolenie;2023-10-17;2031-08-24;RMF MAXXX Włocławek;89,2;Włocławek Zawiśle;Włocławek Zawiśle, ul. Chełmicka;"19E04'55""";"52E40'21""";WGS84;V;0,50
+Pozwolenie;2021-10-18;2031-08-24;RMF MAXXX Włocławek;89,2;Włocławek Zawiśle;Włocławek Zawiśle, ul. Chełmicka;"19E04'55""";"52E40'21""";WGS84;V;0,50
+Pozwolenie;2019-04-30;2028-06-26;ESKA Kraśnik;92,8;Kraśnik;Kraśnik, Kolonia Czubówka dz. nr 1062/6;"22E12'11""";"50E58'39""";WGS84;V;0,20
+Pozwolenie;2021-09-23;2031-08-17;Meloradio;93,2;Kluczbork;Kluczbork, ul. Młyńska 8;"18E11'49""";"50E58'23""";WGS84;V;0,30
+Pozwolenie;2025-06-24;2035-06-18;Radio Regionalne;100,3;Włocławek;Włocławek ul. Dobrzyńska 26;"19E05'39""";"52E40'21""";WGS84;V;1,00
+Pozwolenie;2021-09-24;2031-07-14;RADIO DOXA;96,7;Nysa;Nysa, ul. Św. Piotra 1;"17E19'17""";"50E28'53""";WGS84;V;0,200
+Pozwolenie;2025-02-21;2035-02-20;Program 4 - Polskie Radio 24;97,3;Kędzierzyn Koźle;Kędzierzyn Kożle, ul. Piramowicza;"18E08'39""";"50E20'10""";WGS84;V;0,100
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;99;Kielce;Kielce, ul. Hubalczyków 30;"20E36'58""";"50E53'53""";WGS84;V;1,00
+Pozwolenie;2023-09-12;2033-09-04;Program 2;102;Kraków Krzemionki;Kraków Krzemionki ul. Krzemionki 29;"19E56'46""";"50E02'20""";WGS84;V;1,00
+Pozwolenie;2021-07-01;2031-06-30;Radio Regionalne;90,3;TARNOBRZEG;komin Machów;"21E38'33""";"50E31'29""";1942;V;1,00
+Pozwolenie;2020-09-01;2030-06-30;Radio Regionalne;90,3;Tarnobrzeg;komin Machów;"21E38'26""";"50E31'28""";WGS84;V;1,00
+Pozwolenie;2018-06-28;2028-06-27;Radio Regionalne;90,3;Tarnobrzeg Komin Machów;Tarnobrzeg Komin Machów;"21E38'26""";"50E31'28""";WGS84;V;1,00
+Pozwolenie;2019-09-17;2028-06-22;Radio Maryja;94,4;Tarnobrzeg;Tarnobrzeg ul. Zakładowa 50;"21E38'19""";"50E31'27""";WGS84;V;1,00
+Pozwolenie;2025-12-05;2031-05-28;RMF CLASSIC - Warszawa;98,3;Warszawa Varso;Warszawa, ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,50
+Pozwolenie;2025-12-05;2031-05-28;RMF CLASSIC - Warszawa;98,3;Warszawa;Warszawa, Rondo ONZ 1;"20E59'58""";"52E13'58""";WGS84;V;0,50
+Dec. zmieniająca;2023-04-18;2031-08-17;RADIO PARK;93,9;Wysoka G. Św. Anny;Wysoka G. Św. Anny;"18E09'12""";"50E27'56""";WGS84;V;3,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;96,8;Miastko;Miastko;"16E58'39""";"54E01'14""";WGS84;V;0,60
+Pozwolenie;2022-08-19;2032-08-07;Radio ELKA;95,9;Gostyń;Gostyń, ul. Wielkopolska 1;"17E01'05""";"51E50'29""";WGS84;V;0,050
+Dec. zmieniająca;2023-12-28;2028-06-11;Program 4 - Polskie Radio 24;95,3;Zamość Feliksówka;Feliksówka;"23E15'39""";"50E36'30""";WGS84;V;1,00
+Pozwolenie;2021-02-09;2031-01-21;ESKA Zamość;97,3;Zamość;Zamość Feliksówka;"23E15'43""";"50E36'35""";WGS84;V;1,00
+Dec. zmieniająca;2023-03-15;2031-08-17;AntyRadio 106,4 FM;89,8;Będzin;Będzin, ul. Pokoju 14;"19E08'33""";"50E21'00""";WGS84;V;0,100
+Pozwolenie;2024-05-31;2031-08-17;AntyRadio 106,4 FM;89,8;Będzin;Będzin, ul. Żeromskiego dz. nr 23/5;"19E07'19""";"50E18'27""";WGS84;V;0,28
+Pozwolenie;2020-03-30;2028-06-22;Radio Maryja;97;Lublin;Lublin, ul. Inżynierska 4;"22E33'28""";"51E12'57""";WGS84;V;1,00
+Pozwolenie;2021-02-23;2031-01-12;RMF MAXXX - Podlasie;97,5;Łomża Szosa Zambrowska;Łomża Szosa Zambrowska;"22E05'38""";"53E09'45""";WGS84;V;0,20
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;99,1;Nowa Ruda Słupiec;Nowa Ruda Słupiec;"16E31'36""";"50E33'04""";WGS84;V;0,100
+Pozwolenie;2021-09-27;2031-08-17;Meloradio;106,2;Opole;Opole, ul. Harcerska 15;"17E54'56""";"50E41'06""";WGS84;V;1,00
+Pozwolenie;2022-01-25;2031-08-17;Radio PLUS Gorzów;90,6;Słubice;Słubice ul. Wojska Polskiego 140;"14E33'48""";"52E21'26""";WGS84;V;0,100
+Pozwolenie;2021-03-02;2031-02-15;ESKA Łomża;88,8;Łomża;Łomża, ul. Szosa Zambrowska;"22E05'31""";"53E09'33""";WGS84;V;1,00
+Pozwolenie;2020-06-08;2030-06-08;Program 4 - Polskie Radio 24;93,1;Sieradz;Sieradz, ul. Zachodnia 2;"18E41'51""";"51E35'56""";WGS84;V;0,100
+Pozwolenie;2020-08-04;2028-06-22;Radio Maryja;95,2;Sieradz;Sieradz ul. Zachodnia 2;"18E41'58""";"51E36'09""";WGS84;V;1,00
+Pozwolenie;2023-01-25;2030-09-17;NASZE RADIO;104,7;Sieradz;Sieradz, ul. Elewatorowa 1;"18E47'53""";"51E36'38""";WGS84;V;4,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;90,4;Bytów;Bytów ul. Przemysłowa 5;"17E29'46""";"54E10'52""";WGS84;V;0,50
+Pozwolenie;2024-12-05;2028-12-21;VOX FM;95,5;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;0,50
+Pozwolenie;2019-05-21;2028-12-21;VOX FM;95,5;Katowice Kosztowy;Katowice Kosztowy;"19E06'59""";"50E11'19""";WGS84;V;0,50
+Pozwolenie;2021-12-22;2031-10-06;Radio CCM;93,4;Gliwice;Gliwice, ul. Tarnogórska 129;"18E41'12""";"50E18'46""";WGS84;V;2,00
+Dec. zmieniająca;2026-05-18;2031-10-06;Radio CCM;93,4;Gliwice;Gliwice, ul. Tarnogórska 129;"18E41'12""";"50E18'46""";WGS84;V;2,00
+Pozwolenie;2018-12-22;2028-12-21;VOX FM;90,4;Płock;Płock, ul. Kochanowskiego 1;"19E41'49""";"52E32'57""";WGS84;V;0,50
+Pozwolenie;2024-12-31;2028-12-21;VOX FM;90,4;Płock;Płock, ul. Kochanowskiego 1;"19E41'49""";"52E32'57""";WGS84;V;0,50
+Pozwolenie;2022-02-15;2032-01-08;ESKA Małopolska;106,8;Bochnia;Bochnia, ul. Brzeźnicka 103;"20E27'23""";"49E57'39""";WGS84;V;1,00
+Pozwolenie;2024-06-10;2034-06-09;Radio Bogoria;94,5;Grodzisk Mazowiecki;Grodzisk Mazowiecki, ul. ks. J. Poniatowskiego 5;"20E36'45""";"52E07'43""";WGS84;V;1,00
+Pozwolenie;2021-03-05;2031-02-15;WAWA Rzeszów;92,6;Czarnorzeki;Czarnorzeki ;"21E49'58""";"49E44'20""";WGS84;V;1,00
+Pozwolenie;2025-01-27;2031-02-15;WAWA Rzeszów;92,6;Czarnorzeki;Czarnorzeki ;"21E49'58""";"49E44'20""";WGS84;V;1,00
+Pozwolenie;2024-12-12;2034-12-10;Program 2;94,1;Przemyśl Tatarska Góra;Przemyśl, ul. Przemysława 33;"22E45'57""";"49E46'24""";WGS84;H;1,00
+Pozwolenie;2024-04-05;2032-02-20;ESKA Iława;89;Iława;Iława, ul. Wojska Polskiego 23;"19E34'13""";"53E34'51""";WGS84;V;0,100
+Pozwolenie;2022-11-19;2032-11-18;ESKA Przemyśl;90,3;Przemyśl;Przemyśl, ul. E. Plater 8;"22E47'04""";"49E48'00""";WGS84;V;0,100
+Pozwolenie;2022-07-04;2031-07-14;Radio Katolickie Zbrosza Duża;95,1;Zbrosza Duża;Zbrosza Duża;"20E57'35""";"51E45'30""";WGS84;V;0,100
+Pozwolenie;2022-06-07;2032-06-04;muzo.fm;92,4;Olsztyn;Olsztyn, ul. Budowlana 2;"20E31'59""";"53E46'57""";WGS84;V;0,50
+Pozwolenie;2025-09-10;2028-09-21;ALEX;92,7;Bielsko-Biała;Bielsko-Biała, ul. Armii Krajowej 220;"19E01'34""";"49E47'02""";WGS84;V;0,100
+Pozwolenie;2019-04-08;2028-09-15;BAYER FM;90,7;Ełk;Ełk ul. Ciepła 2;"22E22'28""";"53E49'00""";WGS84;V;0,100
+Dec. zmieniająca;2019-03-05;2028-07-09;Program 4 - Polskie Radio 24;97,7;Stalowa Wola;Stalowa Wola, ul. Okulickiego 1B;"22E03'29""";"50E34'04""";WGS84;H;0,100
+Pozwolenie;2021-12-22;2031-10-06;Radio CCM;97,6;Góra Szyndzielnia;Góra Szyndzielnia;"19E00'09""";"49E45'19""";WGS84;V;0,150
+Dec. zmieniająca;2026-05-18;2031-10-06;ESKA Południe;97,6;Góra Szyndzielnia;Góra Szyndzielnia schronisko;"19E00'09""";"49E45'19""";WGS84;V;0,150
+Pozwolenie;2019-03-21;2028-12-01;Radio Leliwa;104,7;Machów;Machów;"21E38'19""";"50E31'27""";WGS84;V;0,95
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;97,5;Opole;Opole, ul. Harcerska 15;"17E55'13""";"50E41'12""";WGS84;V;0,20
+Pozwolenie;2021-01-22;2028-08-17;Radio VANESSA;94,9;Olesno;Olesno, ul. Kluczborska 44;"18E24'26""";"50E53'11""";WGS84;V;0,100
+Pozwolenie;2017-12-29;2027-12-29;Program 4 - Polskie Radio 24;95,5;Ciechanów;Ciechanów, ul. Tysiąclecia 18;"20E36'14""";"52E51'23""";WGS84;V;0,20
+Pozwolenie;2025-11-16;2035-11-05;Program 4 - Polskie Radio 24;95,5;Ciechanów; Ciechanów, ul. Monte Cassino 1;"20E34'48""";"52E52'19""";WGS84;V;0,200
+Pozwolenie;2021-05-28;2028-05-25;RMF FM;96,1;Gorzów Wlkp. ul. Podmiejska;Gorzów Wielkopolski ul. Podmiejska 21;"15E16'34""";"52E44'15""";WGS84;H;1,00
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;96,1;Gorzów Wlkp. ul. Podmiejska;Gorzów Wielkopolski ul. Podmiejska 21;"15E16'34""";"52E44'15""";WGS84;H;1,00
+Dec. zmieniająca;2020-11-17;2028-05-25;RMF FM;95,1;Suwałki Krzemianucha;Suwalki Krzemianucha;"22E52'23""";"54E11'44""";WGS84;H;1,60
+Pozwolenie;2023-10-18;2029-02-19;RMF MAXXX - Pomorze;101,2;Bytów;Bytów;"17E29'51""";"54E10'50""";WGS84;V;1,00
+Pozwolenie;2019-02-20;2029-02-19;RMF MAXXX - Pomorze;101,2;Bytów;Bytów;"17E29'51""";"54E10'50""";WGS84;V;1,00
+Pozwolenie;2024-12-31;2029-05-31;ESKA Beskidy;97;Łysina;Łysina k. Żywca, ul. Nowa 1;"19E17'48""";"49E44'40""";WGS84;V;0,100
+Dec. zmieniająca;2020-12-09;2029-05-31;ESKA Beskidy;97;Łysina;Łysina k. Żywca, ul. Nowa 1;"19E17'48""";"49E44'40""";WGS84;V;0,100
+Pozwolenie;2022-04-17;2032-04-16;Złote Przeboje Echo;91,3;Nowy Targ Góra Turbacz;Nowy Targ Góra Turbacz;"20E07'13""";"49E32'22""";WGS84;V;0,50
+Pozwolenie;2022-04-17;2032-04-16;Złote Przeboje Echo;99,6;Gorlice;Gorlice;"21E10'53""";"49E40'39""";WGS84;V;0,100
+Pozwolenie;2026-09-08;2036-08-21;PR II;105,3;Legnica;Legnica, ul. Złotoryjska 194;"16E06'48""";"51E11'05""";WGS84;V;2,00
+Pozwolenie;2021-03-25;2028-01-24;Twoja Polska Stacja;101,9;Częstochowa;Częstochowa, ul. Koksowa 11;"19E10'51""";"50E47'42""";WGS84;V;0,50
+Pozwolenie;2019-04-12;2028-06-22;Radio Maryja;95,7;Piotrków Trybunalski;Piotrków Trybunalski ul. Rolnicza 75;"19E41'04""";"51E25'29""";WGS84;V;0,32
+Dec. zmieniająca;2024-03-13;2030-07-01;Radio Złote Przeboje 99,3 FM;99,3;Zamość;Zamość Feliksówka;"23E15'43""";"50E36'35""";WGS84;V;0,60
+Pozwolenie;2024-12-12;2028-12-01;Radio Leliwa;93,5;Stalowa Wola;Stalowa Wola, ul. Jana Pawła II 25A;"22E03'32""";"50E34'35""";WGS84;V;1,00
+Pozwolenie;2019-03-21;2028-12-01;Radio Leliwa;93,5;Stalowa Wola;Stalowa Wola, ul. Jana Pawła II 25A;"22E03'03""";"50E34'20""";WGS84;V;0,100
+Pozwolenie;2026-11-13;2036-11-12;Radio Regionalne;87,9;Łomża Szosa Zambrowska;Łomża;"22E05'38""";"53E09'45""";WGS84;V;0,200
+Pozwolenie;2025-12-04;2027-04-30;Radio ELKA ZAGŁĘBIA MIEDZIOWEGO;98,3;Jakubów;Jakubów;"16E00'21""";"51E35'49""";WGS84;V;1,00
+Pozwolenie;2023-12-14;2033-11-11;Radio ELKA ZAGŁĘBIA MIEDZIOWEGO;98,3;Polkowice;Polkowice;"16E04'01""";"51E28'57""";WGS84;V;1,00
+Pozwolenie;2018-11-27;2028-08-17;Radio VANESSA;95,8;Krapkowice;Krapkowice, ul. Opolska 103;"17E56'48""";"50E29'07""";WGS84;V;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;89,7;Wejherowo;Wejherowo ul. Jana III Sobieskiego 337;"18E13'52""";"54E36'06""";WGS84;V;0,50
+Pozwolenie;2026-01-09;2036-01-08;Radio Regionalne;93,1;Biała Podlaska;Biała Podlaska ul. Warszawska 125 A;"23E04'08""";"52E02'04""";WGS84;V;5,0
+Pozwolenie;2026-01-09;2036-01-08;Radio Regionalne;93,1;Biała Podlaska;Biała Podlaska ul. Solidarności 4;"23E11'16""";"52E02'17""";WGS84;H;0,60
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;89,5;Węgrów;Węgrów ul. Gdańska 83;"22E00'16""";"52E24'51""";WGS84;V;1,00
+Pozwolenie;2022-09-01;2031-07-14;RADIO VICTORIA MIĘDZY ŁODZIĄ A WARSZAWĄ;94,7;Regnów;Regnów 7;"20E23'21""";"51E44'55""";WGS84;V;1,00
+Pozwolenie;2021-08-11;2031-07-14;RADIO VICTORIA MIĘDZY ŁODZIĄ A WARSZAWĄ;98,1;Mszczonów;Mszczonów  ul. Towarowa;"20E31'53""";"51E57'49""";WGS84;V;1,00
+Pozwolenie;2021-08-11;2031-07-14;RADIO VICTORIA MIĘDZY ŁODZIĄ A WARSZAWĄ;93,8;Kutno;Kutno ul. Zamojskiego 2;"19E20'50""";"52E14'27""";WGS84;V;1,00
+Dec. zmieniająca;2024-12-27;2033-02-20;Radio Regionalne;96,7;Sieradz;Sieradz, ul. Zachodnia 2;"18E41'51""";"51E35'56""";WGS84;V;1,00
+Pozwolenie;2026-11-13;2029-05-14;RMF Classic;89,9;Częstochowa Elsen;Częstochowa, ul. Koksowa 11;"19E10'51""";"50E47'42""";WGS84;V;0,65
+Pozwolenie;2026-11-13;2029-05-14;RMF Classic;89,9;Częstochowa Błeszno;Częstochowa, ul. Palmowa 25a;"19E08'45""";"50E46'23""";WGS84;V;0,55
+Dec. zmieniająca;2024-08-26;2031-08-17;Radio Plus Bydgoszcz;91,6;Inowrocław;Inowrocław ul. Biskupa Laubitza 9;"18E15'43""";"52E47'59""";WGS84;V;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;96;Kościerzyna;Kościerzyna Skorzewo;"17E57'49""";"54E09'40""";WGS84;V;0,50
+Pozwolenie;2022-05-31;2032-01-08;WEEKEND FM;91,7;Kościerzyna;Kościerzyna, ul. Tetmajera 3;"17E57'43""";"54E07'21""";WGS84;V;0,80
+Pozwolenie;2021-04-01;2031-03-31;Meloradio 102,9;102,9;Słupca;Słupca, ul. Przemysłowa 3;"17E50'59""";"52E17'15""";WGS84;V;2,0
+Pozwolenie;2022-05-24;2032-04-18;ESKA Elbląg;94,1;Elbląg;Elbląg, ul. Królewiecka 217;"19E26'07""";"54E11'02""";WGS84;V;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;93,1;Władysławowo;Władysławowo ul. Żeromskiego 32;"18E23'39""";"54E47'51""";WGS84;V;0,30
+Pozwolenie;2026-02-09;2028-06-22;Radio Maryja;96,5;Feliksówka;Feliksówka, działka nr 322 1;"23E15'39""";"50E36'30""";WGS84;V;0,50
+Pozwolenie;2026-02-09;2028-06-22;Radio Maryja;96,5;Zamość Tarnawatka;Zamość Tarnawatka;"23E23'44""";"50E31'25""";WGS84;V;10,0
+Pozwolenie;2020-01-27;2028-06-22;Radio Maryja;87,8;Biała Podlaska;Biała Podlaska;"23E04'26""";"52E02'04""";WGS84;H;1,00
+Pozwolenie;2019-09-17;2028-06-22;Radio Maryja;105,3;Płońsk;Płońsk ul. Przemysłowa 2;"20E21'40""";"52E36'57""";WGS84;V;1,00
+Pozwolenie;2019-12-10;2028-06-22;Radio Maryja;88,3;Kutno;Kutno ul. Metalowa 10;"19E24'16""";"52E12'35""";WGS84;V;1,00
+Pozwolenie;2022-07-29;2028-06-22;Radio Maryja;94,2;Radom ul. Przytycka;Radom, ul. Przytycka 2;"21E06'50""";"51E24'29""";WGS84;H;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;94,2;Radom komin RADPEC;Radom ul. Energetyków 16;"21E11'58""";"51E24'46""";WGS84;H;0,50
+Pozwolenie;2020-07-06;2028-06-22;Radio Maryja;88,2;Wysocko Wielkie;Wysocko Wielkie k/Ostrowa Wlkp.;"17E51'45""";"51E37'55""";WGS84;V;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;95,8;Hrubieszów Nieledew;Hrubieszów;"23E46'41""";"50E48'59""";WGS84;V;1,00
+Pozwolenie;2019-12-10;2028-06-22;Radio Maryja;89,4;Stargard;Stargard ul. Nasienna 6;"15E00'17""";"53E21'02""";WGS84;V;2,00
+Dec. zmieniająca;2021-06-25;2028-06-22;Radio Maryja;91,8;Ciechanów;Ciechanów, ul. Tysiąclecia 18;"20E36'13""";"52E51'22""";WGS84;V;1,20
+Pozwolenie;2019-09-17;2028-06-22;Radio Maryja;92,3;Słubice;Słubice ul. Wojska Polskiego 140;"14E33'48""";"52E21'26""";WGS84;V;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;100;Kołobrzeg;Kołobrzeg ul. Katedralna 37;"15E34'46""";"54E10'38""";WGS84;H;0,50
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;95,5;Nowy Targ;Nowy Targ Góra Turbacz;"20E06'57""";"49E32'41""";WGS84;V;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;96,3;Zakopane Antałówka;Zakopane Antałówka;"19E58'14""";"49E17'30""";WGS84;V;0,200
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;105,6;Kalisz Chełmce;Kalisz Chełmce;"18E10'02""";"51E42'04""";WGS84;V;1,00
+Pozwolenie;2019-09-09;2028-06-22;Radio Maryja;105,6;Kalisz Chełmce;Kalisz Chełmce;"18E10'02""";"51E42'04""";WGS84;V;1,00
+Sprostowanie;2019-09-25;2028-06-22;Radio Maryja;105,6;Kalisz Chełmce;Kalisz Chełmce;"18E10'02""";"51E42'04""";WGS84;V;1,00
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;92,7;Wyszków;Wyszków, ul. Przemysłowa 4;"21E26'33""";"52E36'29""";WGS84;V;0,50
+Pozwolenie;2022-02-23;2029-05-14;RMF Classic;105,5;Toruń ;Toruń, ul. Ceramiczna 6;"18E41'28""";"53E02'51""";WGS84;V;0,50
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;105,5;Toruń Grębocin Cergia;Toruń, ul. Ceramiczna 6;"18E41'28""";"53E02'51""";WGS84;V;0,50
+Pozwolenie;2024-04-02;2034-03-29;Program 4 - Polskie Radio 24;87,9;Kołobrzeg;Kołobrzeg Stramnica;"15E38'13""";"54E08'58""";WGS84;V;0,50
+Pozwolenie;2024-09-24;2034-09-23;Radio Złote Przeboje 93,2 FM;93,2;Małogoszcz;Małogoszcz;"20E14'38""";"50E48'20""";WGS84;V;5,0
+Pozwolenie;2025-10-23;2035-10-23;Program 2;94,6;Siedlce;Siedlce, ul. Terespolska 12;"22E18'37""";"52E09'21""";WGS84;H;0,60
+Pozwolenie;2022-07-12;2032-07-11;Program 2;88,7;Leszno;Leszno ul. Dekana 3;"16E35'51""";"51E50'27""";WGS84;H;0,25
+Pozwolenie;2026-08-05;2036-07-20;Radio Regionalne;88;Brzeg;Brzeg, ul. Wrocławska 18;"17E27'16""";"50E51'59""";WGS84;V;1,00
+Pozwolenie;2021-05-27;2031-05-27;Radio Regionalne;88;Brzeg;Brzeg, ul. Wrocławska 18;"17E27'16""";"50E51'59""";WGS84;V;1,00
+Pozwolenie;2023-08-18;2033-08-17;Radio Regionalne;107,7;Namysłów;Zakład Energetyczny;"17E42'17""";"51E04'16""";WGS84;V;1,00
+Pozwolenie;2026-09-24;2036-09-23;Radio Regionalne;94,8;Głubczyce;Głubczyce, ul. Fabryczna 3;"17E49'38""";"50E11'55""";WGS84;V;1,00
+Pozwolenie;2023-10-17;2033-10-16;Radio Złote Przeboje 90,0 FM;90;Legnica;Legnica, ul. Złotoryjska 194;"16E06'41""";"51E11'04""";WGS84;V;4,0
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;93,9;Ustroń Góra Czantoria;Ustroń Góra Czantoria;"18E49'10""";"49E40'59""";WGS84;V;0,200
+Pozwolenie;2018-04-24;2028-04-24;Radio Regionalne;106;Kwidzyn;82-500 Kwidzyn ul. Południowa 14a;"18E55'33""";"53E43'11""";WGS84;H;1,00
+Pozwolenie;2022-07-11;2032-06-05;Radio Kaszebe;92,3;Gdańsk Chwaszczyno;Gdańsk Chwaszczyno;"18E26'09""";"54E27'10""";WGS84;H;2,00
+Pozwolenie;2022-07-12;2032-06-05;Radio Kaszebe;106,1;Hel;Hel Port Rybacki;"18E48'01""";"54E36'10""";WGS84;V;1,00
+Pozwolenie;2023-01-31;2032-06-05;Radio Kaszebe;98,9;Gdynia Rekowo;Gdynia Rekowo;"18E20'59""";"54E38'29""";WGS84;H;2,00
+Pozwolenie;2023-07-31;2033-07-31;Radio Regionalne;104;Wieruszów;Wieruszów;"18E10'28""";"51E17'04""";WGS84;V;1,00
+Dec. zmieniająca;2026-02-25;2033-07-31;Radio Regionalne;104;Wieruszów;Wieruszów;"18E10'44""";"51E17'07""";WGS84;V;1,00
+Pozwolenie;2023-08-29;2033-08-28;Złote Przeboje 101,3 FM;101,3;Pabianice;Pabianice, ul. Lutomierska 50;"19E19'54""";"51E40'40""";WGS84;V;10,0
+Pozwolenie;2021-12-23;2031-07-14;Radio Rodzina;98,1;Świdnica;Świdnica, Pl. Jana Pawła II ;"16E29'29""";"50E50'27""";WGS84;V;0,50
+Pozwolenie;2025-05-05;2040-03-17;Program 4 - Polskie Radio 24;103,5;Bielawa;Bielawa ul. Strażacka 10;"16E36'03""";"50E40'55""";WGS84;V;1,00
+Dec. zmieniająca;2025-10-20;2027-12-28;Program 4 - Polskie Radio 24;90;Inowrocław;Inowrocław, ul. Fabryczna 4;"18E14'28""";"52E44'59""";WGS84;V;0,30
+Pozwolenie;2019-06-25;2029-05-14;RMF Classic;103,9;Poznań Karolin;Poznań, ul. Gdyńska 54;"16E59'23""";"52E26'08""";WGS84;V;0,50
+Pozwolenie;2022-08-19;2032-08-07;Radio ELKA;99,8;Wolsztyn;Wolsztyn, ul. Fabryczna 3;"16E06'58""";"52E06'13""";WGS84;V;1,00
+Pozwolenie;2024-02-13;2033-06-26;AIN KARIM Radio Skomielna Czarna;104,4;Skomielna Czarna;Skomielna Czarna;"19E50'14""";"49E43'39""";WGS84;V;0,100
+Pozwolenie;2019-02-28;2029-02-19;RMF MAXXX - Pomorze;88,6;Kwidzyn;Kwidzyn, ul. Południowa 14a;"18E55'40""";"53E43'12""";WGS84;H;0,50
+Pozwolenie;2021-09-09;2029-02-19;RMF MAXXX - Pomorze;88,6;Kwidzyn;Kwidzyn, ul. Południowa 14a;"18E55'33""";"53E43'11""";WGS84;H;0,50
+Pozwolenie;2025-07-25;2032-01-24;Złote Przeboje Wanda 92,5 FM;94;Bogdanówka Koskowa Góra;Bogdanówka Koskowa Góra Skomielna Czarna;"19E46'48""";"49E45'11""";WGS84;V;1,00
+Pozwolenie;2022-01-25;2032-01-24;Złote Przeboje Wanda 92,5 FM;94;Bogdanówka Koskowa Góra;Bogdanówka Koskowa Góra Skomielna Czarna;"19E46'48""";"49E45'11""";WGS84;V;1,00
+Pozwolenie;2023-10-01;2033-09-30;Radio HIT;107,6;Włocławek;Włocławek, ul. Dobrzyńska 5;"19E05'39""";"52E40'21""";WGS84;V;0,50
+Pozwolenie;2023-12-14;2033-11-11;Radio ELKA ZAGŁĘBIA MIEDZIOWEGO;89,6;Głogów;Głogów, ul. Rynek 10;"16E05'42""";"51E39'41""";WGS84;V;0,200
+Pozwolenie;2022-08-19;2032-08-07;Radio Elka Leszno;88;Kościan;Kościan, ul. Bernardyńska 2;"16E38'19""";"52E04'57""";WGS84;V;0,30
+Pozwolenie;2022-09-21;2032-08-07;Radio ELKA;101,4;Rawicz;Rawicz, ul. Fiołkowa 2;"16E50'43""";"51E36'00""";WGS84;V;0,30
+Pozwolenie;2023-04-26;2031-08-17;Katolicka Rozgłośnia Diecezji Pelplińskiej - RADIO GŁOS;94,2;Szymbark;Szymbark;"18E06'03""";"54E13'07""";WGS84;H;1,00
+Pozwolenie;2024-05-13;2034-02-15;RMF MAXX Tomaszów Mazowiecki;88,4;Tomaszów Mazowiecki;Tomaszów Mazowiecki, ul. Spalska 111E;"20E02'42""";"51E32'52""";WGS84;V;0,30
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;88,7;Gniezno Chojna;Gniezno Chojna;"17E17'24""";"53E00'47""";WGS84;H;1,60
+Dec. zmieniająca;2019-04-10;2029-02-01;Program 2;90,9;ZAKOPANE  GUBAŁÓWKA;Gubałówka;"19E56'11""";"49E18'29""";WGS84;V;0,30
+Pozwolenie;2021-07-07;2031-07-06;Radio Opole;89,1;OLESNO;Olesno, ul. Leśna;"18E26'17""";"50E53'29""";WGS84;V;1,00
+Dec. zmieniająca;2024-12-06;2032-09-30;Radio Regionalne;92,6;Paczków;Paczków;"17E00'36""";"50E27'41""";WGS84;V;1,00
+Pozwolenie;2026-03-26;2036-03-13;Radio Regionalne;105,1;Wysoka G. Św. Anny;Wysoka, ul. Strzelecka 80;"18E09'15""";"50E27'55""";WGS84;V;0,200
+Pozwolenie;2026-06-30;2036-06-29;Radio Regionalne;105,1;Wysoka G. Św. Anny;SLR Wysoka, ul. Strzelecka 80;"18E09'15""";"50E27'55""";WGS84;V;1,00
+Pozwolenie;2019-01-21;2029-01-18;Program 4 - Polskie Radio 24;88,4;Szczecin Warszewo;71-785 Szczecin, ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;1,00
+Pozwolenie;2019-07-23;2028-08-24;Antyradio;104,9;Szczecin Warszewo;Szczecin Warszewo, ul. Poznańska 3D;"14E32'38""";"53E28'30""";WGS84;V;0,160
+Pozwolenie;2018-09-28;2028-08-24;Antyradio;104,9;Szczecin Warszewo;Szczecin Warszewo, ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;0,160
+Pozwolenie;2021-09-23;2031-07-14;Radio PLUS Koszalin;90,3;Piła;Piła ul. Piastowska 15;"16E44'16""";"53E09'02""";WGS84;V;0,200
+Pozwolenie;2024-12-11;2031-07-14;Radio PLUS Koszalin;90,3;Piła;Piła ul. Piastowska 15;"16E44'16""";"53E09'02""";WGS84;V;0,200
+Dec. zmieniająca;2026-12-11;2028-06-08;Radio ZET;92,1;Słupsk;Słupsk, ul. Banacha;"17E00'26""";"54E28'10""";WGS84;H;0,30
+Czasowe;2026-06-16;2026-12-16;Radio ZET;92,1;Słupsk;Słupsk, ul. Banacha;"17E00'26""";"54E28'10""";WGS84;H;0,30
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;92,1;Słupsk EC;Słupsk ul. Koszalińska 1;"17E00'01""";"54E27'09""";WGS84;H;0,30
+Dec. zmieniająca;2025-07-29;2029-10-18;Radio Fest;100,2;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'57""";WGS84;V;5,0
+Pozwolenie;2021-01-19;2030-12-14;ESKA Ostrów-Kalisz;89,3;Ostrów Wielkopolski;Ostrów Wielkopolski, ul. Krotoszyńska 35;"17E48'10""";"51E39'21""";WGS84;V;0,100
+Pozwolenie;2025-04-03;2030-12-14;ESKA Ostrów-Kalisz;89,3;Ostrów Wielkopolski;Ostrów Wielkopolski, ul. Krotoszyńska 35;"17E48'10""";"51E39'21""";WGS84;V;0,100
+Pozwolenie;2020-03-04;2028-06-22;Radio Maryja;95;Ostrołęka Grabowo;Ostrołęka Grabowo;"21E31'54""";"53E04'28""";WGS84;V;0,30
+Pozwolenie;2019-02-11;2028-06-22;Radio Maryja;95;Ostrołęka ul. Kopernika;Ostrołęka ul. Kopernika 9;"21E34'27""";"53E05'14""";WGS84;V;0,200
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;107,4;Kluczbork;Kluczbork ul. Młyńska 8;"18E11'43""";"50E58'22""";WGS84;H;1,00
+Pozwolenie;2022-10-14;2032-10-13;RMF MAXXX - Opole;102;Opole;Opole, ul. Harcerska 15;"17E55'13""";"50E41'11""";WGS84;V;0,200
+Pozwolenie;2019-02-20;2029-02-20;Program 4 - Polskie Radio 24;97,2;Kraków Krzemionki;Kraków ul. Krzemionki 29;"19E56'46""";"50E02'20""";WGS84;V;0,40
+Pozwolenie;2019-06-07;2028-05-25;RMF FM;105,9;Krynica G. Parkowa;Krynica, Góra Parkowa;"20E58'01""";"49E24'55""";WGS84;H;0,20
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;105,9;Krynica G. Parkowa;Krynica, Góra Parkowa;"20E58'01""";"49E24'55""";WGS84;H;1,00
+Pozwolenie;2025-06-14;2035-06-13;Program 4 - Polskie Radio 24;97,4;Siedlce;Siedlce, ul. Terespolska 12;"22E18'37""";"52E09'21""";WGS84;H;0,40
+Pozwolenie;2026-08-18;2028-06-22;Radio Maryja;97,8;Siedlce;Siedlce, ul. Błonie 5;"22E16'46""";"52E10'14""";WGS84;H;0,50
+Pozwolenie;2026-08-18;2028-06-22;Radio Maryja;97,8;Siedlce;Siedlce, ul. Starzyńskiego 7;"22E18'23""";"52E09'25""";WGS84;H;0,50
+Pozwolenie;2022-05-30;2032-01-08;WEEKEND FM;87,8;Miastko;Miastko, ul. Kaszubska 21;"16E57'23""";"53E59'42""";WGS84;V;0,50
+Pozwolenie;2021-02-01;2030-05-27;RMF MAXXX - Konin;95,8;Brzeźno;Brzeźno Złota Góra, gm. Krzymów;"18E19'30""";"52E10'19""";WGS84;V;2,0
+Pozwolenie;2019-12-03;2028-10-17;Radio Wnet;95,2;Kraków Krzemionki;Kraków, ul. Krzemionki 29;"19E56'46""";"50E02'20""";WGS84;V;0,100
+Pozwolenie;2023-09-20;2032-06-04;muzo.fm;103,7;Wrocław;Wrocław, ul. Powstańców Śląskich 95;"17E01'08""";"51E05'40""";WGS84;V;0,73
+Pozwolenie;2024-01-12;2031-12-11;Radio Emaus;106,2;Śrem;Śrem, ul. Farna 9;"17E01'08""";"52E05'48""";WGS84;H;5,0
+Pozwolenie;2025-05-16;2040-04-02;Program 2;107,6;Stargard;Stargard;"15E00'18""";"53E21'01""";WGS84;V;1,00
+Dec. zmieniająca;2022-04-07;2029-05-14;RMF Classic;107,1;Gdynia Oksywie;Gdynia, ul. Bosmańska 51;"18E32'09""";"54E32'42""";WGS84;V;1,00
+Pozwolenie;2021-09-22;2031-08-07;VIA - Katolickie Radio Rzeszów;94,1;Góra Liwocz;Góra Liwocz - Krzyż Milenijny;"21E21'03""";"49E48'48""";WGS84;V;1,00
+Pozwolenie;2026-10-20;2036-10-20;Radio Regionalne;89,4;Białowieża;Białowieża, ul. Waszkiewicza 218;"23E52'38""";"52E41'49""";WGS84;V;0,100
+Dec. zmieniająca;2025-10-23;2030-01-10;RMF MAXXX Mazowsze;88,4;Mława Szydłówek;Mława Szydłówek;"20E25'06""";"53E05'42""";WGS84;H;0,100
+Pozwolenie;2020-04-16;2030-01-10;RMF MAXXX Mazowsze;90,2;Płońsk;Płońsk, ul. Grunwaldzka 42;"20E22'27""";"52E37'42""";WGS84;H;0,200
+Pozwolenie;2024-11-27;2030-01-10;RMF MAXXX Mazowsze;90,2;Płońsk;Płońsk, ul. Grunwaldzka 42;"20E22'27""";"52E37'42""";WGS84;H;0,200
+Pozwolenie;2019-11-21;2029-09-04;RMF MAXXX - Dolny Śląsk;99,5;Kłodzko;Kłodzko, u. Wielisławska 9;"16E37'57""";"50E25'06""";WGS84;V;0,200
+Dec. zmieniająca;2023-12-07;2032-06-13;Radio 7;90,8;Mława;Mława, ul. Instalatorów 1;"20E20'56""";"53E08'11""";WGS84;V;1,00
+Dec. zmieniająca;2026-04-10;2028-05-25;RMF FM;93,6;Dęblin Ryki;Dęblin Ryki;"21E57'59""";"51E37'25""";WGS84;H;0,50
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;94,1;Katowice;Katowice, ul. Uniwersytecka 13;"19E01'31""";"50E15'42""";WGS84;V;0,60
+Pozwolenie;2022-02-17;2031-07-14;Radio Rodzina;94;Brzeg Opolski;Brzeg Opolski ul. Pańska 1;"17E27'55""";"50E51'46""";WGS84;V;0,50
+Pozwolenie;2021-12-23;2031-07-14;Radio Rodzina;88,7;Jerzykowice Wielkie;Jerzykowice Wielkie;"16E15'47""";"50E26'02""";WGS84;V;0,50
+Pozwolenie;2021-12-23;2031-07-14;Radio Rodzina;88,5;Milicz;Milicz, ul. Kopernika 29;"17E16'04""";"51E31'19""";WGS84;V;0,50
+Pozwolenie;2026-07-31;2031-07-14;Radio FARA - Rozgłośnia Archidiecezji Przemyskiej;89,2;Ustrzyki Dolne;Ustrzyki Dolne, ul. Witolda Gombrowicza 10;"22E34'56""";"49E26'08""";WGS84;V;0,50
+Pozwolenie;2022-07-01;2032-06-29;Program 4 - Polskie Radio 24;89,7;Toruń;Toruń, ul. Ceramiczna 6;"18E41'36""";"53E02'53""";WGS84;H;1,00
+Pozwolenie;2023-06-14;2033-06-14;Program 4 - Polskie Radio 24;89,7;Toruń;Toruń, ul. Ceramiczna 6;"18E41'36""";"53E02'53""";WGS84;H;1,00
+Pozwolenie;2019-04-18;2029-04-18;Program 4 - Polskie Radio 24;98,9;Częstochowa;Częstochowa  Elsen;"19E10'52""";"50E47'42""";WGS84;H;2,00
+Pozwolenie;2022-04-08;2032-02-13;Radio Plus Legnica;92,7;Legnica;Legnica, ul. Ojców Zbigniewa i Michała 1;"16E09'35""";"51E12'23""";WGS84;V;0,100
+Pozwolenie;2026-07-31;2031-07-14;Radio FARA - Rozgłośnia Archidiecezji Przemyskiej;93;Leżajsk;Leżajsk, Rynek 1;"22E25'23""";"50E15'13""";WGS84;H;1,00
+Pozwolenie;2024-10-05;2034-10-04;Program 4 - Polskie Radio 24;93,4;Ostrołęka Ławy;Ostrołęka Ławy ul. Przemysłowa 2;"21E37'42""";"53E04'42""";WGS84;V;0,200
+Pozwolenie;2025-04-30;2028-05-25;Program 4 - Polskie Radio 24;91;Przemyśl Tatarska Góra;Przemyśl, ul. Przemysława 33;"22E45'57""";"49E46'24""";WGS84;H;1,00
+Pozwolenie;2019-10-31;2028-10-30;ESKA Siedlce;96,8;Siedlce;Siedlce, ul. Terespolska 12;"22E18'38""";"52E09'21""";WGS84;H;0,50
+Pozwolenie;2019-05-17;2028-10-30;ESKA Siedlce;96,8;Siedlce;Siedlce, ul. Piłsudskiego 38;"22E16'35""";"52E10'07""";WGS84;H;0,200
+Pozwolenie;2019-07-22;2029-05-16;Radio 5;107,5;Gołdap;Gołdap Piękna Góra;"22E17'37""";"54E16'54""";WGS84;V;0,100
+Pozwolenie;2019-07-15;2029-05-16;Radio 5;94,1;Olecko;Olecko, ul. Szpitalna 1;"22E29'49""";"54E02'32""";WGS84;V;0,100
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;99,9;Opole;Opole Pl. Kościelny 1;"17E56'56""";"50E38'53""";WGS84;V;0,30
+Pozwolenie;2022-04-08;2032-02-13;Radio Plus Legnica;103,4;Kamienna Góra;Kamienna Góra, ul. Karola Miarki 31;"16E01'49""";"50E46'57""";WGS84;H;1,00
+Pozwolenie;2018-05-26;2028-05-25;RMF FM;90,6;Warszawa;Warszawa Rondo ONZ 1;"20E59'50""";"52E13'57""";WGS84;V;0,050
+Pozwolenie;2022-06-07;2032-06-04;muzo.fm;102,3;Łódź;Łódź, ul. Piotrkowska 182;"19E27'36""";"51E45'28""";WGS84;V;0,48
+Pozwolenie;2023-08-02;2031-07-14;Katolickie Radio Podlasie;106;Górzno;Górzno;"21E42'34""";"51E50'50""";WGS84;V;1,00
+Pozwolenie;2023-05-27;2033-05-27;Program 4 - Polskie Radio 24;100,8;Opole;Opole, ul Harcerska 15;"17E55'14""";"50E41'12""";WGS84;V;0,100
+Dec. zmieniająca;2025-06-26;2032-02-13;Program 2;93,8;Jarosław;Jarosław ul. Przemysłowa 3;"22E39'54""";"50E00'39""";WGS84;V;0,30
+Pozwolenie;2019-07-22;2029-05-16;Radio 5;99,8;Sejny;Sejny, ul. Konarskiego 19;"23E20'30""";"54E06'27""";WGS84;V;0,100
+Pozwolenie;2019-07-15;2029-05-16;Radio 5;97,7;Augustów;Augustów, ul. Obrońców Westerplatte 16;"22E59'10""";"53E50'04""";WGS84;V;0,100
+Pozwolenie;2021-12-23;2031-07-14;Radio Rodzina;99,6;Wołów;Wołów, ul. Franciszka Bosaka 21;"16E38'50""";"51E20'08""";WGS84;V;0,100
+Pozwolenie;2024-08-29;2034-08-20;Radio Warta FM;94,9;Topola Mała;Topola Mała, ul. Odolanowska;"17E46'43""";"51E37'35""";WGS84;V;0,200
+Pozwolenie;2021-09-13;2031-07-14;Radio Plus Lublin;91,2;Puławy;Puławy ul. Słowackiego 32;"21E59'08""";"51E25'03""";WGS84;V;0,50
+Pozwolenie;2022-09-12;2031-12-11;EMAUS-KATOLICKIE RADIO POZNAŃ;90,2;Leszno;Leszno, ul. Dekana 3;"16E35'52""";"51E50'04""";WGS84;V;0,50
+Pozwolenie;2022-06-22;2032-05-10;Radio Regionalne;98,8;Andrychów;Andrychów;"19E20'15""";"49E51'08""";WGS84;V;1,00
+Pozwolenie;2018-06-09;2028-06-08;Radio ZET;95,8;Krynica g. Parkowa;Krynica Góra Parkowa;"20E58'01""";"49E24'55""";WGS84;H;0,200
+Pozwolenie;2020-07-02;2030-06-13;RMF MAXXX - Oleśnica;96;Oleśnica;Oleśnica, ul. Moniuszki 20;"17E23'49""";"51E11'55""";WGS84;V;1,00
+Pozwolenie;2023-03-03;2028-10-17;Radio Wnet;98,9;Szczecin Warszewo;Szczecin, ul. Poznańska 3D;"14E32'38""";"53E28'30""";WGS84;V;0,100
+Pozwolenie;2019-04-08;2029-04-08;Radio Regionalne;94,4;Szczecin Warszewo;Szczecin  ul. Poznańska 3d;"14E32'38""";"53E28'30""";WGS84;V;0,60
+Pozwolenie;2023-11-29;2033-11-29;Radio Koszalin;91;Kołobrzeg;Kołobrzeg, ul. Jedności Narodowej 16;"15E33'19""";"54E10'27""";WGS84;V;0,50
+Pozwolenie;2019-04-05;2029-04-05;Radio Regionalne;91;Kołobrzeg;Kołobrzeg, ul. Jedności Narodowej 16;"15E33'19""";"54E10'27""";WGS84;V;0,100
+Pozwolenie;2023-06-21;2033-06-21;Program 2;95,1;Żywiec;Żywiec g. Grojec;"19E11'43""";"49E39'34""";WGS84;V;0,100
+Pozwolenie;2023-05-04;2029-05-16;Radio 5;93,5;Gajewo k. Giżycka;Gajewo k. Giżycka, ul. Leśna 58;"21E47'09""";"54E03'19""";WGS84;V;0,60
+Pozwolenie;2019-07-22;2029-05-16;Radio 5;93,5;Gajewo k. Giżycka;Gajewo k/Giżycka, ul. Leśna 13;"21E46'55""";"54E03'09""";WGS84;V;0,30
+Pozwolenie;2020-11-18;2030-11-08;Radio FAMA 94,7 FM;94,7;Wołomin;Wołomin, ul. Szosa Jadowska 49;"21E15'57""";"52E21'26""";WGS84;V;0,30
+Czasowe;2026-07-21;2027-01-21;Radio FAMA 90,6 FM;90,6;Słupsk;Słupsk, ul. Św. Klary z Asyżu 15;"17E00'51""";"54E28'48""";WGS84;V;1,00
+Pozwolenie;2021-03-12;2031-02-15;Radio FAMA 90,6 FM;90,6;Bierkowo k.Słupska;Bierkowo k.Słupska;"16E56'30""";"54E29'07""";WGS84;V;1,00
+Pozwolenie;2021-09-13;2031-07-14;Radio PLUS Koszalin;99,8;Szczecinek;Szczecinek ul. Fabryczna 13;"16E42'40""";"53E41'31""";WGS84;V;0,100
+Pozwolenie;2025-05-22;2038-08-13;Program 1;92,4;Warszawa Varso Tower;Warszawa ul.Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,30
+Pozwolenie;2025-02-21;2038-08-14;Program 3;99,1;Warszawa Varso Tower;Warszawa ul. Chmielna 69/73;"21E00'00""";"52E13'44""";WGS84;V;0,100
+Pozwolenie;2024-06-05;2034-06-04;Program 2;93,2;Duszniki-Zdrój;Duszniki-Zdrój, Obręb Dolina;"16E23'51""";"50E24'28""";WGS84;V;0,100
+Pozwolenie;2024-06-05;2034-06-05;Program 1;96,8;Duszniki-Zdrój;Duszniki-Zdrój, Obręb Dolina;"16E23'51""";"50E24'28""";WGS84;V;0,100
+Pozwolenie;2024-04-18;2034-04-17;Program 3;103,9;Krynica;Krynica Góra Parkowa;"20E57'57""";"49E24'55""";WGS84;H;0,200
+Pozwolenie;2019-01-25;2028-12-01;RMF MAXXX - Zielona Góra;94,9;Gorzów Wielkopolski;Gorzów Wielkopolski, ul. Niemcewicza 5;"15E12'23""";"52E44'11""";WGS84;V;0,200
+Pozwolenie;2023-11-27;2033-11-07;Program 2;91,5;Nysa;Nysa ul. Kolejowa;"17E20'26""";"50E28'43""";WGS84;V;0,40
+Pozwolenie;2019-02-20;2029-02-19;RMF MAXXX - Pomorze;97,2;Lędzin;Lędzin, działka nr 38/2;"15E05'23""";"54E04'00""";WGS84;V;0,100
+Pozwolenie;2023-10-30;2033-10-30;Program 4 - Polskie Radio 24;97,5;Radom;Radom ul. Przytycka;"21E06'46""";"51E24'34""";WGS84;V;0,100
+Pozwolenie;2020-03-08;2030-03-07;VOX FM Radom;106,4;Grójec;Grójec, ul. Mogielnicka 28;"20E51'14""";"51E51'43""";WGS84;V;0,100
+Dec. zmieniająca;2026-06-08;2030-03-07;VOX FM Radom;106,4;Grójec;Grójec, ul. Mogielnicka 28;"20E51'14""";"51E51'43""";WGS84;V;0,100
+Pozwolenie;2022-04-01;2028-05-25;RMF FM;88,2;Polkowice;Polkowice, ul. Kopalniana 1;"16E03'59""";"51E28'56""";WGS84;V;1,50
+Pozwolenie;2024-12-05;2027-04-30;RMF FM;88,2;Polkowice/Jakubów;Jakubów;"16E00'21""";"51E35'49""";WGS84;V;2,0
+Pozwolenie;2018-06-28;2028-06-28;Program 4 - Polskie Radio 24;103,5;Ostrowiec Świętokrzyski;Ostrowiec Świętokrzyski, ul. Samsonowicza 2;"21E26'45""";"50E56'52""";WGS84;H;1,00
+Pozwolenie;2023-06-01;2032-11-08;Program 4 - Polskie Radio 24;103,5;Ostrowiec Świętokrzyski;Ostrowiec Świętokrzyski, ul. Samsonowicza 2;"21E26'48""";"50E56'56""";WGS84;H;1,00
+Pozwolenie;2022-05-17;2032-05-16;Muzyczne Radio;106,7;Bogatynia;Bogatynia, ul. Zgorzelecka 4;"14E55'42""";"50E55'34""";WGS84;H;0,160
+Pozwolenie;2023-09-17;2032-06-04;muzo.fm;93,9;Gdańsk;Gdańsk, ul. Wiślna 6/16;"18E38'34""";"54E22'35""";WGS84;V;0,40
+Pozwolenie;2023-12-16;2033-12-15;SuperNova Kraków;88,8;Kraków Rajsko;Kraków Rajsko, ul. Tuchowska 118;"19E58'18""";"49E59'24""";WGS84;V;1,00
+Pozwolenie;2022-02-28;2032-01-08;ESKA Małopolska;106,8;Nowy Sącz;Nowy Sącz Chruślice;"20E44'09""";"49E37'59""";WGS84;V;0,50
+Pozwolenie;2024-08-28;2034-08-26;Radio Regionalne;101,2;Katowice;Katowice Bytków;"19E00'24""";"50E17'44""";WGS84;V;1,00
+Pozwolenie;2019-03-21;2027-12-20;Radio Pogoda 87,8 FM;87,8;Gdańsk;Gdańsk;"18E38'27""";"54E22'34""";WGS84;H;0,20
+Pozwolenie;2021-12-13;2030-09-08;Radio JURA;93,8;Częstochowa Elsen;Częstochowa, ul. Koksowa 11;"19E10'51""";"50E47'42""";WGS84;V;1,00
+Dec. zmieniająca;2026-04-24;2033-04-23;Radio 92,9;92,9;Lublin;"Lublin, pl. Marii Curie-Skłodowskiej 5
+1554673
+pl. Marii Curie-Skłodowskiej 5 ";"22E32'26""";"51E14'38""";WGS84;V;0,50
+Pozwolenie;2019-06-25;2029-05-14;RMF Classic;107,6;Lublin ul. Raabego;Lublin, ul. Raabego 2a;"22E32'41""";"51E14'38""";WGS84;V;0,100
+Pozwolenie;2020-07-28;2030-03-13;Radio Strefa FM Piotrków;104,2;Kamieńsk;Kamieńsk;"19E26'11""";"51E12'35""";WGS84;V;0,100
+Pozwolenie;2025-03-18;2035-03-08;Eska2 Trójmiasto;90;Gdańsk;Gdańsk, ul. Wiślna 6/16;"18E38'27""";"54E22'34""";WGS84;V;0,50
+Pozwolenie;2019-12-03;2028-10-17;Radio Wnet;87,8;Warszawa PKiN;Warszawa, Pl. Defilad 1;"21E00'22""";"52E13'54""";WGS84;V;0,100
+Pozwolenie;2024-08-13;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;88,2;Toruń;Toruń, ul. Ceramiczna 6;"18E41'28""";"53E02'51""";WGS84;V;1,00
+Dec. zmieniająca;2026-10-06;2032-06-04;ESKA Rock;90,5;Bydgoszcz;Bydgoszcz, ul. Roztoczańska 2;"18E03'35""";"53E10'08""";WGS84;V;0,79
+Pozwolenie;2021-04-20;2030-10-12;Radio Żnin FM;96;Żnin;Żnin, ul. Mickiewicza 41;"17E42'22""";"52E51'42""";WGS84;V;0,100
+Pozwolenie;2023-01-05;2029-03-22;Katolickie Radio FIAT;88,1;Wieluń;Wieluń, ul. Ciepłownicza 26;"18E34'07""";"51E13'55""";WGS84;V;1,00
+Pozwolenie;2020-07-10;2030-06-30;Radio WAWA;90,3;Ostrołęka;Ostrołęka Ławy, ul. Przemysłowa 2;"21E37'35""";"53E04'41""";WGS84;H;0,200
+Pozwolenie;2023-03-29;2031-03-14;Radio Malbork;90,4;Malbork;Malbork, Pl. Słowiański 15;"19E01'27""";"54E02'01""";WGS84;V;0,40
+Pozwolenie;2025-02-14;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;89,2;Elbląg;Elbląg, ul. Królewiecka 217;"19E26'08""";"54E11'03""";WGS84;H;1,00
+Pozwolenie;2019-07-08;2029-05-20;ESKA Koszalin;107,2;Kołobrzeg;Kołobrzeg, ul. Kołłątaja 3;"15E35'13""";"54E10'53""";WGS84;V;0,25
+Dec. zmieniająca;2024-06-24;2034-03-23;SuperNova Nowy Sącz;92,4;Nowy Sącz;Nowy Sącz, ul. Wiśniowieckiego 56;"20E42'55""";"49E36'28""";WGS84;V;1,00
+Pozwolenie;2024-06-14;2028-01-29;Radio RPL FM - Radio Płock FM;88,1;Płock Radziwie;Płock, ul. Tartaczna 2;"19E39'32""";"52E31'40""";WGS84;V;0,50
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;93,1;Płock;Płock, ul. Tartaczna 2;"19E39'33""";"52E31'40""";WGS84;V;0,25
+Pozwolenie;2024-07-29;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;101,2;Płock;Płock, ul. Tartaczna 2;"19E39'33""";"52E31'40""";WGS84;V;1,00
+Pozwolenie;2026-10-09;2027-10-09;Złote Przeboje 101,3 FM;93,3;KOSZALIN;aaaaaa;"16E11'00""";"54E11'00""";WGS84;V;0,100
+Pozwolenie;2026-06-02;2034-07-30;Radio Impuls;97,2;Kazimierz Dolny;Kazimierz Dolny ul. Góry I/46;"21E58'06""";"51E19'32""";WGS84;H;1,85
+Pozwolenie;2025-02-26;2034-07-30;Radio Impuls;97,2;Puławy;Puławy, ul. Gen. W. Sikorskiego 5;"21E59'04""";"51E24'49""";WGS84;H;2,5
+Pozwolenie;2021-02-26;2031-01-12;RMF MAXXX - Podlasie;97,5;Białystok;Białystok, ul. Starowiejska;"23E06'23""";"53E06'39""";WGS84;V;0,50
+Pozwolenie;2022-08-19;2032-08-07;Radio Elka Leszno;101,8;Jarocin;Jarocin, ul. Węglowa 3-5;"17E29'14""";"51E57'44""";WGS84;H;1,00
+Pozwolenie;2019-03-18;2028-09-15;BAYER FM;93,1;Suwałki;Suwałki, ul. Bulwarowa 5;"22E55'27""";"54E06'33""";WGS84;H;0,100
+Pozwolenie;2023-01-01;2033-01-01;Program 4 - Polskie Radio 24;88,7;Suwałki Krzemianucha;Czerwone Bagno;"22E52'29""";"54E11'46""";1942;H;0,200
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;95,8;Częstochowa;Częstochowa, ul. Dekabrystów 41;"19E07'06""";"50E49'36""";WGS84;V;0,60
+Pozwolenie;2025-06-09;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;95,8;Częstochowa;Częstochowa, ul. Dekabrystów 41;"19E07'06""";"50E49'36""";WGS84;V;0,60
+Pozwolenie;2021-01-14;2028-10-17;Radio Wnet;96,8;Wrocław Grunwaldzka;Wrocław, Pl. Grunwaldzki 30;"17E04'03""";"51E06'53""";WGS84;V;0,100
+Pozwolenie;2018-09-01;2028-08-31;Radio Ziemi Wieluńskiej;97,2;Wieruszów;Wieruszów, ul. A. Mickiewicza 13;"18E09'11""";"51E17'41""";WGS84;V;0,25
+Pozwolenie;2024-02-29;2034-02-02;Radio Fama 104,1 FM;104,1;Żyrardów;Żyrardów, ul. Okrzei 54;"20E26'14""";"52E03'11""";WGS84;V;1,00
+Pozwolenie;2021-09-07;2031-08-17;RADIO PARK;97,1;Łosiów;Łosiów, ul. Główna 1, wieża PTK CENTERTEL;"17E33'38""";"50E47'40""";WGS84;V;1,00
+Pozwolenie;2024-01-24;2034-01-23;Trendy Radio;101,9;Góra Liwocz k. Jasła;Góra Liwocz k. Jasła ;"21E21'03""";"49E48'48""";WGS84;V;1,00
+Pozwolenie;2024-04-30;2034-04-29;Trendy Radio;95,2;Góra Bełchówka k/ Bukowska;Góra Bełchówka k. Bukowska;"22E06'53""";"49E27'42""";WGS84;V;1,00
+Pozwolenie;2023-12-23;2033-12-22;Twoje Radio;94,7;Koszalin;Koszalin, ul. Mieszka I 20a;"16E09'28""";"54E11'39""";WGS84;H;0,50
+Pozwolenie;2023-12-23;2033-12-22;Twoje Radio;90,3;Stargard;Stargard, ul. Nasienna 6;"15E00'18""";"53E21'01""";WGS84;V;2,00
+Pozwolenie;2022-12-02;2030-06-27;Radio Pogoda 88,4 i 99,5 FM;99,5;Warszawa;Warszawa WTT, ul. Chłodna 51;"20E58'57""";"52E14'07""";WGS84;V;0,100
+Pozwolenie;2020-06-29;2030-06-27;Radio Pogoda 88,4 i 99,5 FM;99,5;Warszawa Rondo ONZ;Warszawa, Rondo ONZ 1;"20E59'50""";"52E13'57""";WGS84;V;0,100
+Pozwolenie;2024-07-29;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;104;Radom;Radom, ul. Żelazna 18;"21E06'26""";"51E21'19""";WGS84;H;0,25
+Pozwolenie;2025-07-23;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;104;Radom;Radom, ul. Przytycka 2;"21E06'50""";"51E24'29""";WGS84;V;0,25
+Dec. zmieniająca;2026-06-08;2030-03-07;VOX FM Radom;96,9;Radom;Radom, ul. Niedziałkowskiego 19/21;"21E09'32""";"51E24'16""";WGS84;V;0,100
+Pozwolenie;2022-05-17;2032-05-16;Muzyczne Radio;90,9;Jelenia GóraWzgórze Kościuszki;Jelenia Góra, ul. Wzgórze Kościuszki 6;"15E44'19""";"50E53'44""";WGS84;V;1,00
+Pozwolenie;2022-09-26;2032-09-25;Złote Przeboje Karolina 91,2 FM;96,6;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'56""";WGS84;V;1,00
+Pozwolenie;2025-06-10;2032-09-25;Złote Przeboje Karolina 91,2 FM;96,6;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'56""";WGS84;V;1,00
+Pozwolenie;2022-08-02;2032-01-08;ESKA Małopolska;106,8;Zakopane Gubałówka;Zakopane Gubałówka;"19E56'11""";"49E18'29""";WGS84;V;0,100
+Dec. zmieniająca;2023-12-07;2032-06-13;Radio 7;88;Żuromin;Żuromin, ul. Towarowa;"19E53'05""";"53E03'52""";WGS84;V;0,40
+Pozwolenie;2019-03-17;2028-05-25;RMF FM;91,5;Poznań AE;Poznań, ul. Powstańców Wielkopolskich 16;"16E55'18""";"52E24'16""";WGS84;V;0,020
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;93,9;Białystok Starosielce;Białystok, Starosielce;"23E06'23""";"53E06'38""";WGS84;V;0,50
+Pozwolenie;2025-01-20;2035-01-15;Radio Złote Przeboje 92,8 FM;92,8;Tarnów Lichwin Góra Wał;Tarnów Lichwin Góra Wał;"20E54'42""";"49E53'03""";WGS84;V;2,00
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;104,3;Tarnowskie Góry;Tarnowskie Góry, ul. Zagórska 173;"18E49'56""";"50E27'39""";WGS84;V;0,30
+Pozwolenie;2022-05-16;2032-05-13;Program 4 - Polskie Radio 24;96,8;Przasnysz;Przasnysz ul. Szosa Ciechanowska 26;"20E51'43""";"53E00'23""";WGS84;V;0,50
+Dec. zmieniająca;2026-07-31;2032-05-16;Muzyczne Radio;106,7;Wałbrzych Chełmiec;Wałbrzych Góra Chełmiec;"16E12'38""";"50E46'45""";WGS84;V;0,77
+Pozwolenie;2022-07-26;2028-07-14;Diecezjalne Radio Nadzieja;93,8;Grajewo;Grajewo, ul. Piłsudskiego 34;"22E26'42""";"53E38'30""";WGS84;V;0,50
+Pozwolenie;2018-07-30;2028-07-14;Diecezjalne Radio Nadzieja;93,9;Ostrołęka;Ostrołęka, ul. Goworowska 49;"21E34'33""";"53E04'27""";WGS84;V;0,200
+Dec. zmieniająca;2026-06-08;2035-03-05;VOX FM Gorzów;101,7;Gorzów Wielkopolski;Gorzów Wielkopolski, ul. Energetyków 6;"15E16'17""";"52E44'59""";WGS84;H;1,00
+Pozwolenie;2021-12-03;2028-06-22;Radio Maryja;88,5;Bolesławiec;Bolesławiec, ul. Gałczyńskiego 51;"15E35'18""";"51E15'53""";WGS84;V;0,40
+Pozwolenie;2018-12-20;2028-12-19;Program 4 - Polskie Radio 24;93,9;Mielec;Mielec  ul. Solskiego 1;"21E26'05""";"50E17'56""";WGS84;V;0,50
+Pozwolenie;2020-06-29;2030-06-27;Radio Pogoda 88,4 i 99,5 FM;88,4;Warszawa;Warszawa LIM;"21E00'18""";"52E13'39""";WGS84;V;0,200
+Pozwolenie;2022-12-19;2031-05-11;Radio JARD;95,5;Bielsk Podlaski;Bielsk Podlaski, ul. Kleszczelowska 84A;"23E12'00""";"52E44'41""";WGS84;V;4,0
+Pozwolenie;2021-05-12;2031-05-11;Radio JARD;95,5;Bielsk Podlaski;Bielsk Podlaski, ul. Kleszczelowska 84A;"23E12'00""";"52E44'41""";WGS84;V;4,0
+Pozwolenie;2020-11-29;2030-11-28;Chilli Zet;91,6;Wejherowo;Wejherowo, ul. Sportowa;"18E13'44""";"54E35'27""";WGS84;V;0,200
+Pozwolenie;2018-06-23;2028-06-22;Radio Maryja;105,6;Duszniki-Zdrój;Duszniki-Zdrój;"16E23'48""";"50E24'26""";WGS84;V;0,200
+Pozwolenie;2024-08-23;2034-08-20;Radio Warta FM;93,7;Września;Września, ul. Czerniejewska;"17E33'27""";"52E20'06""";WGS84;V;2,00
+Pozwolenie;2024-06-20;2031-08-31;RDN Nowy Sącz;105,1;Limanowa;Limanowa/Krzyż Milenijny;"20E26'25""";"49E43'08""";WGS84;V;0,50
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;98,5;Bydgoszcz;Bydgoszcz, ul. Roztoczańska 2;"18E03'35""";"53E10'08""";WGS84;V;1,00
+Pozwolenie;2021-01-12;2031-01-11;Program 4 - Polskie Radio 24;105,9;Kraśnik;Kraśnik Czubówka;"22E12'11""";"50E58'38""";WGS84;V;0,50
+Pozwolenie;2025-09-26;2034-01-09;Program 4 - Polskie Radio 24;105,9;Kraśnik;Kraśnik, Kolonia Czubówka, dz.1062/6 Popkowice;"22E12'11""";"50E58'39""";WGS84;V;0,50
+Pozwolenie;2026-06-09;2036-04-12;Nasze Radio 92,1 FM...  nostalgicznie!;92,1;Zduńska Wola;Zduńska Wola, ul. Murarska 21;"18E58'05""";"51E36'00""";WGS84;V;4,0
+Pozwolenie;2022-08-05;2032-06-05;Radio Kaszebe;104,5;Bytów Udorpie;Bytów Udorpie;"17E29'37""";"54E09'13""";WGS84;V;0,50
+Dec. zmieniająca;2024-07-15;2031-08-17;RADIO PARK;99,1;Opole Peters;Opole, ul. Wschodnia 23;"17E58'33""";"50E39'47""";WGS84;V;2,0
+Pozwolenie;2021-12-02;2031-12-01;ESKA Szczecin;89,2;Świnoujście;Świnoujście, ul. Daszyńskiego 2;"14E14'42""";"53E54'21""";WGS84;V;0,50
+Pozwolenie;2023-12-23;2033-12-22;Twoje Radio;99,5;Świnoujście;Świnoujście, ul. Daszyńskiego 2;"14E14'42""";"53E54'21""";WGS84;V;0,50
+Pozwolenie;2026-06-15;2036-04-11;Płońsk;93,6;Płońsk;Płońsk, ul. Przemysłowa 2;"20E21'40""";"52E36'57""";WGS84;V;2,0
+Pozwolenie;2026-06-15;2036-04-11;Płońsk;93,6;Płońsk;Płońsk, ul. Przemysłowa 2;"20E21'40""";"52E36'57""";WGS84;V;0,90
+Pozwolenie;2019-05-29;2028-04-25;Radio Q;100,7;Kutno;Kutno, ul. Sklęczkowska 18;"19E24'30""";"52E13'22""";WGS84;V;0,50
+Pozwolenie;2022-07-12;2032-06-05;Radio Kaszebe;94,9;Lębork Czarnówko;Lębork Czarnówko;"17E42'06""";"54E34'17""";WGS84;V;0,50
+Pozwolenie;2021-07-21;2031-07-14;Katolickie Radio Zamość;101,2;Lubaczów;Lubaczów;"23E10'22""";"50E06'04""";WGS84;V;1,00
+Pozwolenie;2025-06-13;2035-05-17;Norda FM;88;Wejherowo;Wejherowo, ul. Sportowa;"18E13'44""";"54E35'27""";WGS84;V;0,40
+Pozwolenie;2019-11-19;2029-03-10;ESKA Braniewo;100,7;Braniewo;Braniewo, ul. Rudłowo;"19E49'41""";"54E22'05""";WGS84;V;2,00
+Pozwolenie;2020-11-29;2030-11-28;Chilli Zet;107,8;Hel;Hel, Port Rybacki Marina;"18E48'01""";"54E36'11""";WGS84;V;0,50
+Pozwolenie;2023-11-04;2033-11-03;TOK FM - Pierwsze Radio Informacyjne;93,6;Magdalenka k. Rzeszowa;Magdalenka k. Rzeszowa;"22E07'27""";"50E00'51""";WGS84;V;0,200
+Pozwolenie;2021-08-01;2028-10-31;Radio Regionalne;100;Dobromierz;Dobromierz;"19E55'30""";"51E00'00""";WGS84;V;3,0
+Pozwolenie;2022-10-01;2028-10-31;Radio Regionalne;97,6;Plechów;Plechów;"20E31'58""";"50E13'23""";WGS84;V;0,30
+Pozwolenie;2025-09-15;2035-07-08;POPradio;92,8;Grodzisk Mazowiecki;Grodzisk Mazowiecki, ul. Ks. J. Ponietowskiego 5;"20E36'51""";"52E06'37""";WGS84;V;0,70
+Pozwolenie;2025-09-15;2035-07-08;POPradio;92,8;Moszna;Moszna-Parcela 42;"20E44'39""";"52E10'45""";WGS84;V;0,100
+Dec. zmieniająca;2025-05-29;2032-03-01;ESKA Wrocław;90,2;Jelenia Góra WzgórzeKościuszki;Jelenia Góra, ul. Wzgórze Kościuszki 6;"15E44'19""";"50E53'44""";WGS84;V;0,50
+Pozwolenie;2022-03-22;2032-03-01;ESKA Wrocław;90,2;Jelenia Góra WzgórzeKościuszki;Jelenia Góra, ul. Wzgórze Kościuszki 6;"15E44'19""";"50E53'44""";WGS84;V;0,50
+Pozwolenie;2025-10-08;2035-10-07;WAWA Jelenia Góra;89,1;Jelenia Góra;Jelenia Góra, ul. Wzgórze Kościuszki 6;"15E44'19""";"50E53'44""";WGS84;V;0,200
+Pozwolenie;2025-10-07;2035-10-06;ESKA Ostrzeszów;96,9;Ostrzeszów;Ostrzeszów, ul. Wojska Polskiego 1;"17E55'38""";"51E25'08""";WGS84;H;0,100
+Dec. zmieniająca;2023-04-18;2028-03-19;Kujawy;99,4;Włocławek;Włocławek, ul. Płocka 30/32;"19E05'55""";"52E39'07""";WGS84;V;1,00
+Pozwolenie;2021-07-30;2029-05-14;RMF Classic;91,2;Włocławek Zawiśle;Włocławek Zawiśle ul. Chełmicka;"19E04'55""";"52E40'21""";WGS84;V;0,40
+Pozwolenie;2019-05-20;2029-05-14;RMF Classic;91,2;Włocławek Zawiśle;Włocławek Zawiśle ul. Chełmicka;"19E04'55""";"52E40'21""";WGS84;V;0,40
+Pozwolenie;2025-03-06;2029-06-26;Radio Regionalne;101,5;Wieluń;Wieluń ul. Ciepłownicza 26;"18E34'11""";"51E13'52""";WGS84;V;0,50
+Dec. zmieniająca;2025-03-06;2029-05-28;Radio Regionalne;101,5;Wieluń;Wieluń ul. Ciepłownicza 26;"18E34'11""";"51E13'52""";WGS84;V;0,50
+Pozwolenie;2026-06-19;2036-01-25;Radio Tczew;100,8;Tczew;Tczew, ul. Jagiellońska 55;"18E45'39""";"54E05'31""";WGS84;V;0,25
+Pozwolenie;2021-12-23;2031-07-14;Radio Rodzina;97,1;Kłodzko;Kłodzko, ul. Wielisławicka 1;"16E38'04""";"50E25'08""";1942;V;0,200
+Pozwolenie;2026-02-20;2036-02-18;Eska2 Trzebnica;89,5;Trzebnica;Trzebnica, ul. Obornicka 22;"17E02'08""";"51E18'10""";WGS84;V;0,100
+Pozwolenie;2026-02-19;2036-02-18;Eska2 Trzebnica;97,3;Milicz;Milicz, ul. Kopernika 29;"17E16'05""";"51E31'20""";WGS84;V;0,100
+Dec. zmieniająca;2024-01-23;2028-06-08;Radio ZET;92,6;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'57""";WGS84;V;0,50
+Pozwolenie;2018-10-09;2028-06-08;Radio ZET;92,6;Zabrze;Zabrze, ul. Wolności 416;"18E48'44""";"50E17'57""";WGS84;V;0,40
+Pozwolenie;2017-10-17;2027-08-20;Radio Profeto;92,1;Więciórka;Więciórka;"19E48'46""";"49E45'39""";WGS84;V;0,100
+Pozwolenie;2022-01-18;2031-07-14;Radio Rodzina;90,7;Stara Góra;Stara Góra;"16E31'04""";"51E39'26""";WGS84;V;0,50
+Dec. zmieniająca;2022-08-17;2029-09-18;Radio Rekord Mazowsze;88,7;Ciechanów;Ciechanów, ul. Tysiąclecia 18;"20E36'13""";"52E51'22""";WGS84;V;0,50
+Pozwolenie;2020-12-06;2029-06-02;Radio Radom;87,7;Radom;Radom, ul. Kielecka 16/24;"21E07'04""";"51E24'21""";WGS84;V;0,60
+Pozwolenie;2024-08-21;2034-08-20;Radio Warta FM;103,7;Jarocin;Jarocin, ul. Węglowa 3/5;"17E29'52""";"51E57'48""";WGS84;H;0,30
+Pozwolenie;2019-06-28;2029-06-27;Radio SUD;89,7;Ostrzeszów;Ostrzeszów, ul. Przemysłowa 21;"17E56'13""";"51E25'01""";WGS84;V;0,100
+Dec. zmieniająca;2025-05-15;2027-04-30;Lem.fm;103,8;Jakubów;Jakubów;"16E00'21""";"51E35'49""";WGS84;V;0,50
+Pozwolenie;2022-04-15;2032-04-14;Program 4 - Polskie Radio 24;101,8;Tomaszów Mazowiecki;Tomaszów Mazowiecki, działka nr 163/62 obręb IV;"20E02'42""";"51E32'52""";WGS84;V;0,20
+Pozwolenie;2023-07-25;2032-03-22;Radio eM Kielce;91,8;Błoniec;Błoniec;"20E48'41""";"50E27'40""";WGS84;V;0,100
+Pozwolenie;2025-12-03;2035-02-13;El Radio;90,8;Łódź;Łódź, al. J. Piłsudskiego 12;"19E27'29""";"51E45'40""";WGS84;V;0,20
+Pozwolenie;2023-02-14;2033-02-13;Program 4 - Polskie Radio 24;89,7;Grajewo;Grajewo ul. Wiórowa 1;"22E27'47""";"53E37'22""";WGS84;V;0,50
+Pozwolenie;2021-11-29;2031-09-14;Radio Rekord FM;93,4;Iłża;Iłża, ul. Św. Franciszka działka nr 4093/2;"21E15'32""";"51E09'27""";WGS84;V;1,00
+Pozwolenie;2024-11-08;2031-07-14;Radio Plus Radom;97,9;Kozienice Babia Góra;Babia Góra;"21E31'11""";"51E33'22""";WGS84;V;1,00
+Pozwolenie;2021-11-18;2031-07-14;Radio Plus Radom;94,5;Skarżysko-Kamienna;Skarżysko-Kamienna Pogorzałe, ul. Główna 142;"20E50'26""";"51E08'10""";WGS84;V;0,50
+Pozwolenie;2023-02-03;2032-12-28;Radio Parada;97,8;Opoczno;Opoczno, ul. Przemysłowa 5C;"20E15'24""";"51E23'18""";WGS84;V;0,50
+Dec. zmieniająca;2024-03-26;2031-11-28;Radio Regionalne;97,8;Płock Radziwie;Płock Radziwie;"19E39'32""";"52E31'40""";WGS84;V;0,100
+Pozwolenie;2021-07-21;2027-08-20;Radio Profeto;100,3;Limanowa;Limanowa Góra Miejska;"20E26'25""";"49E43'08""";WGS84;V;0,50
+Pozwolenie;2019-01-30;2029-01-30;Program 1;89,3;Gorzów Wielkopolski;Gorzów Wielkopolski ul. Energetyków 6;"15E16'17""";"52E44'59""";WGS84;H;0,100
+Pozwolenie;2019-01-23;2029-01-23;Program 2;90,7;Gorzów Wielkopolski;Gorzów Wielkopolski ul. Energetyków 6;"15E16'17""";"52E44'59""";WGS84;H;0,100
+Pozwolenie;2019-01-30;2029-01-30;Program 3;91,6;Gorzów Wielkopolski;Gorzów Wielkopolski, ul. Energetyków 6;"15E16'17""";"52E44'59""";WGS84;H;0,100
+Pozwolenie;2021-01-30;2028-12-20;Radio Wielkopolska;90,1;Wagowo;Wagowo;"17E20'57""";"52E25'34""";WGS84;H;1,00
+Dec. zmieniająca;2021-11-25;2028-12-20;Radio Wielkopolska;90,1;Wagowo;Wagowo;"17E20'57""";"52E25'34""";WGS84;H;1,00
+Pozwolenie;2021-03-23;2028-12-20;Radio Wielkopolska;95,9;Bolechowo;Bolechowo, ul. Przemysłowa 1;"16E58'56""";"52E32'57""";WGS84;H;1,00
+Pozwolenie;2021-03-16;2028-12-20;Radio Wielkopolska;95,9;Bolechowo;Bolechowo, ul. Przemysłowa 1;"16E58'56""";"52E32'57""";WGS84;H;1,00
+Pozwolenie;2020-09-26;2028-12-20;Radio Wielkopolska;89;Chrustowo;Chrustowo;"16E47'09""";"53E01'49""";WGS84;H;1,00
+Dec. zmieniająca;2023-03-31;2028-12-20;Radio Wielkopolska;89;Chrustowo;Chrustowo;"16E47'09""";"53E01'49""";WGS84;H;0,56
+Dec. zmieniająca;2020-09-18;2028-12-20;Radio Wielkopolska;99,1;Otorowo;Otorowo;"16E26'19""";"52E33'55""";WGS84;H;0,70
+Pozwolenie;2021-03-15;2028-12-20;Radio Wielkopolska;99,1;Otorowo;Otorowo;"16E26'19""";"52E33'55""";WGS84;H;0,70
+Pozwolenie;2021-03-23;2028-12-20;Radio Wielkopolska;91,6;Kuźnica Czarnkowska;Kuźnica Czarnkowska;"16E30'44""";"52E57'40""";WGS84;H;0,50
+Pozwolenie;2021-03-15;2028-12-20;Radio Wielkopolska;91,6;Kuźnica Czarnkowska;Kuźnica Czarnkowska;"16E30'44""";"52E57'40""";WGS84;H;0,50
+Pozwolenie;2021-01-21;2031-01-20;Program 4 - Polskie Radio 24;92;Oświęcim;Oświęcim ul. Chemików 1;"19E16'26""";"50E02'24""";WGS84;V;0,100
+Dec. zmieniająca;2024-07-16;2030-02-01;Radio Plus Olsztyn;105,2;Ostróda;Ostróda, ul. J. Poniatowskiego 3;"19E58'30""";"53E41'20""";WGS84;V;0,25
+Pozwolenie;2020-02-07;2030-02-01;Radio Plus Olsztyn;104,3;Szczytno;Szczytno, ul. Gnieźnieńska 2;"20E58'27""";"53E33'52""";WGS84;H;0,200
+Pozwolenie;2024-01-19;2032-03-22;Radio eM Kielce;91,3;Kielce Św. Krzyż;Kielce Św. Krzyż,  Nowa Słupia;"21E02'55""";"50E51'38""";WGS84;V;0,50
+Pozwolenie;2024-07-06;2032-03-22;Radio eM Kielce;94,4;Dobromierz;Dobromierz, dz. nr 356;"19E55'30""";"51E00'00""";WGS84;V;0,50
+Dec. zmieniająca;2022-05-25;2030-07-15;SuperNova 106 FM;106;Konin Brzezińskie Holendry;Konin Brzezińskie Holendry ;"18E20'23""";"52E11'23""";WGS84;V;0,50
+Pozwolenie;2025-01-27;2030-07-15;SuperNova 106 FM;106;Konin Brzezińskie Holendry;Konin Brzezińskie Holendry ;"18E20'23""";"52E11'23""";WGS84;V;0,50
+Dec. zmieniająca;2026-06-30;2030-05-21;Program 4 - Polskie Radio 24;99,7;Biała Podlaska;Biała Podlaska, ul. Solidarności 4;"23E11'16""";"52E02'17""";WGS84;V;0,20
+Pozwolenie;2020-11-29;2030-11-17;Program 4 - Polskie Radio 24;96,4;Bielsko-Biała;Bielsko-Biała, ul. Cieszyńska 79;"19E01'55""";"49E49'02""";WGS84;V;1,00
+Pozwolenie;2022-08-26;2032-08-26;Program 4 - Polskie Radio 24;96,4;Bielsko-Biała;Bielsko-Biała, ul. Armii Krajowej 220;"19E01'34""";"49E47'02""";WGS84;V;1,00
+Pozwolenie;2025-11-25;2033-03-13;Program 4 - Polskie Radio 24;100,6;Gdynia;Gdynia ul. Pucka 118;"18E28'51""";"54E33'12""";WGS84;H;0,50
+Pozwolenie;2021-01-12;2031-01-08;Program 4 - Polskie Radio 24;100,5;Gniezno;Gniezno, ul. Spichrzowa 18;"17E36'50""";"52E33'20""";WGS84;H;0,50
+Pozwolenie;2020-05-28;2030-05-28;Program 4 - Polskie Radio 24;102;Kamieńsk;Kamieńsk, Góra Kamieńsk;"19E26'07""";"51E12'21""";WGS84;H;0,30
+Pozwolenie;2022-02-10;2032-01-25;Program 4 - Polskie Radio 24;90,3;Konin;Konin, ul. 11 Listopada 17/33a;"18E16'19""";"52E13'49""";WGS84;H;0,20
+Pozwolenie;2020-05-28;2030-05-28;Program 4 - Polskie Radio 24;106,9;Krosno Sucha Góra;Czarnorzeki;"21E48'46""";"49E45'22""";WGS84;H;0,50
+Czasowe;2026-07-01;2026-12-30;Program 4 - Polskie Radio 24;105,2;Łomża;Łomża, ul. Szosa Zambrowska 122A;"22E05'31""";"53E09'33""";WGS84;H;0,50
+Pozwolenie;2020-05-22;2030-05-22;Program 4 - Polskie Radio 24;105,2;Łomża;Łomża Szosa Zambrowska;"22E05'39""";"53E09'40""";WGS84;H;0,50
+Dec. zmieniająca;2025-10-23;2030-05-22;Program 4 - Polskie Radio 24;104,5;Mława;Mława Szydłówek;"20E25'06""";"53E05'42""";WGS84;V;1,00
+Pozwolenie;2022-08-01;2032-07-28;Program 4 - Polskie Radio 24;105,4;Nysa;Nysa, ul.Kolejowa;"17E20'26""";"50E28'43""";WGS84;H;1,00
+Pozwolenie;2024-09-11;2032-12-04;Program 4 - Polskie Radio 24;94,3;Piła Staszyce;Piła, ul. Masztowa;"16E44'43""";"53E07'32""";WGS84;V;0,25
+Pozwolenie;2018-06-14;2028-06-13;Program 4 - Polskie Radio 24;94,3;Piła Staszyce;64-920 Piła, ul. Masztowa;"16E44'43""";"53E07'32""";WGS84;V;0,25
+Dec. zmieniająca;2025-12-22;2031-01-14;Program 4 - Polskie Radio 24;99,7;Płock;Płock, ul. Tartaczna 2;"19E39'33""";"52E31'40""";WGS84;H;0,20
+Dec. zmieniająca;2025-05-29;2033-07-06;Program 4 - Polskie Radio 24;98,5;Puławy;Puławy, ul. Słowackiego 2;"21E58'56""";"51E25'23""";WGS84;H;0,50
+Czasowe;2026-07-01;2026-12-30;Program 4 - Polskie Radio 24;90;Skarżysko-Kamienna;Skarżysko-Kamienna, ul. 11 Listopada 7;"20E52'47""";"51E06'28""";WGS84;H;1,00
+Pozwolenie;2021-07-15;2031-07-14;Program 4 - Polskie Radio 24;90;Skarżysko-Kamienna;Skarżysko-Kamienna, ul. 11 Listopada 7;"20E52'47""";"51E06'28""";WGS84;H;1,00
+Dec. zmieniająca;2026-06-17;2035-07-08;POPradio;89,3;Skierniewice;Skierniewice, ul. Jana III Sobieskiego 83;"20E10'16""";"51E58'17""";WGS84;H;0,200
+Dec. zmieniająca;2026-06-17;2035-07-08;POPradio;89,3;Skierniewice;Skierniewice, ul. Jana III Sobieskiego 83;"20E10'16""";"51E58'17""";WGS84;V;0,20
+Pozwolenie;2018-07-04;2028-07-03;Program 4 - Polskie Radio 24;93,6;Stargard;Stargard, ul. Nasienna 6;"15E00'18""";"53E21'01""";WGS84;V;1,00
+Pozwolenie;2020-05-28;2030-05-28;Program 4 - Polskie Radio 24;93,5;Świnoujście;Świnoujście, ul. Chrobrego 33;"14E15'33""";"53E55'01""";WGS84;H;0,20
+Pozwolenie;2020-05-28;2030-05-28;Program 4 - Polskie Radio 24;88,9;Tarnobrzeg;Tarnobrzeg Machów, ul. Zakładowa;"21E38'19""";"50E31'27""";WGS84;V;0,50
+Pozwolenie;2022-08-29;2032-08-29;Program 4 - Polskie Radio 24;99,4;Tczew;Rokitki, ul. Tczewska 10;"18E44'38""";"54E04'56""";WGS84;V;0,30
+Pozwolenie;2020-05-22;2030-05-22;Program 4 - Polskie Radio 24;102,8;Włocławek;Włocławek, ul. Dobrzyńska 26;"19E05'40""";"52E40'21""";WGS84;H;0,20
+Pozwolenie;2021-07-20;2031-07-20;Program 4 - Polskie Radio 24;103,8;Zakopane Gubałówka;Zakopane, ul. Droga Stanisława Zubka 1;"19E56'11""";"49E18'29""";WGS84;V;0,50
+Pozwolenie;2019-11-20;2029-11-08;Program 4 - Polskie Radio 24;103,8;Zakopane Gubałówka;Zakopane, ul. Droga Stanisława Zubka 1;"19E56'11""";"49E18'29""";WGS84;V;0,50
+Pozwolenie;2024-02-07;2030-04-02;Super FM Szczecin;97,5;Szczecin;Szczecin, Pl. Rodła 8;"14E33'19""";"53E26'00""";WGS84;V;1,00
+Pozwolenie;2020-06-19;2030-04-02;Super FM Szczecin;97,5;Szczecin;Szczecin, Pl. Rodła 8;"14E33'19""";"53E26'00""";WGS84;V;1,00
+Pozwolenie;2020-02-07;2030-02-01;Radio Plus Olsztyn;94,2;Bartoszyce;Bartoszyce, ul. Zbożowa 8;"20E48'13""";"54E15'55""";WGS84;V;0,200
+Pozwolenie;2022-06-06;2030-02-01;Radio Plus Olsztyn;96,4;Kętrzyn;Kętrzyn, ul. Klonowa 8;"21E21'14""";"54E04'31""";WGS84;V;0,200
+Pozwolenie;2020-04-22;2030-02-01;Radio Plus Olsztyn;101,1;Mrągowo ul. Spacerowa;Mrągowo, ul. Spacerowa 2;"21E17'52""";"53E52'00""";WGS84;V;0,200
+Dec. zmieniająca;2023-02-22;2030-06-30;Konin FM;104,1;Konin;Konin, ul. Fryderyka Chopina 14B;"18E15'38""";"52E13'56""";WGS84;V;0,100
+Pozwolenie;2025-06-13;2035-05-17;Norda FM;93,6;Reda;Reda, ul. Obwodowa 52;"18E21'55""";"54E36'04""";WGS84;V;0,200
+Pozwolenie;2026-07-21;2030-04-26;Radio Sudety 24;101,7;Świdnica;Świdnica, ul. Pogodna 1;"16E28'27""";"50E51'53""";WGS84;V;1,00
+Pozwolenie;2021-07-31;2030-04-26;Radio Sudety 24;101,7;Strzegom;Strzegom, ul. Mostowa 7;"16E21'19""";"50E58'27""";WGS84;V;0,100
+Pozwolenie;2024-05-08;2033-06-22;Fama;90,9;Kielce;Kielce, ul. Hubalczyków 30;"20E36'58""";"50E53'53""";WGS84;V;0,200
+Pozwolenie;2026-07-31;2031-07-14;Radio FARA - Rozgłośnia Archidiecezji Przemyskiej;93,2;Przemyśl;Przemyśl, ul. Bolesława Chrobrego 64;"22E46'20""";"49E48'13""";WGS84;V;1,00
+Pozwolenie;2021-11-01;2031-10-31;KRDP - Katolickie Radio Diecezji Płockiej;99,3;Pułtusk;Pułtusk, ul. New Britain 1;"21E04'55""";"52E42'20""";WGS84;H;0,30
+Pozwolenie;2024-04-22;2031-05-11;Radio JARD;90,1;Ełk;Ełk, ul. Ciepła 10;"22E22'35""";"53E49'01""";WGS84;V;1,00
+Pozwolenie;2021-12-02;2031-12-01;KRDP - Katolickie Radio Diecezji Płockiej;91,6;Rypin;Rypin  ul. Ks. Antoniego Podlesia 6;"19E25'19""";"53E04'16""";WGS84;H;0,100
+Pozwolenie;2024-03-04;2031-04-09;Radio ORTHODOXIA;97,2;Gródek;Gródek, ul. Metropoilty Bazylego Doroszkiewicza 1;"23E39'53""";"53E05'41""";WGS84;V;0,40
+Pozwolenie;2021-04-14;2031-04-09;Radio ORTHODOXIA;91,3;Sokółka;Sokółka, Pl. Kościuszki;"23E29'46""";"53E24'17""";WGS84;V;0,200
+Pozwolenie;2021-04-14;2031-04-09;Radio ORTHODOXIA;98,7;Bielsk Podlaski;Bielsk Podlaski, ul. Reymonta 6;"23E10'39""";"52E45'18""";WGS84;H;0,50
+Pozwolenie;2021-04-14;2031-04-09;Radio ORTHODOXIA;92,5;Siemiatycze;Siemiatycze, ul. Sikorskiego 3;"22E52'41""";"52E25'43""";WGS84;H;0,50
+Pozwolenie;2025-10-23;2033-03-30;LPU FM;105,8;Puławy;Puławy, ul. gen. S. Grota-Roweckiego 4;"21E58'41""";"51E24'50""";WGS84;V;0,50
+Pozwolenie;2021-08-02;2030-12-09;Katolickie Radio Kołaczyckie;93,3;Kołaczyce;Kołaczyce, ul. Kościelna 5;"21E26'03""";"49E48'22""";WGS84;V;0,50
+Pozwolenie;2025-12-24;2033-10-05;Norda FM Lębork;98;Lębork Czarnówko;Lębork Czarnówko 34;"17E42'10""";"54E34'16""";WGS84;V;0,50
+Czasowe;2026-08-14;2027-02-13;Norda FM Słupsk;87,6;Słupsk;Słupsk, ul. Św. Klary z Asyżu 15;"17E00'51""";"54E28'48""";WGS84;V;0,120
+Pozwolenie;2023-03-28;2031-07-13;Włocławek po polsku;101,4;Włocławek;Włocławek, ul. Płocka 30/32;"19E05'55""";"52E39'07""";WGS84;V;0,100
+Pozwolenie;2023-06-28;2032-11-23;Radio Rekord Sandomierz;99,7;Sandomierz;Sandomierz, ul. Polskiej Organizacji Wojskowej 8;"21E43'26""";"50E41'15""";WGS84;H;0,100
+Pozwolenie;2024-01-24;2032-12-27;SuperNova Stalowa Wola;105;Stalowa Wola;Stalowa Wola, ul. Okulickiego 1B;"22E03'29""";"50E34'04""";WGS84;V;0,40
+Pozwolenie;2022-07-12;2032-06-05;Radio Kaszebe;102,6;Wejherowo;Wejherowo, ul. Spacerowa 12;"18E13'31""";"54E36'20""";WGS84;V;0,100
+Pozwolenie;2024-08-23;2034-08-20;Radio Warta FM;95,2;Śrem Zaniemyśl;Zaniemyśl, ul. Sosnowa 3;"17E10'14""";"52E09'21""";WGS84;H;0,40
+Pozwolenie;2023-03-31;2028-10-17;Radio Wnet;106,1;Łódź ul. Sienkiewicza;Łódź, ul. Sienkiewicza 3;"19E27'35""";"51E46'13""";WGS84;H;0,100
+Pozwolenie;2023-03-03;2028-10-17;Radio Wnet;101,1;Lublin ul. Raabego;Lublin, ul. Raabego 2;"22E32'41""";"51E14'38""";WGS84;V;0,163
+Pozwolenie;2023-02-21;2028-10-17;Radio Wnet;104,4;Bydgoszcz;Bydgoszcz, ul. Chodkiewicza 61;"18E01'44""";"53E07'57""";WGS84;H;0,150
+Pozwolenie;2024-02-05;2033-12-28;Radio Żuławy 106,4 FM;106,4;Elbląg;Elbląg, ul. Fromborska 2 A;"19E26'00""";"54E11'04""";WGS84;H;0,25
+Pozwolenie;2022-06-14;2032-06-13;Radio 7;100,5;Ciechanów;Ciechanów, ul. Tysiąclecia 18;"20E36'13""";"52E51'22""";WGS84;V;0,100
+Pozwolenie;2023-05-22;2028-06-22;Radio Maryja;100;Tarnowskie Góry;Tarnowskie Góry;"18E49'56""";"50E27'39""";WGS84;V;0,100
+Pozwolenie;2024-11-25;2034-11-20;Radio Regionalne;106,9;Braniewo ;Braniewo Działka nr 16/21;"19E50'22""";"54E23'46""";WGS84;H;0,20
+Okazjonalne;2026-12-10;2026-12-31;;91,1;Pyrzyce;Pyrzyce, Plac Wolności 3;"14E53'35""";"53E08'47""";WGS84;V;0,00100
+Dec. zmieniająca;2025-04-18;2032-03-01;ESKA Wrocław;97,4;Wrocław Grunwaldzka;Wrocław, ul. Grunwaldzka 69;"17E04'03""";"51E06'53""";WGS84;H;0,100
+Dec. zmieniająca;2026-06-17;2035-07-08;POPradio;107;Łowicz;Łowicz, ul. Jana Pawła II 1;"19E55'57""";"52E05'58""";WGS84;V;0,50
+Dec. zmieniająca;2026-06-17;2035-07-08;POPradio;107;Łowicz;Łowicz, ul. Konopnickiej 10;"19E57'36""";"52E06'24""";WGS84;H;0,50
+Pozwolenie;2024-11-19;2028-12-01;Radio Leliwa;89,2;Dębica;Dębica, ul. Metalowców dz. nr 639;"21E26'46""";"50E04'29""";WGS84;V;0,200
+Dec. zmieniająca;2025-07-15;2032-06-05;Radio Kaszebe;100,7;Chojnice;Chojnice, Pl. Kościelny 5;"17E33'41""";"53E41'48""";WGS84;V;0,50
+Pozwolenie;2025-04-28;2034-11-07;z Wami FM Suwałki;89,4;Suwałki;Suwałki Osinki, działka nr 5;"22E59'15""";"54E08'03""";WGS84;H;0,200
+Dec. zmieniająca;2025-07-08;2034-03-24;Radio Na Stoku 94,8 FM;94,8;Białystok;Białystok, ul. Cieszyńska 3;"23E08'58""";"53E07'37""";WGS84;V;0,20
+Pozwolenie;2024-10-02;2033-12-22;Twoje Radio;101;Goleniów Żdżary;Goleniów Żdżary 16D;"14E48'23""";"53E34'46""";WGS84;V;0,200
+Pozwolenie;2024-02-09;2032-09-27;Meloradio;99,1;Tarnobrzeg;Tarnobrzeg, ul. 1 Maja 4a;"21E39'51""";"50E34'16""";WGS84;V;0,35
+Okazjonalne;2026-11-27;2026-12-20;;98,6;Przemyśl;Przemyśl, ul. Paderewskiego 18;"22E45'18""";"49E48'03""";WGS84;V;0,0060
+Dec. zmieniająca;2025-10-18;2032-06-13;Radio 7;107,9;Sierpc;Sierpc, ul. Przemysłowa 2a;"19E40'12""";"52E50'26""";WGS84;V;0,20
+Dec. zmieniająca;2026-10-09;2028-12-20;Radio Wielkopolska;100,4;Porażyn;Porażyn Tartak Witar;"16E17'27""";"52E18'05""";WGS84;H;1,00
+Czasowe;2026-09-16;2027-03-10;Radio 88 FM;88;Szczecin;Szczecin, ul. Niedziałkowskiego 24;"14E32'23""";"53E26'08""";WGS84;V;0,20
+Pozwolenie;2025-07-06;2033-12-11;Rock FM;99,5;Bydgoszcz;Bydgoszcz, ul. Roztoczańska 2;"18E03'35""";"53E10'08""";WGS84;V;0,20
+Czasowe;2026-09-16;2027-03-10;Twoje Radio;99,6;Wałcz;Wałcz, ul. Generała Andersa 10;"16E27'54""";"53E15'58""";WGS84;V;0,200
+Pozwolenie;2026-05-26;2036-02-10;Radio Calisia 89,9 FM;89,9;Kalisz;Kalisz, ul. Łódzka 149-153;"18E07'55""";"51E45'05""";WGS84;V;0,60
+Pozwolenie;2026-05-26;2036-02-10;Radio Calisia 89,9 FM;89,9;Kalisz;Kalisz, ul. Piaszczysta 18;"18E07'53""";"51E45'29""";WGS84;V;0,200
+Pozwolenie;2026-04-22;2032-06-05;Radio Kaszebe;93,1;Słupsk;Słupsk, ul. Św. Klary z Asyżu 15;"17E00'51""";"54E28'48""";WGS84;H;0,200
+Czasowe;2026-11-13;2027-05-09;WEEKEND FM;90,9;Starogard Gdański;Starogard Gdański;"18E32'58""";"53E57'42""";WGS84;V;0,20
+Pozwolenie;2026-07-10;2036-04-23;Radio Zawiercie 96,4 FM;96,4;Zawiercie;Rudniki, ul. Pomowska dz. nr 2235;"19E25'11""";"50E31'33""";WGS84;V;0,200
+Pozwolenie;2026-07-10;2036-04-23;Radio Zawiercie 96,4 FM;96,4;Zawiercie;Rudniki, ul. Powstańców Śląskich 12/XIp;"19E25'35""";"50E29'04""";WGS84;V;0,025
+Pozwolenie;2026-01-28;2035-12-01;Radio Kwidzyn;101;Kwidzyn;Kwidzyn, ul. Górki 22B;"18E57'45""";"53E43'46""";WGS84;V;0,200
+Okazjonalne;2026-12-05;2027-01-03;;89,3;Zławieś Mała;Zławieś Mała ul. Jesionowa 2 ;"18E19'52""";"53E06'15""";WGS84;H;0,0030

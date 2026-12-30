@@ -2,7 +2,7 @@
 
 A .NET 10 desktop radio for Windows, Linux and macOS. Use a single RTL2832U receiver with an FM and Band III capable tuner such as the R820T2. Switch between European stereo FM and DAB+ and record either source as AAC.
 
-[FM interface](docs/receiver.png) · [DAB+ interface](docs/dab.png)
+[FM interface](docs/receiver.png) · [DAB+ interface](docs/dab.png) · [FM transmitters](docs/transmitters.png)
 
 [![FM Radio with sample Polish station metadata](docs/receiver.png)](docs/receiver.png)
 
@@ -41,6 +41,16 @@ The 654 × 268 panel keeps tuning and volume on the right, with station informat
 - **Recording** — During playback press Rec, choose a new .aac file, then press Rec again or Stop to finish. Files contain AAC-LC in ADTS, stereo 48 kHz at a target 192 kb/s, about 86 MB per hour. Playback volume does not affect the recording. DAB+ audio goes through welle-cli’s MP3 stream and is re-encoded. This is not a bit-perfect copy of the original broadcast.
 - **Switching** — Stop before changing bands or switching DAB+ services. Finish recording before retuning. A single dongle cannot receive both bands at once.
 
+## FM transmitters in Poland
+
+Select **TX INFO** in FM mode. The local SQLite register works offline, including before RDS locks. The list shows valid permits on the tuned frequency and refreshes when the Programme Service (PS) name changes. Normalized name matches come first. Several transmitters can share a programme. A scrolling PS or a regional programme name can also prevent a match. UKE does not publish RDS PI in this register.
+
+Stop playback and open Settings to optionally enter the receiver latitude and longitude in decimal degrees. Clear both to remove them. They stay in local settings and enable distance and true bearing calculations. Sites in the historical 1942 datum are approximate. **OpenStreetMap** opens the transmitter coordinates in your browser. The receiver position is never sent.
+
+**Update from UKE** checks for a newer edition online. A failed import keeps the previous edition. ERP is the permitted effective radiated power, not a live power reading. H, V and M indicate horizontal, vertical and mixed polarization. Terrain, antenna patterns and propagation can make a more distant site audible.
+
+Source: [Urząd Komunikacji Elektronicznej, Stacje radiofoniczne](https://bip.uke.gov.pl/pozwolenia-radiowe/wykaz-pozwolen-radiowych-tresci/stacje-radiofoniczne,4.html), UKF_R edition 2026-12-13, retrieved 2026-12-30. FM Radio selected 12 fields, converted coordinates, filtered permits by validity and ranked sites. Updated editions display both dates in the dialog. [UKE reuse conditions](https://bip.uke.gov.pl/informacja-publiczna/ponowne-wykorzystanie-informacji/).
+
 ## Build and test
 
 Install the .NET 10 SDK. From the repository root run
@@ -76,7 +86,7 @@ Partial RDS support. No error correction, automatic AF switching, complete AF li
 
 ## Audio settings and last station
 
-The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Stop playback first. On macOS open **FM Radio → Settings…** (⌘,) or use the radio icon in the menu bar. On Windows and Linux use **SETTINGS** in FM mode. Choose 912, 1140 or 1368 kHz and select a detected playback device. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
+The last tuned station, RTL-SDR sample rate and audio output name are stored in the per-user `FMRadio/settings.json` file. Stop playback first. On macOS open **FM Radio → Settings…** (⌘,) or use the radio icon in the menu bar. On Windows and Linux use **SET** in FM mode. Choose 912, 1140 or 1368 kHz and select a detected playback device. Leave the device set to **Default system output** to follow the operating system. FM sample-rate choices all decimate cleanly to the 228 kHz internal FM/RDS rate.
 
 The desktop app is named **FM Radio** in Avalonia's application metadata. On macOS this sets the process name used by the native desktop integration. The published macOS archive is still a command-line app bundle rather than a signed `.app`, so Finder/Dock presentation can depend on how the executable is launched.
 

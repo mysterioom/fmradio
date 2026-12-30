@@ -11,6 +11,7 @@ namespace Radio.Desktop;
 public sealed partial class Dashboard : Window
 {
     private readonly RadioSession session;
+    private readonly ITransmitterDirectory transmitters;
     private readonly IPresetStore store;
     private readonly IRadioSettingsStore settingsStore;
     private readonly RadioSettings settings;
@@ -37,9 +38,11 @@ public sealed partial class Dashboard : Window
     {
     }
 
-    public Dashboard(RadioSession session, IPresetStore store, IRadioSettingsStore? settingsStore = null)
+    public Dashboard(RadioSession session, IPresetStore store, IRadioSettingsStore? settingsStore = null,
+        ITransmitterDirectory? transmitters = null)
     {
         this.session = session;
+        this.transmitters = transmitters ?? RadioApp.CreateDirectory();
         this.store = store;
         this.settingsStore = settingsStore ?? store as IRadioSettingsStore
             ?? throw new ArgumentException("A settings store is required.", nameof(settingsStore));
@@ -64,11 +67,12 @@ public sealed partial class Dashboard : Window
         ConfigureAudioControls();
         FmKey.Click += (_, _) => SwitchBand(false);
         DabKey.Click += (_, _) => SwitchBand(true);
+        TxKey.Click += async (_, _) => await ShowTransmitters();
         InfoKey.Click += (_, _) => ShowDetails();
         if (OperatingSystem.IsMacOS())
         {
             SettingsKey.IsVisible = false;
-            FmControls.ColumnDefinitions = new ColumnDefinitions("*");
+            FmControls.ColumnDefinitions = new ColumnDefinitions("*,*");
         }
         SettingsKey.Click += async (_, _) => await ShowSettings();
         ScanKey.Click += (_, _) => Start([Channel]);
@@ -241,7 +245,8 @@ public sealed partial class Dashboard : Window
                 // Discard reports queued by a previous tune or a cancelled job.
                 var signal = new Progress<Reception>(data =>
                 {
-                    if (job == active && !job.IsCancellationRequested)
+                    if (job == active && !job.IsCancellationRequested &&
+                        (data.FmTenths == null || data.FmTenths == frequency))
                     {
                         ShowSignal(data);
                     }
@@ -412,27 +417,35 @@ public sealed partial class Dashboard : Window
             SelectedIndex = Math.Max(0, Array.IndexOf(outputs, session.OutputDevice)),
             MaxWidth = 308
         };
+        var location = new LocationEditor(settings.ReceiverLocation);
         var panel = new StackPanel
         {
             Spacing = 8,
             Children =
             {
                 new TextBlock { Text = "RTL-SDR sample rate" }, rates,
-                new TextBlock { Text = "Audio output device" }, device
+                new TextBlock { Text = "Audio output device" }, device, location
             }
         };
 
         var save = new Button { Content = "Apply" };
         var dialog = new Window
         {
-            Title = "Audio settings",
+            Title = "Radio settings",
             Width = 340,
             SizeToContent = SizeToContent.Height,
             CanResize = false,
             WindowStartupLocation = WindowStartupLocation.CenterOwner,
             Content = new StackPanel { Margin = new Thickness(14), Spacing = 12, Children = { panel, save } }
         };
-        save.Click += (_, _) => dialog.Close(true);
+        save.Click += (_, _) =>
+        {
+            if (location.TryRead(out var point))
+            {
+                settings.ReceiverLocation = point;
+                dialog.Close(true);
+            }
+        };
         if (!await dialog.ShowDialog<bool>(this)) return;
 
         if (rates.SelectedItem is int sampleRate)
