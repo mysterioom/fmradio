@@ -3,6 +3,7 @@
     <OutputType>Exe</OutputType>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="../Mobile/FmStream.cs" Link="Mobile/FmStream.cs" />
     <ProjectReference Include="../Infrastructure/Infrastructure.csproj" />
   </ItemGroup>
 </Project>

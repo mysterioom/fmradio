@@ -1,5 +1,7 @@
 # FM Radio
 
+**Android** · [Download APK builds](https://github.com/mysterioom/fmradio/releases) · [USB setup, listening and build guide](Mobile/README.md)
+
 A .NET 10 desktop radio for Windows, Linux and macOS. Use a single RTL2832U receiver with an FM and Band III capable tuner such as the R820T2. Switch between European stereo FM and DAB+ and record either source as AAC.
 
 [FM interface](docs/receiver.png) · [DAB+ interface](docs/dab.png) · [FM transmitters](docs/transmitters.png)

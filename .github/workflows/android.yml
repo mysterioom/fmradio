@@ -2,6 +2,11 @@ name: Android
 
 on:
   workflow_call:
+    secrets:
+      ANDROID_KEYSTORE_BASE64:
+        required: false
+      ANDROID_KEYSTORE_PASSWORD:
+        required: false
   workflow_dispatch:
   push:
     tags: ['android-v*.*.*']
@@ -19,6 +24,8 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
+      - name: Test receiver and Android driver protocol
+        run: dotnet run --project Tests -c Release
       - name: Build standalone Band III receiver
         run: bash scripts/android-dab.sh
       - name: Install Android workload

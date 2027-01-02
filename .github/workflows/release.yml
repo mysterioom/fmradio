@@ -8,6 +8,12 @@ permissions:
   contents: read
 
 jobs:
+  android:
+    uses: ./.github/workflows/android.yml
+    secrets:
+      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+
   decoder:
     strategy:
       fail-fast: false
@@ -70,7 +76,7 @@ jobs:
           compression-level: 0
 
   publish:
-    needs: build
+    needs: [build, android]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -78,14 +84,18 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: packages
+      - uses: actions/download-artifact@v4
+        with:
+          name: android
       - name: Verify and publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           sha256sum -c SHA256SUMS.txt
+          sha256sum -c SHA256SUMS-android.txt
           flags=()
           if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
             --verify-tag --title "FMRadio $GITHUB_REF_NAME" "${flags[@]}" \
-            --notes "Extract the archive for your platform. .NET is included. Install rtl_sdr for FM. SDL playback is included. See the guide for DAB+ libraries and FFmpeg. Builds are unsigned. See the [installation guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md#install)." \
-            --generate-notes *.zip *.tar.gz SHA256SUMS.txt
+            --notes "Extract the archive for your platform. .NET is included. Install rtl_sdr for FM. SDL playback is included. See the guide for DAB+ libraries and FFmpeg. Desktop builds are unsigned. For Android see Android.txt before installing the APK. See the [installation guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md#install)." \
+            --generate-notes *.apk Android.txt SHA256SUMS-android.txt *.zip *.tar.gz SHA256SUMS.txt

@@ -18,6 +18,7 @@ CheckRds();
 CheckReceiver();
 CheckChunkBoundaries();
 CheckStorage();
+await MobileReceiverTest.Run();
 await CheckTransmitters();
 static async Task CheckTransmitters()
 {
