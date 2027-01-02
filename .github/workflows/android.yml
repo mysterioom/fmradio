@@ -1,0 +1,63 @@
+name: Android
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    tags: ['android-v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build standalone Band III receiver
+        run: bash scripts/android-dab.sh
+      - name: Install Android workload
+        run: |
+          dotnet workload install android
+          dotnet build Mobile/Mobile.csproj -t:InstallAndroidDependencies -f net10.0-android \
+            -p:AndroidSdkDirectory="$ANDROID_HOME" -p:AcceptAndroidSDKLicenses=True
+      - name: Build APK
+        run: |
+          version="${GITHUB_REF_NAME#android-}"
+          [[ "$version" == v* ]] || version=v0.0.0-preview
+          dotnet publish Mobile/Mobile.csproj -c Release -o "$RUNNER_TEMP/package" \
+            -p:ApplicationVersion="$(date +%s)" -p:ApplicationDisplayVersion="${version#v}"
+      - name: Sign and inspect APK
+        env:
+          SIGNING_STORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          SIGNING_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: bash scripts/sign-android.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: android-release/
+          if-no-files-found: error
+          compression-level: 0
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/android-v')
+    needs: apk
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: android
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c SHA256SUMS-android.txt
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease \
+            --title "FM Radio Android ${GITHUB_REF_NAME#android-}" \
+            --notes-file Android.txt *.apk android-dab-source.tar.gz SHA256SUMS-android.txt
